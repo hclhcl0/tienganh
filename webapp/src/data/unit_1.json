@@ -1,0 +1,416 @@
+{
+  "unit_id": 1,
+  "unit_title": "Personal Pronouns - ‘Be’ - ‘Have (got)’ - ‘Can’",
+  "vocabulary": [
+    {
+      "word": "I",
+      "meaning": "tôi",
+      "phonetic": "/aɪ/",
+      "pronunciation_guide": "đọc như ai"
+    },
+    {
+      "word": "you",
+      "meaning": "bạn/các bạn",
+      "phonetic": "/juː/",
+      "pronunciation_guide": "đọc như diu"
+    },
+    {
+      "word": "he",
+      "meaning": "anh ấy/ông ấy",
+      "phonetic": "/hiː/",
+      "pronunciation_guide": "đọc như hi"
+    },
+    {
+      "word": "she",
+      "meaning": "cô ấy/bà ấy",
+      "phonetic": "/ʃiː/",
+      "pronunciation_guide": "đọc như shi"
+    },
+    {
+      "word": "it",
+      "meaning": "nó/cái đó",
+      "phonetic": "/ɪt/",
+      "pronunciation_guide": "đọc như ít"
+    },
+    {
+      "word": "we",
+      "meaning": "chúng tôi",
+      "phonetic": "/wiː/",
+      "pronunciation_guide": "đọc như vi"
+    },
+    {
+      "word": "they",
+      "meaning": "họ/chúng nó",
+      "phonetic": "/ðeɪ/",
+      "pronunciation_guide": "đọc như dây"
+    },
+    {
+      "word": "me",
+      "meaning": "tôi (tân ngữ)",
+      "phonetic": "/miː/",
+      "pronunciation_guide": "đọc như mi"
+    },
+    {
+      "word": "him",
+      "meaning": "anh ấy/ông ấy (tân ngữ)",
+      "phonetic": "/hɪm/",
+      "pronunciation_guide": "đọc như him"
+    },
+    {
+      "word": "her",
+      "meaning": "cô ấy/bà ấy (tân ngữ)",
+      "phonetic": "/hɜːr/",
+      "pronunciation_guide": "đọc như hơ"
+    },
+    {
+      "word": "us",
+      "meaning": "chúng tôi (tân ngữ)",
+      "phonetic": "/ʌs/",
+      "pronunciation_guide": "đọc như ớt"
+    },
+    {
+      "word": "them",
+      "meaning": "họ/chúng nó (tân ngữ)",
+      "phonetic": "/ðɛm/",
+      "pronunciation_guide": "đọc như đe-m"
+    },
+    {
+      "word": "can",
+      "meaning": "có thể",
+      "phonetic": "/kæn/",
+      "pronunciation_guide": "đọc như kæn"
+    },
+    {
+      "word": "cat",
+      "meaning": "con mèo",
+      "phonetic": "/kæt/",
+      "pronunciation_guide": "đọc như két"
+    },
+    {
+      "word": "little",
+      "meaning": "nhỏ bé",
+      "phonetic": "/ˈlɪtl/",
+      "pronunciation_guide": "đọc như li-tồ"
+    },
+    {
+      "word": "funny",
+      "meaning": "hài hước",
+      "phonetic": "/ˈfʌni/",
+      "pronunciation_guide": "đọc như phăn-ni"
+    },
+    {
+      "word": "look",
+      "meaning": "nhìn",
+      "phonetic": "/lʊk/",
+      "pronunciation_guide": "đọc như lúc"
+    },
+    {
+      "word": "hungry",
+      "meaning": "đói",
+      "phonetic": "/ˈhʌŋɡri/",
+      "pronunciation_guide": "đọc như hăng-gri"
+    },
+    {
+      "word": "cake",
+      "meaning": "bánh ngọt",
+      "phonetic": "/keɪk/",
+      "pronunciation_guide": "đọc như kê-k"
+    },
+    {
+      "word": "flower",
+      "meaning": "bông hoa",
+      "phonetic": "/ˈflaʊər/",
+      "pronunciation_guide": "đọc như flao-ờ"
+    },
+    {
+      "word": "draw",
+      "meaning": "vẽ",
+      "phonetic": "/drɔː/",
+      "pronunciation_guide": "đọc như drò"
+    },
+    {
+      "word": "scary",
+      "meaning": "đáng sợ",
+      "phonetic": "/ˈskɛəri/",
+      "pronunciation_guide": "đọc như ske-ri"
+    },
+    {
+      "word": "dirty",
+      "meaning": "bẩn",
+      "phonetic": "/ˈdɜːrti/",
+      "pronunciation_guide": "đọc như đơ-ti"
+    },
+    {
+      "word": "ball",
+      "meaning": "quả bóng",
+      "phonetic": "/bɔːl/",
+      "pronunciation_guide": "đọc như bòl"
+    },
+    {
+      "word": "catch",
+      "meaning": "bắt",
+      "phonetic": "/kætʃ/",
+      "pronunciation_guide": "đọc như két-ch"
+    },
+    {
+      "word": "pretty",
+      "meaning": "xinh đẹp",
+      "phonetic": "/ˈprɪti/",
+      "pronunciation_guide": "đọc như pờ-ri-ti"
+    },
+    {
+      "word": "listen",
+      "meaning": "nghe",
+      "phonetic": "/ˈlɪsən/",
+      "pronunciation_guide": "đọc như li-sừn"
+    },
+    {
+      "word": "old",
+      "meaning": "tuổi/cũ",
+      "phonetic": "/oʊld/",
+      "pronunciation_guide": "đọc như ôu-lđ"
+    },
+    {
+      "word": "friend",
+      "meaning": "bạn bè",
+      "phonetic": "/frɛnd/",
+      "pronunciation_guide": "đọc như phờ-ren"
+    },
+    {
+      "word": "teacher",
+      "meaning": "giáo viên",
+      "phonetic": "/ˈtiːtʃər/",
+      "pronunciation_guide": "đọc như ti-chờ"
+    },
+    {
+      "word": "house",
+      "meaning": "ngôi nhà",
+      "phonetic": "/haʊs/",
+      "pronunciation_guide": "đọc như hao-s"
+    },
+    {
+      "word": "kitchen",
+      "meaning": "nhà bếp",
+      "phonetic": "/ˈkɪtʃɪn/",
+      "pronunciation_guide": "đọc như ki-chìn"
+    },
+    {
+      "word": "garden",
+      "meaning": "khu vườn",
+      "phonetic": "/ˈɡɑːrdən/",
+      "pronunciation_guide": "đọc như ga-đừn"
+    },
+    {
+      "word": "happy",
+      "meaning": "vui vẻ",
+      "phonetic": "/ˈhæpi/",
+      "pronunciation_guide": "đọc như hép-pi"
+    },
+    {
+      "word": "thirsty",
+      "meaning": "khát nước",
+      "phonetic": "/ˈθɜːrsti/",
+      "pronunciation_guide": "đọc như thơ-sti"
+    },
+    {
+      "word": "doctor",
+      "meaning": "bác sĩ",
+      "phonetic": "/ˈdɑːktər/",
+      "pronunciation_guide": "đọc như đók-tờ"
+    },
+    {
+      "word": "room",
+      "meaning": "phòng",
+      "phonetic": "/ruːm/",
+      "pronunciation_guide": "đọc như ru-m"
+    },
+    {
+      "word": "English",
+      "meaning": "tiếng Anh",
+      "phonetic": "/ˈɪŋɡlɪʃ/",
+      "pronunciation_guide": "đọc như inh-glít-s"
+    },
+    {
+      "word": "student",
+      "meaning": "học sinh",
+      "phonetic": "/ˈstuːdənt/",
+      "pronunciation_guide": "đọc như stu-đừnt"
+    },
+    {
+      "word": "tall",
+      "meaning": "cao",
+      "phonetic": "/tɔːl/",
+      "pronunciation_guide": "đọc như tòl"
+    },
+    {
+      "word": "swim",
+      "meaning": "bơi",
+      "phonetic": "/swɪm/",
+      "pronunciation_guide": "đọc như swim"
+    },
+    {
+      "word": "kite",
+      "meaning": "diều",
+      "phonetic": "/kaɪt/",
+      "pronunciation_guide": "đọc như kai-t"
+    },
+    {
+      "word": "bird",
+      "meaning": "con chim",
+      "phonetic": "/bɜːrd/",
+      "pronunciation_guide": "đọc như bơ-rđ"
+    },
+    {
+      "word": "hat",
+      "meaning": "mũ",
+      "phonetic": "/hæt/",
+      "pronunciation_guide": "đọc như hắt"
+    },
+    {
+      "word": "coat",
+      "meaning": "áo khoác",
+      "phonetic": "/koʊt/",
+      "pronunciation_guide": "đọc như kôu-t"
+    },
+    {
+      "word": "watch",
+      "meaning": "đồng hồ đeo tay",
+      "phonetic": "/wɑːtʃ/",
+      "pronunciation_guide": "đọc như wót-s"
+    },
+    {
+      "word": "dress",
+      "meaning": "váy",
+      "phonetic": "/drɛs/",
+      "pronunciation_guide": "đọc như dret-s"
+    },
+    {
+      "word": "red",
+      "meaning": "màu đỏ",
+      "phonetic": "/rɛd/",
+      "pronunciation_guide": "đọc như red"
+    },
+    {
+      "word": "car",
+      "meaning": "xe ô tô",
+      "phonetic": "/kɑːr/",
+      "pronunciation_guide": "đọc như ca-r"
+    },
+    {
+      "word": "small",
+      "meaning": "nhỏ",
+      "phonetic": "/smɔːl/",
+      "pronunciation_guide": "đọc như smòl"
+    },
+    {
+      "word": "big",
+      "meaning": "to",
+      "phonetic": "/bɪɡ/",
+      "pronunciation_guide": "đọc như big"
+    },
+    {
+      "word": "short",
+      "meaning": "ngắn",
+      "phonetic": "/ʃɔːrt/",
+      "pronunciation_guide": "đọc như s-short"
+    },
+    {
+      "word": "hair",
+      "meaning": "tóc",
+      "phonetic": "/hɛər/",
+      "pronunciation_guide": "đọc như he-r"
+    },
+    {
+      "word": "nose",
+      "meaning": "mũi",
+      "phonetic": "/noʊz/",
+      "pronunciation_guide": "đọc như nôu-z"
+    },
+    {
+      "word": "computer",
+      "meaning": "máy tính",
+      "phonetic": "/kəmˈpjuːtər/",
+      "pronunciation_guide": "đọc như kờm-piu-tờ"
+    },
+    {
+      "word": "bike",
+      "meaning": "xe đạp",
+      "phonetic": "/baɪk/",
+      "pronunciation_guide": "đọc như bai-k"
+    },
+    {
+      "word": "dog",
+      "meaning": "chó",
+      "phonetic": "/dɔːɡ/",
+      "pronunciation_guide": "đọc như đóg"
+    },
+    {
+      "word": "ride",
+      "meaning": "cưỡi/lái",
+      "phonetic": "/raɪd/",
+      "pronunciation_guide": "đọc như rai-đ"
+    },
+    {
+      "word": "horse",
+      "meaning": "ngựa",
+      "phonetic": "/hɔːrs/",
+      "pronunciation_guide": "đọc như ho-rs"
+    },
+    {
+      "word": "jump",
+      "meaning": "nhảy",
+      "phonetic": "/dʒʌmp/",
+      "pronunciation_guide": "đọc như dzăm-p"
+    },
+    {
+      "word": "tree",
+      "meaning": "cây",
+      "phonetic": "/triː/",
+      "pronunciation_guide": "đọc như t-ri"
+    },
+    {
+      "word": "walk",
+      "meaning": "đi bộ",
+      "phonetic": "/wɔːk/",
+      "pronunciation_guide": "đọc như wòk"
+    },
+    {
+      "word": "monkey",
+      "meaning": "khỉ",
+      "phonetic": "/ˈmʌŋki/",
+      "pronunciation_guide": "đọc như măng-ki"
+    },
+    {
+      "word": "TV",
+      "meaning": "TV",
+      "phonetic": "/ˌtiː ˈviː/",
+      "pronunciation_guide": "đọc như ti-vi"
+    },
+    {
+      "word": "park",
+      "meaning": "công viên",
+      "phonetic": "/pɑːrk/",
+      "pronunciation_guide": "đọc như pa-rk"
+    }
+  ],
+  "grammar": {
+    "structure": "1. Personal Pronouns (Subject: I, you, he, she, it, we, they; Object: me, you, him, her, it, us, them)2. Verb 'to be' (am, is, are): Affirmative, Negative, Interrogative forms.3. Verb 'have got'/'has got': Affirmative, Negative, Interrogative forms.4. Verb 'can': Affirmative, Negative, Interrogative forms.",
+    "examples": [
+      "Hi, I am Pat.",
+      "This is Chuck.",
+      "They are Bob and Alice.",
+      "Look at him!",
+      "Look at them!",
+      "Mike is ten years old.",
+      "Tim and I are friends.",
+      "I am not hungry.",
+      "Are you tall? Yes, I am. / No, I’m not.",
+      "I have got three hats.",
+      "Has it got small ears? No, it hasn't.",
+      "Have you got a car? Yes, I have. / No, I haven't.",
+      "Ian can ride a horse.",
+      "Fatimah can't ride a horse.",
+      "Can you stamp your feet? Yes, I can."
+    ]
+  }
+}

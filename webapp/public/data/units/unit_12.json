@@ -1,0 +1,895 @@
+{
+  "unit_id": 12,
+  "unit_title": "Likes, Dislikes & What We Want To Do",
+  "emoji": "💖",
+  "color": "from-pink-500 to-rose-600",
+  "vocabulary": [
+    {
+      "word": "like",
+      "meaning": "thích",
+      "phonetic": "/laɪk/",
+      "pronunciation_guide": "lai-k"
+    },
+    {
+      "word": "love",
+      "meaning": "yêu, rất thích",
+      "phonetic": "/lʌv/",
+      "pronunciation_guide": "lơv"
+    },
+    {
+      "word": "hate",
+      "meaning": "ghét",
+      "phonetic": "/heɪt/",
+      "pronunciation_guide": "hây-t"
+    },
+    {
+      "word": "want",
+      "meaning": "muốn",
+      "phonetic": "/wɒnt/",
+      "pronunciation_guide": "won-t"
+    },
+    {
+      "word": "play",
+      "meaning": "chơi",
+      "phonetic": "/pleɪ/",
+      "pronunciation_guide": "plây"
+    },
+    {
+      "word": "go",
+      "meaning": "đi",
+      "phonetic": "/ɡəʊ/",
+      "pronunciation_guide": "gô"
+    },
+    {
+      "word": "have",
+      "meaning": "có, ăn, uống, tổ chức",
+      "phonetic": "/hæv/",
+      "pronunciation_guide": "hæv"
+    },
+    {
+      "word": "sit",
+      "meaning": "ngồi",
+      "phonetic": "/sɪt/",
+      "pronunciation_guide": "sít"
+    },
+    {
+      "word": "make",
+      "meaning": "làm, tạo ra",
+      "phonetic": "/meɪk/",
+      "pronunciation_guide": "mây-k"
+    },
+    {
+      "word": "read",
+      "meaning": "đọc",
+      "phonetic": "/riːd/",
+      "pronunciation_guide": "riid"
+    },
+    {
+      "word": "listen",
+      "meaning": "nghe",
+      "phonetic": "/ˈlɪsn/",
+      "pronunciation_guide": "lís-sơn"
+    },
+    {
+      "word": "watch",
+      "meaning": "xem",
+      "phonetic": "/wɒtʃ/",
+      "pronunciation_guide": "wot-ch"
+    },
+    {
+      "word": "eat",
+      "meaning": "ăn",
+      "phonetic": "/iːt/",
+      "pronunciation_guide": "iit"
+    },
+    {
+      "word": "clean",
+      "meaning": "dọn dẹp",
+      "phonetic": "/kliːn/",
+      "pronunciation_guide": "kliin"
+    },
+    {
+      "word": "wear",
+      "meaning": "mặc, đội",
+      "phonetic": "/weər/",
+      "pronunciation_guide": "we-ờ"
+    },
+    {
+      "word": "drive",
+      "meaning": "lái xe",
+      "phonetic": "/draɪv/",
+      "pronunciation_guide": "drai-v"
+    },
+    {
+      "word": "jump",
+      "meaning": "nhảy",
+      "phonetic": "/dʒʌmp/",
+      "pronunciation_guide": "jum-p"
+    },
+    {
+      "word": "sing",
+      "meaning": "hát",
+      "phonetic": "/sɪŋ/",
+      "pronunciation_guide": "sing"
+    },
+    {
+      "word": "cook",
+      "meaning": "nấu ăn",
+      "phonetic": "/kʊk/",
+      "pronunciation_guide": "kuk"
+    },
+    {
+      "word": "travel",
+      "meaning": "du lịch",
+      "phonetic": "/ˈtrævl/",
+      "pronunciation_guide": "træ-vồl"
+    },
+    {
+      "word": "visit",
+      "meaning": "thăm",
+      "phonetic": "/ˈvɪzɪt/",
+      "pronunciation_guide": "ví-zít"
+    },
+    {
+      "word": "swim",
+      "meaning": "bơi",
+      "phonetic": "/swɪm/",
+      "pronunciation_guide": "swim"
+    },
+    {
+      "word": "dance",
+      "meaning": "nhảy múa",
+      "phonetic": "/dɑːns/",
+      "pronunciation_guide": "daan-s"
+    },
+    {
+      "word": "climb",
+      "meaning": "leo trèo",
+      "phonetic": "/klaɪm/",
+      "pronunciation_guide": "klai-m"
+    },
+    {
+      "word": "outdoors",
+      "meaning": "ngoài trời",
+      "phonetic": "/ˌaʊtˈdɔːrz/",
+      "pronunciation_guide": "aut-do-ờz"
+    }
+  ],
+  "grammar": {
+    "structure": "1. Diễn tả sở thích hoặc ghét bỏ: Chủ ngữ + like/love/hate + V-ing.2. Diễn tả mong muốn: Chủ ngữ + want + to + V.",
+    "examples": [
+      "I like playing tennis.",
+      "She loves eating cakes.",
+      "He hates cleaning his room.",
+      "They want to go to the park.",
+      "I want to buy a new computer."
+    ]
+  },
+  "listening_passages": [
+    {
+      "id": 1,
+      "title": "A Weekend Full of Fun",
+      "emoji": "☀️",
+      "color": "from-yellow-400 to-amber-500",
+      "sentences": [
+        "The sun is shining brightly this Saturday.",
+        "Our family loves spending time together on weekends.",
+        "My brother, Tom, likes playing football with his friends in the park.",
+        "He doesn't like staying indoors all day.",
+        "My sister, Lily, loves reading fantasy books.",
+        "She also likes drawing beautiful pictures of nature.",
+        "Mom and Dad enjoy gardening in our backyard.",
+        "They want to plant new flowers this afternoon.",
+        "I like helping them water the plants and pull out weeds.",
+        "After all our activities, we want to eat a big dinner.",
+        "We all love cooking together, especially making pizza.",
+        "Tonight, we want to watch a funny movie as a family.",
+        "We always have a great time and love our weekend routines."
+      ],
+      "questions": [
+        {
+          "id": 1,
+          "type": "tf",
+          "question": "The family hates spending time together on weekends.",
+          "correct": "false"
+        },
+        {
+          "id": 2,
+          "type": "mc",
+          "question": "What does Tom like doing on weekends?",
+          "correct": "Playing football in the park",
+          "options": [
+            "Playing football in the park",
+            "Reading fantasy books",
+            "Helping in the garden",
+            "Watching funny movies"
+          ]
+        },
+        {
+          "id": 3,
+          "type": "tf",
+          "question": "Tom likes staying indoors all day.",
+          "correct": "false"
+        },
+        {
+          "id": 4,
+          "type": "mc",
+          "question": "What are Lily's favorite hobbies?",
+          "correct": "Reading and drawing",
+          "options": [
+            "Playing football and gardening",
+            "Reading and drawing",
+            "Cooking and watching movies",
+            "Planting flowers and pulling weeds"
+          ]
+        },
+        {
+          "id": 5,
+          "type": "tf",
+          "question": "Mom and Dad want to plant new vegetables this afternoon.",
+          "correct": "false"
+        },
+        {
+          "id": 6,
+          "type": "mc",
+          "question": "What activity does 'I' like doing to help Mom and Dad?",
+          "correct": "Watering plants and pulling weeds",
+          "options": [
+            "Playing football",
+            "Reading books",
+            "Watering plants and pulling weeds",
+            "Making pizza"
+          ]
+        },
+        {
+          "id": 7,
+          "type": "tf",
+          "question": "The family dislikes cooking dinner together.",
+          "correct": "false"
+        },
+        {
+          "id": 8,
+          "type": "mc",
+          "question": "What do they want to eat for dinner?",
+          "correct": "Pizza",
+          "options": [
+            "Pasta",
+            "Pizza",
+            "Sandwiches",
+            "Burgers"
+          ]
+        },
+        {
+          "id": 9,
+          "type": "tf",
+          "question": "They want to watch a scary movie tonight.",
+          "correct": "false"
+        },
+        {
+          "id": 10,
+          "type": "mc",
+          "question": "How does the family feel about their weekend routines?",
+          "correct": "They love them",
+          "options": [
+            "They hate them",
+            "They dislike them",
+            "They love them",
+            "They are bored by them"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "Lily's Future Dreams",
+      "emoji": "🌟",
+      "color": "from-indigo-400 to-purple-600",
+      "sentences": [
+        "Lily is a young girl with big dreams.",
+        "She wants to be an astronaut when she grows up.",
+        "Lily loves watching documentaries about space and stars.",
+        "She doesn't like doing chores much, but she always finishes them.",
+        "She wants to travel to different planets one day.",
+        "Lily also wants to learn how to fly a spaceship.",
+        "Her parents want her to study hard at school.",
+        "Lily knows it is important, so she tries her best.",
+        "She likes solving math problems and doing science experiments.",
+        "She doesn't hate writing, but she prefers hands-on activities.",
+        "Next summer, she wants to visit a space museum with her family.",
+        "She hopes to meet a real astronaut there.",
+        "Lily wants to inspire other girls to love science and space.",
+        "She is very excited about her future and all she wants to do."
+      ],
+      "questions": [
+        {
+          "id": 1,
+          "type": "mc",
+          "question": "What does Lily want to be when she grows up?",
+          "correct": "An astronaut",
+          "options": [
+            "A doctor",
+            "A teacher",
+            "An astronaut",
+            "A pilot"
+          ]
+        },
+        {
+          "id": 2,
+          "type": "tf",
+          "question": "Lily hates watching documentaries about space.",
+          "correct": "false"
+        },
+        {
+          "id": 3,
+          "type": "mc",
+          "question": "What does Lily want to do one day?",
+          "correct": "Travel to different planets",
+          "options": [
+            "Stay on Earth",
+            "Travel to different planets",
+            "Become a painter",
+            "Learn to play piano"
+          ]
+        },
+        {
+          "id": 4,
+          "type": "tf",
+          "question": "Lily loves doing chores.",
+          "correct": "false"
+        },
+        {
+          "id": 5,
+          "type": "mc",
+          "question": "What does Lily want to learn to do?",
+          "correct": "Fly a spaceship",
+          "options": [
+            "Cook a new dish",
+            "Drive a car",
+            "Fly a spaceship",
+            "Speak a new language"
+          ]
+        },
+        {
+          "id": 6,
+          "type": "tf",
+          "question": "Lily's parents want her to play more games.",
+          "correct": "false"
+        },
+        {
+          "id": 7,
+          "type": "mc",
+          "question": "Which school subjects does Lily like?",
+          "correct": "Math and science",
+          "options": [
+            "History and art",
+            "Music and drama",
+            "Math and science",
+            "English and geography"
+          ]
+        },
+        {
+          "id": 8,
+          "type": "tf",
+          "question": "Lily prefers writing over hands-on activities.",
+          "correct": "false"
+        },
+        {
+          "id": 9,
+          "type": "mc",
+          "question": "What does Lily want to do next summer?",
+          "correct": "Visit a space museum",
+          "options": [
+            "Go to the beach",
+            "Visit her grandparents",
+            "Visit a space museum",
+            "Learn to swim"
+          ]
+        },
+        {
+          "id": 10,
+          "type": "tf",
+          "question": "Lily is not excited about her future.",
+          "correct": "false"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "Our Animal Friends' Hobbies",
+      "emoji": "🐾",
+      "color": "from-emerald-400 to-teal-600",
+      "sentences": [
+        "Meet our lovely animal friends at the farm.",
+        "Bingo, the dog, loves running in the big green fields.",
+        "He likes chasing after butterflies, but he never catches them.",
+        "Bingo doesn't like taking baths; he tries to hide every time.",
+        "Whiskers, the cat, loves sleeping in sunny spots.",
+        "She also likes watching birds from the window, but she can't fly.",
+        "Whiskers hates getting her fur wet, so she avoids the rain.",
+        "Patches, the cow, likes eating fresh grass all day long.",
+        "She doesn't want to run too much, she prefers to relax.",
+        "Chirp, the bird, loves singing happy songs in the morning.",
+        "She likes flying high in the sky and seeing everything below.",
+        "Chirp hates staying in her cage for too long.",
+        "All our animal friends have different things they like and dislike doing.",
+        "But they all love living peacefully on the farm.",
+        "They want to be happy and enjoy their simple lives."
+      ],
+      "questions": [
+        {
+          "id": 1,
+          "type": "mc",
+          "question": "What does Bingo, the dog, love doing?",
+          "correct": "Running in the fields",
+          "options": [
+            "Sleeping in sunny spots",
+            "Running in the fields",
+            "Taking baths",
+            "Singing happy songs"
+          ]
+        },
+        {
+          "id": 2,
+          "type": "tf",
+          "question": "Bingo likes taking baths.",
+          "correct": "false"
+        },
+        {
+          "id": 3,
+          "type": "mc",
+          "question": "What does Whiskers, the cat, like doing?",
+          "correct": "Sleeping and watching birds",
+          "options": [
+            "Running in the fields",
+            "Chasing butterflies",
+            "Sleeping and watching birds",
+            "Getting her fur wet"
+          ]
+        },
+        {
+          "id": 4,
+          "type": "tf",
+          "question": "Whiskers loves getting her fur wet.",
+          "correct": "false"
+        },
+        {
+          "id": 5,
+          "type": "mc",
+          "question": "What does Patches, the cow, like to eat?",
+          "correct": "Fresh grass",
+          "options": [
+            "Butterflies",
+            "Birds",
+            "Fresh grass",
+            "Sandwiches"
+          ]
+        },
+        {
+          "id": 6,
+          "type": "tf",
+          "question": "Patches wants to run a lot.",
+          "correct": "false"
+        },
+        {
+          "id": 7,
+          "type": "mc",
+          "question": "What does Chirp, the bird, love doing?",
+          "correct": "Singing and flying",
+          "options": [
+            "Sleeping in a cage",
+            "Singing and flying",
+            "Eating grass",
+            "Chasing dogs"
+          ]
+        },
+        {
+          "id": 8,
+          "type": "tf",
+          "question": "Chirp likes staying in her cage for a long time.",
+          "correct": "false"
+        },
+        {
+          "id": 9,
+          "type": "mc",
+          "question": "What do all the animal friends love doing?",
+          "correct": "Living peacefully on the farm",
+          "options": [
+            "Fighting with each other",
+            "Leaving the farm",
+            "Living peacefully on the farm",
+            "Making lots of noise"
+          ]
+        },
+        {
+          "id": 10,
+          "type": "tf",
+          "question": "The animal friends want to be sad.",
+          "correct": "false"
+        }
+      ]
+    }
+  ],
+  "scramble_sentences": [
+    {
+      "id": 1,
+      "words": [
+        "I",
+        "like",
+        "playing",
+        "football",
+        "."
+      ],
+      "hint": "Tôi thích chơi bóng đá."
+    },
+    {
+      "id": 2,
+      "words": [
+        "She",
+        "loves",
+        "reading",
+        "books",
+        "."
+      ],
+      "hint": "Cô ấy yêu thích đọc sách."
+    },
+    {
+      "id": 3,
+      "words": [
+        "He",
+        "hates",
+        "eating",
+        "vegetables",
+        "."
+      ],
+      "hint": "Anh ấy ghét ăn rau củ."
+    },
+    {
+      "id": 4,
+      "words": [
+        "We",
+        "want",
+        "to",
+        "go",
+        "to",
+        "the",
+        "beach",
+        "."
+      ],
+      "hint": "Chúng tôi muốn đi biển."
+    },
+    {
+      "id": 5,
+      "words": [
+        "Do",
+        "you",
+        "like",
+        "swimming",
+        "?"
+      ],
+      "hint": "Bạn có thích bơi lội không?"
+    },
+    {
+      "id": 6,
+      "words": [
+        "They",
+        "don't",
+        "like",
+        "doing",
+        "homework",
+        "."
+      ],
+      "hint": "Họ không thích làm bài tập về nhà."
+    },
+    {
+      "id": 7,
+      "words": [
+        "My",
+        "mom",
+        "wants",
+        "to",
+        "cook",
+        "dinner",
+        "."
+      ],
+      "hint": "Mẹ tôi muốn nấu bữa tối."
+    },
+    {
+      "id": 8,
+      "words": [
+        "He",
+        "loves",
+        "listening",
+        "to",
+        "music",
+        "."
+      ],
+      "hint": "Anh ấy yêu thích nghe nhạc."
+    },
+    {
+      "id": 9,
+      "words": [
+        "I",
+        "hate",
+        "waking",
+        "up",
+        "early",
+        "."
+      ],
+      "hint": "Tôi ghét thức dậy sớm."
+    },
+    {
+      "id": 10,
+      "words": [
+        "She",
+        "wants",
+        "to",
+        "travel",
+        "around",
+        "the",
+        "world",
+        "."
+      ],
+      "hint": "Cô ấy muốn đi du lịch vòng quanh thế giới."
+    },
+    {
+      "id": 11,
+      "words": [
+        "Do",
+        "they",
+        "want",
+        "to",
+        "play",
+        "tennis",
+        "?"
+      ],
+      "hint": "Họ có muốn chơi quần vợt không?"
+    },
+    {
+      "id": 12,
+      "words": [
+        "We",
+        "like",
+        "watching",
+        "cartoons",
+        "."
+      ],
+      "hint": "Chúng tôi thích xem phim hoạt hình."
+    },
+    {
+      "id": 13,
+      "words": [
+        "My",
+        "dad",
+        "hates",
+        "cleaning",
+        "the",
+        "car",
+        "."
+      ],
+      "hint": "Bố tôi ghét rửa xe."
+    },
+    {
+      "id": 14,
+      "words": [
+        "I",
+        "want",
+        "to",
+        "eat",
+        "some",
+        "ice",
+        "cream",
+        "."
+      ],
+      "hint": "Tôi muốn ăn một ít kem."
+    },
+    {
+      "id": 15,
+      "words": [
+        "She",
+        "doesn't",
+        "want",
+        "to",
+        "sing",
+        "."
+      ],
+      "hint": "Cô ấy không muốn hát."
+    }
+  ],
+  "qa_questions": [
+    {
+      "id": 1,
+      "situation": "Bạn của bạn rất thích bơi lội. Bạn muốn hỏi bạn ấy có thích đi bơi không.",
+      "question": "Do you like swimming?",
+      "answers": [
+        "Yes, I love it!",
+        "No, I hate it.",
+        "I want to swim.",
+        "I don't like it."
+      ],
+      "correct": "Yes, I love it!",
+      "explanation": "Câu hỏi 'Do you like...?' dùng để hỏi sở thích. 'Yes, I love it!' thể hiện sự yêu thích mạnh mẽ."
+    },
+    {
+      "id": 2,
+      "situation": "Bạn của bạn muốn đi xem phim. Bạn hỏi bạn ấy có muốn đi cùng không.",
+      "question": "Do you want to go to the cinema?",
+      "answers": [
+        "Yes, I do.",
+        "No, I don't want.",
+        "I like watching movies.",
+        "I hate cinema."
+      ],
+      "correct": "Yes, I do.",
+      "explanation": "Câu hỏi 'Do you want to...?' hỏi mong muốn. 'Yes, I do.' là câu trả lời trực tiếp cho mong muốn."
+    },
+    {
+      "id": 3,
+      "situation": "Bạn của bạn ghét dậy sớm. Bạn hỏi bạn ấy có ghét thức dậy sớm không.",
+      "question": "Do you hate waking up early?",
+      "answers": [
+        "Yes, I do.",
+        "No, I like it.",
+        "I want to wake up early.",
+        "I love sleeping late."
+      ],
+      "correct": "Yes, I do.",
+      "explanation": "Câu hỏi 'Do you hate...?' hỏi về điều ghét bỏ. 'Yes, I do.' xác nhận điều đó."
+    },
+    {
+      "id": 4,
+      "situation": "Bạn của bạn thích chơi game. Bạn muốn hỏi bạn ấy thích chơi game gì.",
+      "question": "What kind of games do you like playing?",
+      "answers": [
+        "I like playing adventure games.",
+        "I want to play games.",
+        "I hate games.",
+        "I love playing."
+      ],
+      "correct": "I like playing adventure games.",
+      "explanation": "Câu hỏi 'What kind of games do you like playing?' hỏi cụ thể về thể loại game yêu thích. 'I like playing adventure games.' trả lời đúng trọng tâm."
+    },
+    {
+      "id": 5,
+      "situation": "Bạn của bạn muốn học một ngôn ngữ mới. Bạn hỏi bạn ấy muốn học ngôn ngữ nào.",
+      "question": "What language do you want to learn?",
+      "answers": [
+        "I want to learn Spanish.",
+        "I like learning.",
+        "I hate languages.",
+        "I learn English."
+      ],
+      "correct": "I want to learn Spanish.",
+      "explanation": "Câu hỏi 'What language do you want to learn?' hỏi cụ thể về ngôn ngữ muốn học. 'I want to learn Spanish.' là câu trả lời phù hợp."
+    },
+    {
+      "id": 6,
+      "situation": "Bạn của bạn không thích làm việc nhà. Bạn hỏi bạn ấy có ghét làm việc nhà không.",
+      "question": "Do you hate doing housework?",
+      "answers": [
+        "Yes, I do.",
+        "No, I don't mind.",
+        "I want to do it.",
+        "I love cleaning."
+      ],
+      "correct": "Yes, I do.",
+      "explanation": "Câu hỏi 'Do you hate...?' hỏi về điều ghét bỏ. 'Yes, I do.' xác nhận điều đó."
+    },
+    {
+      "id": 7,
+      "situation": "Bạn của bạn muốn đi du lịch. Bạn hỏi bạn ấy muốn đi đâu.",
+      "question": "Where do you want to travel?",
+      "answers": [
+        "I want to visit Japan.",
+        "I like traveling.",
+        "I hate traveling.",
+        "I travel a lot."
+      ],
+      "correct": "I want to visit Japan.",
+      "explanation": "Câu hỏi 'Where do you want to travel?' hỏi cụ thể địa điểm muốn đi. 'I want to visit Japan.' trả lời đúng trọng tâm."
+    },
+    {
+      "id": 8,
+      "situation": "Bạn của bạn thích ăn trái cây. Bạn hỏi bạn ấy có thích ăn trái cây không.",
+      "question": "Do you like eating fruit?",
+      "answers": [
+        "Yes, I love all fruits.",
+        "No, I hate fruit.",
+        "I want to eat apples.",
+        "Eating fruit is good."
+      ],
+      "correct": "Yes, I love all fruits.",
+      "explanation": "Câu hỏi 'Do you like...?' hỏi sở thích. 'Yes, I love all fruits.' thể hiện sự yêu thích."
+    },
+    {
+      "id": 9,
+      "situation": "Bạn của bạn muốn mua một món đồ mới. Bạn hỏi bạn ấy muốn mua gì.",
+      "question": "What do you want to buy?",
+      "answers": [
+        "I want to buy a new toy.",
+        "I like shopping.",
+        "I hate buying things.",
+        "I buy books."
+      ],
+      "correct": "I want to buy a new toy.",
+      "explanation": "Câu hỏi 'What do you want to buy?' hỏi cụ thể món đồ muốn mua. 'I want to buy a new toy.' là câu trả lời phù hợp."
+    },
+    {
+      "id": 10,
+      "situation": "Bạn của bạn yêu thích nghe nhạc. Bạn hỏi bạn ấy có thích nghe nhạc không.",
+      "question": "Do you love listening to music?",
+      "answers": [
+        "Yes, it's my passion!",
+        "No, it's boring.",
+        "I want to listen now.",
+        "I don't like music."
+      ],
+      "correct": "Yes, it's my passion!",
+      "explanation": "Câu hỏi 'Do you love...?' hỏi về niềm yêu thích. 'Yes, it's my passion!' thể hiện tình yêu đặc biệt với âm nhạc."
+    },
+    {
+      "id": 11,
+      "situation": "Bạn của bạn muốn làm bánh. Bạn hỏi bạn ấy muốn làm bánh gì.",
+      "question": "What kind of cake do you want to make?",
+      "answers": [
+        "I want to make a chocolate cake.",
+        "I like baking.",
+        "I hate cakes.",
+        "I made a cake."
+      ],
+      "correct": "I want to make a chocolate cake.",
+      "explanation": "Câu hỏi 'What kind of cake do you want to make?' hỏi cụ thể loại bánh muốn làm. 'I want to make a chocolate cake.' trả lời đúng trọng tâm."
+    },
+    {
+      "id": 12,
+      "situation": "Bạn của bạn không thích xem TV. Bạn hỏi bạn ấy có ghét xem TV không.",
+      "question": "Do you hate watching TV?",
+      "answers": [
+        "Yes, I prefer reading.",
+        "No, I like watching it.",
+        "I want to watch a show.",
+        "I watch TV every day."
+      ],
+      "correct": "Yes, I prefer reading.",
+      "explanation": "Câu hỏi 'Do you hate...?' hỏi về điều ghét bỏ. 'Yes, I prefer reading.' thể hiện sự ghét bỏ TV và sở thích khác."
+    },
+    {
+      "id": 13,
+      "situation": "Bạn của bạn muốn giúp đỡ bố mẹ. Bạn hỏi bạn ấy muốn giúp việc nhà gì.",
+      "question": "What housework do you want to help with?",
+      "answers": [
+        "I want to clean my room.",
+        "I like helping.",
+        "I hate housework.",
+        "I helped yesterday."
+      ],
+      "correct": "I want to clean my room.",
+      "explanation": "Câu hỏi 'What housework do you want to help with?' hỏi cụ thể việc muốn giúp. 'I want to clean my room.' trả lời đúng trọng tâm."
+    },
+    {
+      "id": 14,
+      "situation": "Bạn của bạn thích chụp ảnh. Bạn hỏi bạn ấy có thích chụp ảnh không.",
+      "question": "Do you like taking photos?",
+      "answers": [
+        "Yes, I love capturing moments.",
+        "No, I find it boring.",
+        "I want to take a picture.",
+        "Taking photos is my hobby."
+      ],
+      "correct": "Yes, I love capturing moments.",
+      "explanation": "Câu hỏi 'Do you like...?' hỏi sở thích. 'Yes, I love capturing moments.' thể hiện sự yêu thích chụp ảnh."
+    },
+    {
+      "id": 15,
+      "situation": "Bạn của bạn muốn học bơi. Bạn hỏi bạn ấy có muốn học bơi không.",
+      "question": "Do you want to learn to swim?",
+      "answers": [
+        "Yes, I really do!",
+        "No, I can already swim.",
+        "I like swimming.",
+        "I hate water."
+      ],
+      "correct": "Yes, I really do!",
+      "explanation": "Câu hỏi 'Do you want to...?' hỏi mong muốn. 'Yes, I really do!' thể hiện sự mong muốn mạnh mẽ."
+    }
+  ]
+}

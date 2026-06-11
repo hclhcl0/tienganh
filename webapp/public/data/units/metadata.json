@@ -1,0 +1,126 @@
+[
+  {
+    "unit_id": 1,
+    "unit_title": "Personal Pronouns - ‘Be’ - ‘Have (got)’ - ‘Can’",
+    "color": "from-violet-500 to-purple-600",
+    "emoji": "👋"
+  },
+  {
+    "unit_id": 2,
+    "unit_title": "Plurals - This / These - That / Those",
+    "color": "from-emerald-400 to-teal-600",
+    "emoji": "🍎📚"
+  },
+  {
+    "unit_id": 3,
+    "unit_title": "Possessives",
+    "color": "from-pink-500 to-rose-600",
+    "emoji": "🔑"
+  },
+  {
+    "unit_id": 4,
+    "unit_title": "There is / There are - Some / Any",
+    "color": "from-orange-400 to-amber-500",
+    "emoji": "🛒"
+  },
+  {
+    "unit_id": 101,
+    "unit_title": "Progress Test 1 (Units 1-4)",
+    "color": "from-orange-400 to-yellow-500",
+    "emoji": "🏁",
+    "type": "revision"
+  },
+  {
+    "unit_id": 5,
+    "unit_title": "Present Continuous",
+    "color": "from-emerald-400 to-teal-600",
+    "emoji": "🏃‍♀️"
+  },
+  {
+    "unit_id": 6,
+    "unit_title": "Present Simple",
+    "color": "from-emerald-400 to-teal-600",
+    "emoji": "⏰"
+  },
+  {
+    "unit_id": 7,
+    "unit_title": "The Imperative",
+    "color": "from-sky-400 to-blue-600",
+    "emoji": "🗣️"
+  },
+  {
+    "unit_id": 8,
+    "unit_title": "Prepositions of Place",
+    "color": "from-emerald-400 to-teal-600",
+    "emoji": "📍"
+  },
+  {
+    "unit_id": 102,
+    "unit_title": "Progress Test 2 (Units 5-8)",
+    "color": "from-purple-500 to-indigo-600",
+    "emoji": "🏁",
+    "type": "revision"
+  },
+  {
+    "unit_id": 9,
+    "unit_title": "Prepositions of Time",
+    "color": "from-amber-400 to-orange-500",
+    "emoji": "⏰"
+  },
+  {
+    "unit_id": 10,
+    "unit_title": "How much - How many",
+    "color": "from-pink-500 to-rose-600",
+    "emoji": "🍎🛒"
+  },
+  {
+    "unit_id": 11,
+    "unit_title": "'Be going to'",
+    "color": "from-violet-400 to-purple-600",
+    "emoji": "🗺️"
+  },
+  {
+    "unit_id": 12,
+    "unit_title": "Likes, Dislikes & What We Want To Do",
+    "color": "from-pink-500 to-rose-600",
+    "emoji": "💖"
+  },
+  {
+    "unit_id": 103,
+    "unit_title": "Progress Test 3 (Units 9-12)",
+    "color": "from-purple-500 to-indigo-600",
+    "emoji": "🏁",
+    "type": "revision"
+  },
+  {
+    "unit_id": 13,
+    "unit_title": "Must - Mustn't - Have to - Shall - May",
+    "color": "from-violet-400 to-purple-600",
+    "emoji": "📝"
+  },
+  {
+    "unit_id": 14,
+    "unit_title": "Past Simple (Was - Were)",
+    "color": "from-violet-400 to-purple-600",
+    "emoji": "🕰️"
+  },
+  {
+    "unit_id": 15,
+    "unit_title": "Past Simple (Had - Could)",
+    "color": "from-violet-400 to-purple-600",
+    "emoji": "🕰️"
+  },
+  {
+    "unit_id": 16,
+    "unit_title": "Past Simple (Regular Verbs)",
+    "color": "from-sky-400 to-blue-600",
+    "emoji": "⏳"
+  },
+  {
+    "unit_id": 104,
+    "unit_title": "Progress Test 4 (Units 13-16)",
+    "color": "from-amber-500 to-orange-600",
+    "emoji": "🏁",
+    "type": "revision"
+  }
+]

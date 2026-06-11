@@ -1,0 +1,717 @@
+{
+  "unit_id": 102,
+  "unit_title": "Progress Test 2 (Units 5-8)",
+  "type": "revision",
+  "emoji": "🏁",
+  "color": "from-purple-500 to-indigo-600",
+  "vocabulary": [
+    {
+      "word": "sweater",
+      "meaning": "áo len",
+      "phonetic": "/ˈswɛtər/",
+      "pronunciation_guide": "suét-tơ"
+    },
+    {
+      "word": "umbrella",
+      "meaning": "ô, dù",
+      "phonetic": "/ʌmˈbrɛlə/",
+      "pronunciation_guide": "ăm-bré-la"
+    },
+    {
+      "word": "cook",
+      "meaning": "nấu ăn",
+      "phonetic": "/kʊk/",
+      "pronunciation_guide": "kúk"
+    },
+    {
+      "word": "dinner",
+      "meaning": "bữa tối",
+      "phonetic": "/ˈdɪnər/",
+      "pronunciation_guide": "đin-nơ"
+    },
+    {
+      "word": "garden",
+      "meaning": "khu vườn",
+      "phonetic": "/ˈɡɑːrdən/",
+      "pronunciation_guide": "ga-đơn"
+    },
+    {
+      "word": "fix",
+      "meaning": "sửa chữa",
+      "phonetic": "/fɪks/",
+      "pronunciation_guide": "fíks"
+    },
+    {
+      "word": "meal",
+      "meaning": "bữa ăn",
+      "phonetic": "/miːl/",
+      "pronunciation_guide": "mìu"
+    },
+    {
+      "word": "lemon",
+      "meaning": "quả chanh",
+      "phonetic": "/ˈlɛmən/",
+      "pronunciation_guide": "le-mần"
+    },
+    {
+      "word": "chicken",
+      "meaning": "thịt gà",
+      "phonetic": "/ˈtʃɪkɪn/",
+      "pronunciation_guide": "chík-kìn"
+    },
+    {
+      "word": "stamp",
+      "meaning": "dậm chân",
+      "phonetic": "/stæmp/",
+      "pronunciation_guide": "stam"
+    },
+    {
+      "word": "poster",
+      "meaning": "áp phích, tranh ảnh",
+      "phonetic": "/ˈpoʊstər/",
+      "pronunciation_guide": "pôs-tơ"
+    },
+    {
+      "word": "wardrobe",
+      "meaning": "tủ quần áo",
+      "phonetic": "/ˈwɔːrˌdroʊb/",
+      "pronunciation_guide": "wôr-đrôub"
+    },
+    {
+      "word": "supermarket",
+      "meaning": "siêu thị",
+      "phonetic": "/ˈsuːpərˌmɑːrkɪt/",
+      "pronunciation_guide": "su-pơ-má-kịt"
+    },
+    {
+      "word": "greengrocer's",
+      "meaning": "cửa hàng rau quả",
+      "phonetic": "/ˈɡriːnˌɡroʊsərz/",
+      "pronunciation_guide": "grìn-grô-sơrz"
+    },
+    {
+      "word": "cafe",
+      "meaning": "quán cà phê",
+      "phonetic": "/kæˈfeɪ/",
+      "pronunciation_guide": "ka-fê"
+    }
+  ],
+  "grammar": {
+    "structure": "Tổng hợp các điểm ngữ pháp chính từ Unit 5 đến Unit 8 bao gồm: Hiện tại tiếp diễn (Present Continuous) cho hành động đang xảy ra; Hiện tại đơn (Present Simple) cho thói quen và sự thật; Thể mệnh lệnh (Imperative) để ra lệnh hoặc hướng dẫn; Giới từ chỉ nơi chốn (Prepositions of Place) để xác định vị trí; và ôn tập Đại từ sở hữu & tính từ sở hữu, động từ 'to be' và 'have got'.",
+    "examples": [
+      "She is reading a book now.",
+      "They always play football on Sundays.",
+      "Don't run in the corridor!",
+      "The cat is sleeping under the table.",
+      "This book is mine.",
+      "Where are the trees? They're behind the house."
+    ]
+  },
+  "quiz_questions": [
+    {
+      "id": 1,
+      "question": "This book is ___.",
+      "options": [
+        "my",
+        "mine",
+        "her",
+        "his"
+      ],
+      "correct": "mine",
+      "explanation": "Đại từ sở hữu 'mine' được dùng khi không có danh từ theo sau."
+    },
+    {
+      "id": 2,
+      "question": "Mr Smith is ___ teacher.",
+      "options": [
+        "their",
+        "theirs",
+        "our",
+        "ours"
+      ],
+      "correct": "their",
+      "explanation": "Tính từ sở hữu 'their' đứng trước danh từ 'teacher'."
+    },
+    {
+      "id": 3,
+      "question": "This is ___ house.",
+      "options": [
+        "our",
+        "ours",
+        "my",
+        "mine"
+      ],
+      "correct": "our",
+      "explanation": "Tính từ sở hữu 'our' đứng trước danh từ 'house'."
+    },
+    {
+      "id": 4,
+      "question": "___ dog is black and white.",
+      "options": [
+        "My",
+        "Mine",
+        "His",
+        "Hers"
+      ],
+      "correct": "My",
+      "explanation": "Tính từ sở hữu 'My' đứng trước danh từ 'dog'."
+    },
+    {
+      "id": 5,
+      "question": "Look at ___ new bike!",
+      "options": [
+        "his",
+        "hers",
+        "my",
+        "mine"
+      ],
+      "correct": "his",
+      "explanation": "Tính từ sở hữu 'his' đứng trước danh từ 'bike'."
+    },
+    {
+      "id": 6,
+      "question": "That dog is ___.",
+      "options": [
+        "their",
+        "theirs",
+        "our",
+        "ours"
+      ],
+      "correct": "their",
+      "explanation": "Tính từ sở hữu 'their' đứng trước danh từ bị ẩn 'dog'."
+    },
+    {
+      "id": 7,
+      "question": "Miss Jones is ___ teacher.",
+      "options": [
+        "our",
+        "ours",
+        "my",
+        "mine"
+      ],
+      "correct": "our",
+      "explanation": "Tính từ sở hữu 'our' đứng trước danh từ 'teacher'."
+    },
+    {
+      "id": 8,
+      "question": "These are Kim's glasses. They're ___.",
+      "options": [
+        "her",
+        "hers",
+        "my",
+        "mine"
+      ],
+      "correct": "hers",
+      "explanation": "Đại từ sở hữu 'hers' được dùng khi không có danh từ theo sau."
+    },
+    {
+      "id": 9,
+      "question": "The red dress is ___.",
+      "options": [
+        "my",
+        "mine",
+        "her",
+        "his"
+      ],
+      "correct": "my",
+      "explanation": "Tính từ sở hữu 'my' đứng trước danh từ 'dress' bị ẩn."
+    },
+    {
+      "id": 10,
+      "question": "There is a poster ___ the bed. (Poster trên tường, phía trên giường)",
+      "options": [
+        "above",
+        "on",
+        "in",
+        "under"
+      ],
+      "correct": "on",
+      "explanation": "'On' được dùng để chỉ vật ở trên bề mặt (tường), mặc dù vị trí là phía trên giường."
+    },
+    {
+      "id": 11,
+      "question": "There is a book ___ the bed.",
+      "options": [
+        "on",
+        "in",
+        "under",
+        "next to"
+      ],
+      "correct": "under",
+      "explanation": "'Under' chỉ vị trí ở bên dưới."
+    },
+    {
+      "id": 12,
+      "question": "There is an umbrella ___ the bed.",
+      "options": [
+        "on",
+        "in",
+        "under",
+        "behind"
+      ],
+      "correct": "under",
+      "explanation": "'Under' chỉ vị trí ở bên dưới."
+    },
+    {
+      "id": 13,
+      "question": "There is a desk ___ the bed.",
+      "options": [
+        "in",
+        "on",
+        "behind",
+        "next to"
+      ],
+      "correct": "next to",
+      "explanation": "'Next to' chỉ vị trí ở bên cạnh."
+    },
+    {
+      "id": 14,
+      "question": "There is a box ___ the two chairs.",
+      "options": [
+        "opposite",
+        "between",
+        "next to",
+        "in front of"
+      ],
+      "correct": "between",
+      "explanation": "'Between' chỉ vị trí ở giữa hai vật."
+    },
+    {
+      "id": 15,
+      "question": "Helen: Hello, Nadia. What ___ (you/do)?",
+      "options": [
+        "are you do",
+        "are you doing",
+        "do you do",
+        "is you doing"
+      ],
+      "correct": "are you doing",
+      "explanation": "Thì hiện tại tiếp diễn dùng để hỏi về hành động đang xảy ra: 'What are you doing?'"
+    },
+    {
+      "id": 16,
+      "question": "Nadia: I ___ dinner.",
+      "options": [
+        "am cooking",
+        "cook",
+        "cooks",
+        "is cooking"
+      ],
+      "correct": "am cooking",
+      "explanation": "Trả lời cho câu hỏi thì hiện tại tiếp diễn, dùng 'am cooking'."
+    },
+    {
+      "id": 17,
+      "question": "Helen: But you ___ dinner on Saturdays. You always ___ out.",
+      "options": [
+        "never cook / eat",
+        "don't cook / eat",
+        "cook never / eat",
+        "cook / always eat"
+      ],
+      "correct": "never cook / eat",
+      "explanation": "Thì hiện tại đơn diễn tả thói quen. 'You never cook' và 'You always eat out'."
+    },
+    {
+      "id": 18,
+      "question": "Nadia: Not today. My grandson Matthew ___ here. He ___ my garage door.",
+      "options": [
+        "is / is fixing",
+        "are / fix",
+        "is / fix",
+        "is / fixes"
+      ],
+      "correct": "is / is fixing",
+      "explanation": "Sử dụng thì hiện tại tiếp diễn để diễn tả hành động đang xảy ra ('is here' và 'is fixing')."
+    },
+    {
+      "id": 19,
+      "question": "I ___ his favourite meal, lemon chicken.",
+      "options": [
+        "make",
+        "am making",
+        "makes",
+        "is making"
+      ],
+      "correct": "am making",
+      "explanation": "Đây là hành động đang diễn ra, dùng thì hiện tại tiếp diễn."
+    }
+  ],
+  "scramble_sentences": [
+    {
+      "id": 1,
+      "words": [
+        "She",
+        "is",
+        "reading",
+        "a",
+        "book",
+        "now."
+      ],
+      "hint": "Cô ấy đang đọc một cuốn sách bây giờ."
+    },
+    {
+      "id": 2,
+      "words": [
+        "They",
+        "always",
+        "play",
+        "football",
+        "on",
+        "Sundays."
+      ],
+      "hint": "Họ luôn chơi bóng đá vào Chủ Nhật."
+    },
+    {
+      "id": 3,
+      "words": [
+        "Don't",
+        "run",
+        "in",
+        "the",
+        "corridor!"
+      ],
+      "hint": "Đừng chạy trong hành lang!"
+    },
+    {
+      "id": 4,
+      "words": [
+        "The",
+        "cat",
+        "is",
+        "sleeping",
+        "under",
+        "the",
+        "table."
+      ],
+      "hint": "Con mèo đang ngủ dưới gầm bàn."
+    },
+    {
+      "id": 5,
+      "words": [
+        "He",
+        "has",
+        "got",
+        "blue",
+        "eyes",
+        "and",
+        "fair",
+        "hair."
+      ],
+      "hint": "Anh ấy có đôi mắt xanh và mái tóc vàng."
+    },
+    {
+      "id": 6,
+      "words": [
+        "I",
+        "can",
+        "swim",
+        "very",
+        "well."
+      ],
+      "hint": "Tôi có thể bơi rất giỏi."
+    },
+    {
+      "id": 7,
+      "words": [
+        "The",
+        "books",
+        "are",
+        "on",
+        "the",
+        "shelf."
+      ],
+      "hint": "Những cuốn sách ở trên kệ."
+    },
+    {
+      "id": 8,
+      "words": [
+        "She",
+        "doesn't",
+        "like",
+        "eating",
+        "fish."
+      ],
+      "hint": "Cô ấy không thích ăn cá."
+    },
+    {
+      "id": 9,
+      "words": [
+        "Please",
+        "sit",
+        "down",
+        "quietly."
+      ],
+      "hint": "Xin vui lòng ngồi xuống một cách yên lặng."
+    },
+    {
+      "id": 10,
+      "words": [
+        "My",
+        "mum",
+        "usually",
+        "cooks",
+        "dinner",
+        "at",
+        "7",
+        "pm."
+      ],
+      "hint": "Mẹ tôi thường nấu bữa tối vào lúc 7 giờ tối."
+    },
+    {
+      "id": 11,
+      "words": [
+        "Are",
+        "you",
+        "watching",
+        "TV",
+        "at",
+        "the",
+        "moment?"
+      ],
+      "hint": "Bạn đang xem TV lúc này phải không?"
+    },
+    {
+      "id": 12,
+      "words": [
+        "The",
+        "boy",
+        "is",
+        "behind",
+        "the",
+        "tree."
+      ],
+      "hint": "Cậu bé đang ở phía sau cái cây."
+    },
+    {
+      "id": 13,
+      "words": [
+        "We",
+        "are",
+        "from",
+        "Spain."
+      ],
+      "hint": "Chúng tôi đến từ Tây Ban Nha."
+    },
+    {
+      "id": 14,
+      "words": [
+        "Has",
+        "she",
+        "got",
+        "a",
+        "new",
+        "bike?"
+      ],
+      "hint": "Cô ấy có một chiếc xe đạp mới không?"
+    },
+    {
+      "id": 15,
+      "words": [
+        "Listen!",
+        "The",
+        "birds",
+        "are",
+        "singing."
+      ],
+      "hint": "Nghe kìa! Những con chim đang hót."
+    }
+  ],
+  "qa_questions": [
+    {
+      "id": 1,
+      "situation": "Bạn thấy một người bạn đang rất buồn.",
+      "question": "What's wrong? Why are you crying?",
+      "answers": [
+        "I'm sad.",
+        "I'm happy.",
+        "I'm playing.",
+        "I'm good."
+      ],
+      "correct": "I'm sad.",
+      "explanation": "Hỏi về lý do khóc, câu trả lời phù hợp là 'Tôi buồn'."
+    },
+    {
+      "id": 2,
+      "situation": "Bạn muốn biết bạn mình có thích chơi game không.",
+      "question": "Do you like playing computer games?",
+      "answers": [
+        "Yes, I do.",
+        "No, I am.",
+        "Yes, I am.",
+        "No, I don't."
+      ],
+      "correct": "Yes, I do.",
+      "explanation": "Hỏi bằng 'Do you like', trả lời 'Yes, I do' hoặc 'No, I don't'."
+    },
+    {
+      "id": 3,
+      "situation": "Bạn thấy mẹ bạn đang nấu ăn. Bạn muốn hỏi bà đang làm gì.",
+      "question": "What are you cooking, Mum?",
+      "answers": [
+        "I cook dinner.",
+        "I'm cooking pasta.",
+        "I cooked a cake.",
+        "I will cook soup."
+      ],
+      "correct": "I'm cooking pasta.",
+      "explanation": "Hành động đang xảy ra, dùng thì hiện tại tiếp diễn."
+    },
+    {
+      "id": 4,
+      "situation": "Bạn muốn xin phép cô giáo ra ngoài.",
+      "question": "May I go out, please?",
+      "answers": [
+        "Yes, I go.",
+        "No, you can't.",
+        "Yes, you may.",
+        "No, you don't."
+      ],
+      "correct": "Yes, you may.",
+      "explanation": "Xin phép dùng 'May I', trả lời bằng 'Yes, you may' hoặc 'No, you may not'."
+    },
+    {
+      "id": 5,
+      "situation": "Bạn muốn nhắc nhở em mình không được chạy trong nhà.",
+      "question": "Don't run in the house!",
+      "answers": [
+        "Okay.",
+        "I'm running.",
+        "I will run.",
+        "You can't."
+      ],
+      "correct": "Okay.",
+      "explanation": "Đây là một câu mệnh lệnh, trả lời 'Vâng' hoặc 'Được ạ'."
+    },
+    {
+      "id": 6,
+      "situation": "Bạn thấy một quả bóng dưới gầm bàn. Bạn muốn hỏi nó ở đâu.",
+      "question": "Where is the ball?",
+      "answers": [
+        "It's on the table.",
+        "It's under the table.",
+        "It's in the box.",
+        "It's next to the chair."
+      ],
+      "correct": "It's under the table.",
+      "explanation": "Sử dụng giới từ chỉ vị trí 'under'."
+    },
+    {
+      "id": 7,
+      "situation": "Bạn muốn biết bạn mình có anh trai hay em trai không.",
+      "question": "Have you got any brothers?",
+      "answers": [
+        "Yes, I am.",
+        "Yes, I have.",
+        "No, I don't.",
+        "Yes, I do."
+      ],
+      "correct": "Yes, I have.",
+      "explanation": "Hỏi bằng 'Have you got', trả lời 'Yes, I have' hoặc 'No, I haven't'."
+    },
+    {
+      "id": 8,
+      "situation": "Bạn đang ở thư viện và muốn nói chuyện với bạn mình.",
+      "question": "We must be quiet in the library.",
+      "answers": [
+        "Yes, we are.",
+        "Okay, I will be quiet.",
+        "No, we mustn't.",
+        "I'm talking."
+      ],
+      "correct": "Okay, I will be quiet.",
+      "explanation": "'Must' diễn tả sự bắt buộc, câu trả lời thể hiện sự tuân thủ."
+    },
+    {
+      "id": 9,
+      "situation": "Bạn thấy bạn mình đang chơi tennis.",
+      "question": "What are you doing?",
+      "answers": [
+        "I play tennis.",
+        "I'm playing tennis.",
+        "I played tennis.",
+        "I like tennis."
+      ],
+      "correct": "I'm playing tennis.",
+      "explanation": "Hỏi về hành động đang diễn ra, dùng thì hiện tại tiếp diễn."
+    },
+    {
+      "id": 10,
+      "situation": "Bạn muốn biết liệu bạn mình có thể bơi khi còn nhỏ không.",
+      "question": "Could you swim when you were five?",
+      "answers": [
+        "Yes, I can.",
+        "No, I couldn't.",
+        "Yes, I do.",
+        "No, I wasn't."
+      ],
+      "correct": "No, I couldn't.",
+      "explanation": "Hỏi về khả năng trong quá khứ dùng 'Could', trả lời 'Yes, I could' hoặc 'No, I couldn't'."
+    },
+    {
+      "id": 11,
+      "situation": "Bạn muốn hỏi bạn mình có thích đọc truyện tranh không.",
+      "question": "Do you like reading comics?",
+      "answers": [
+        "Yes, I like.",
+        "No, I don't.",
+        "Yes, I am.",
+        "No, I didn't."
+      ],
+      "correct": "No, I don't.",
+      "explanation": "Hỏi về sở thích, dùng 'Do you like', trả lời 'Yes, I do' hoặc 'No, I don't'."
+    },
+    {
+      "id": 12,
+      "situation": "Bạn thấy quả táo ở trên bàn.",
+      "question": "Where is the apple?",
+      "answers": [
+        "It's in the basket.",
+        "It's on the table.",
+        "It's under the chair.",
+        "It's behind the box."
+      ],
+      "correct": "It's on the table.",
+      "explanation": "Sử dụng giới từ chỉ vị trí 'on'."
+    },
+    {
+      "id": 13,
+      "situation": "Bạn thấy một cái váy màu hồng. Bạn muốn hỏi đó là của ai.",
+      "question": "Whose dress is this?",
+      "answers": [
+        "It's my.",
+        "It's mine.",
+        "It's her.",
+        "It's our."
+      ],
+      "correct": "It's mine.",
+      "explanation": "Hỏi về sở hữu, dùng đại từ sở hữu 'mine'."
+    },
+    {
+      "id": 14,
+      "situation": "Bạn muốn đề nghị giúp mẹ rửa bát.",
+      "question": "Shall I wash the dishes?",
+      "answers": [
+        "Yes, I will.",
+        "No, you must not.",
+        "Yes, please.",
+        "No, you can't."
+      ],
+      "correct": "Yes, please.",
+      "explanation": "Đề nghị giúp đỡ dùng 'Shall I', câu trả lời chấp thuận là 'Yes, please'."
+    },
+    {
+      "id": 15,
+      "situation": "Bạn muốn nói với bạn mình rằng bạn không thể nhìn thấy anh ta.",
+      "question": "I can't see you.",
+      "answers": [
+        "I'm here.",
+        "I'm hiding.",
+        "You can see.",
+        "I see you."
+      ],
+      "correct": "I'm hiding.",
+      "explanation": "Giải thích lý do không nhìn thấy là 'Tôi đang trốn'."
+    }
+  ]
+}

@@ -1,0 +1,915 @@
+{
+  "unit_id": 10,
+  "unit_title": "How much - How many",
+  "emoji": "🍎🛒",
+  "color": "from-pink-500 to-rose-600",
+  "vocabulary": [
+    {
+      "word": "bread",
+      "meaning": "bánh mì (danh từ không đếm được)",
+      "phonetic": "/brɛd/",
+      "pronunciation_guide": "đọc như brét"
+    },
+    {
+      "word": "lemon",
+      "meaning": "quả chanh (danh từ đếm được)",
+      "phonetic": "/ˈlɛmən/",
+      "pronunciation_guide": "đọc như lem-ần"
+    },
+    {
+      "word": "water",
+      "meaning": "nước (danh từ không đếm được)",
+      "phonetic": "/ˈwɔːtər/",
+      "pronunciation_guide": "đọc như wó-tờ"
+    },
+    {
+      "word": "milk",
+      "meaning": "sữa (danh từ không đếm được)",
+      "phonetic": "/mɪlk/",
+      "pronunciation_guide": "đọc như mịlk"
+    },
+    {
+      "word": "cheese",
+      "meaning": "phô mai (danh từ không đếm được)",
+      "phonetic": "/tʃiːz/",
+      "pronunciation_guide": "đọc như chìz"
+    },
+    {
+      "word": "pasta",
+      "meaning": "mì ống (danh từ không đếm được)",
+      "phonetic": "/ˈpæstə/",
+      "pronunciation_guide": "đọc như pá-stờ"
+    },
+    {
+      "word": "meat",
+      "meaning": "thịt (danh từ không đếm được)",
+      "phonetic": "/miːt/",
+      "pronunciation_guide": "đọc như mìt"
+    },
+    {
+      "word": "coffee",
+      "meaning": "cà phê (danh từ không đếm được)",
+      "phonetic": "/ˈkɒfi/",
+      "pronunciation_guide": "đọc như có-fi"
+    },
+    {
+      "word": "potato",
+      "meaning": "khoai tây (danh từ đếm được)",
+      "phonetic": "/pəˈteɪtoʊ/",
+      "pronunciation_guide": "đọc như pơ-tây-tô"
+    },
+    {
+      "word": "burger",
+      "meaning": "bánh kẹp thịt (danh từ đếm được)",
+      "phonetic": "/ˈbɜːrɡər/",
+      "pronunciation_guide": "đọc như bơ-gờ"
+    },
+    {
+      "word": "soup",
+      "meaning": "súp (danh từ không đếm được)",
+      "phonetic": "/suːp/",
+      "pronunciation_guide": "đọc như súp"
+    },
+    {
+      "word": "apple",
+      "meaning": "quả táo (danh từ đếm được)",
+      "phonetic": "/ˈæpl/",
+      "pronunciation_guide": "đọc như é-pồ"
+    },
+    {
+      "word": "strawberry",
+      "meaning": "quả dâu tây (danh từ đếm được)",
+      "phonetic": "/ˈstrɔːbəri/",
+      "pronunciation_guide": "đọc như stró-be-ri"
+    },
+    {
+      "word": "banana",
+      "meaning": "quả chuối (danh từ đếm được)",
+      "phonetic": "/bəˈnɑːnə/",
+      "pronunciation_guide": "đọc như bơ-na-nờ"
+    },
+    {
+      "word": "yoghurt",
+      "meaning": "sữa chua (danh từ không đếm được)",
+      "phonetic": "/ˈjoʊɡərt/",
+      "pronunciation_guide": "đọc như yô-gợt"
+    },
+    {
+      "word": "honey",
+      "meaning": "mật ong (danh từ không đếm được)",
+      "phonetic": "/ˈhʌni/",
+      "pronunciation_guide": "đọc như hă-ni"
+    },
+    {
+      "word": "sugar",
+      "meaning": "đường (danh từ không đếm được)",
+      "phonetic": "/ˈʃʊɡər/",
+      "pronunciation_guide": "đọc như shú-gờ"
+    },
+    {
+      "word": "flour",
+      "meaning": "bột mì (danh từ không đếm được)",
+      "phonetic": "/flaʊər/",
+      "pronunciation_guide": "đọc như flau-ờ"
+    },
+    {
+      "word": "cereal",
+      "meaning": "ngũ cốc (danh từ không đếm được)",
+      "phonetic": "/ˈsɪəriəl/",
+      "pronunciation_guide": "đọc như xi-ri-ờl"
+    },
+    {
+      "word": "jam",
+      "meaning": "mứt (danh từ không đếm được)",
+      "phonetic": "/dʒæm/",
+      "pronunciation_guide": "đọc như djem"
+    },
+    {
+      "word": "carton",
+      "meaning": "hộp giấy (ví dụ: hộp sữa)",
+      "phonetic": "/ˈkɑːrtən/",
+      "pronunciation_guide": "đọc như ca-tơn"
+    },
+    {
+      "word": "slice",
+      "meaning": "lát (ví dụ: một lát bánh mì)",
+      "phonetic": "/slaɪs/",
+      "pronunciation_guide": "đọc như slaiz"
+    }
+  ],
+  "grammar": {
+    "structure": "1. Hỏi số lượng cho danh từ đếm được (Countable Nouns):\n   Công thức: How many + danh từ đếm được số nhiều + (do/does) + S + V?\n   Ví dụ: How many apples do you want?\n2. Hỏi số lượng cho danh từ không đếm được (Uncountable Nouns):\n   Công thức: How much + danh từ không đếm được + (do/does) + S + V?\n   Ví dụ: How much milk is there?",
+    "examples": [
+      "How many trees can you see?",
+      "How much money have you got?",
+      "How many eggs are there in the fridge?",
+      "How much bread have we got?",
+      "How much milk is there in the carton?",
+      "How many boys are there in your class?",
+      "How much butter is there?",
+      "How many books has he got?"
+    ]
+  },
+  "listening_passages": [
+    {
+      "id": 1,
+      "title": "A Picnic at the Park",
+      "emoji": "🧺🌳",
+      "color": "from-emerald-400 to-teal-600",
+      "sentences": [
+        "Today is a sunny day!",
+        "My family and I are going for a picnic in the park.",
+        "We need to prepare a lot of food.",
+        "First, we need some sandwiches.",
+        "How many sandwiches shall we make?",
+        "I think ten sandwiches are enough for all of us.",
+        "Next, we need some juice and water.",
+        "How much juice do we have?",
+        "We have two bottles of orange juice.",
+        "That's good! And how much water is there?",
+        "We have one big bottle of water.",
+        "Don't forget the apples and biscuits!",
+        "How many apples should we bring?",
+        "Let's bring five red apples.",
+        "And how many biscuits do we need? A lot!"
+      ],
+      "questions": [
+        {
+          "id": 1,
+          "type": "mc",
+          "question": "Where are they going for a picnic?",
+          "correct": "In the park",
+          "options": [
+            "At home",
+            "In the park",
+            "To the supermarket",
+            "To the cinema"
+          ]
+        },
+        {
+          "id": 2,
+          "type": "mc",
+          "question": "How many sandwiches do they plan to make?",
+          "correct": "Ten",
+          "options": [
+            "Five",
+            "Eight",
+            "Ten",
+            "Twelve"
+          ]
+        },
+        {
+          "id": 3,
+          "type": "mc",
+          "question": "What kind of juice do they have?",
+          "correct": "Orange juice",
+          "options": [
+            "Apple juice",
+            "Grape juice",
+            "Orange juice",
+            "Lemonade"
+          ]
+        },
+        {
+          "id": 4,
+          "type": "tf",
+          "question": "They have only a small bottle of water.",
+          "correct": "false",
+          "options": []
+        },
+        {
+          "id": 5,
+          "type": "mc",
+          "question": "What color are the apples they should bring?",
+          "correct": "Red",
+          "options": [
+            "Green",
+            "Yellow",
+            "Red",
+            "Green and yellow"
+          ]
+        },
+        {
+          "id": 6,
+          "type": "tf",
+          "question": "They need only a few biscuits.",
+          "correct": "false",
+          "options": []
+        },
+        {
+          "id": 7,
+          "type": "tf",
+          "question": "The weather is cloudy today.",
+          "correct": "false",
+          "options": []
+        },
+        {
+          "id": 8,
+          "type": "mc",
+          "question": "How many apples should they bring?",
+          "correct": "Five",
+          "options": [
+            "Three",
+            "Four",
+            "Five",
+            "Six"
+          ]
+        },
+        {
+          "id": 9,
+          "type": "tf",
+          "question": "The family is not going for a picnic.",
+          "correct": "false",
+          "options": []
+        },
+        {
+          "id": 10,
+          "type": "tf",
+          "question": "They have three bottles of orange juice.",
+          "correct": "false",
+          "options": []
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "Making Dinner",
+      "emoji": "🍲👩‍🍳",
+      "color": "from-sky-400 to-blue-600",
+      "sentences": [
+        "Mom is in the kitchen.",
+        "She is making dinner for our family tonight.",
+        "I want to help her.",
+        "Mom, how much meat do we need?",
+        "We need one kilo of meat.",
+        "And how many potatoes should I peel?",
+        "Please peel eight potatoes.",
+        "Do we have any cheese for the pasta?",
+        "Yes, we have a big piece of cheese.",
+        "How much pasta are we cooking?",
+        "We are cooking a lot of pasta.",
+        "Don't forget the carrots.",
+        "How many carrots are in the fridge?",
+        "There are five carrots.",
+        "Great, dinner will be delicious!"
+      ],
+      "questions": [
+        {
+          "id": 1,
+          "type": "mc",
+          "question": "Who is making dinner?",
+          "correct": "Mom",
+          "options": [
+            "Dad",
+            "The child",
+            "Mom",
+            "The helper"
+          ]
+        },
+        {
+          "id": 2,
+          "type": "mc",
+          "question": "How much meat do they need?",
+          "correct": "One kilo",
+          "options": [
+            "Two kilos",
+            "Half a kilo",
+            "One kilo",
+            "A lot of meat"
+          ]
+        },
+        {
+          "id": 3,
+          "type": "mc",
+          "question": "How many potatoes should be peeled?",
+          "correct": "Eight",
+          "options": [
+            "Five",
+            "Six",
+            "Seven",
+            "Eight"
+          ]
+        },
+        {
+          "id": 4,
+          "type": "tf",
+          "question": "They don't have any cheese.",
+          "correct": "false",
+          "options": []
+        },
+        {
+          "id": 5,
+          "type": "mc",
+          "question": "How much pasta are they cooking?",
+          "correct": "A lot",
+          "options": [
+            "A little",
+            "Not much",
+            "A lot",
+            "No pasta"
+          ]
+        },
+        {
+          "id": 6,
+          "type": "tf",
+          "question": "There are ten carrots in the fridge.",
+          "correct": "false",
+          "options": []
+        },
+        {
+          "id": 7,
+          "type": "tf",
+          "question": "The dinner will be bad.",
+          "correct": "false",
+          "options": []
+        },
+        {
+          "id": 8,
+          "type": "mc",
+          "question": "What is the child helping Mom with?",
+          "correct": "Making dinner",
+          "options": [
+            "Doing homework",
+            "Cleaning the house",
+            "Making dinner",
+            "Watching TV"
+          ]
+        },
+        {
+          "id": 9,
+          "type": "tf",
+          "question": "They need to buy more cheese.",
+          "correct": "false",
+          "options": []
+        },
+        {
+          "id": 10,
+          "type": "tf",
+          "question": "Mom is making breakfast.",
+          "correct": "false",
+          "options": []
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "The Birthday Party",
+      "emoji": "🎂🎉",
+      "color": "from-violet-400 to-purple-600",
+      "sentences": [
+        "It's Lily's birthday tomorrow!",
+        "We are planning a big party for her.",
+        "My mom is buying a cake.",
+        "How much cake does she need?",
+        "She needs a big cake for twenty people.",
+        "We also need some ice cream.",
+        "How much ice cream do we have?",
+        "We have five cartons of ice cream.",
+        "That sounds good! What about drinks?",
+        "How many bottles of cola are there?",
+        "There are four bottles.",
+        "And how much orange juice do we need?",
+        "We need two cartons of orange juice.",
+        "We also need many lollipops and chips for the kids.",
+        "It will be a super fun party!"
+      ],
+      "questions": [
+        {
+          "id": 1,
+          "type": "tf",
+          "question": "Lily's birthday is today.",
+          "correct": "false",
+          "options": []
+        },
+        {
+          "id": 2,
+          "type": "mc",
+          "question": "How many people is the cake for?",
+          "correct": "Twenty",
+          "options": [
+            "Ten",
+            "Fifteen",
+            "Twenty",
+            "Thirty"
+          ]
+        },
+        {
+          "id": 3,
+          "type": "mc",
+          "question": "How many cartons of ice cream do they have?",
+          "correct": "Five",
+          "options": [
+            "Two",
+            "Three",
+            "Four",
+            "Five"
+          ]
+        },
+        {
+          "id": 4,
+          "type": "tf",
+          "question": "They have only one bottle of cola.",
+          "correct": "false",
+          "options": []
+        },
+        {
+          "id": 5,
+          "type": "mc",
+          "question": "How much orange juice do they need?",
+          "correct": "Two cartons",
+          "options": [
+            "One carton",
+            "Two cartons",
+            "Three cartons",
+            "A lot"
+          ]
+        },
+        {
+          "id": 6,
+          "type": "tf",
+          "question": "They don't need lollipops for the party.",
+          "correct": "false",
+          "options": []
+        },
+        {
+          "id": 7,
+          "type": "tf",
+          "question": "The party will be boring.",
+          "correct": "false",
+          "options": []
+        },
+        {
+          "id": 8,
+          "type": "mc",
+          "question": "Who is buying the cake?",
+          "correct": "Lily's mom",
+          "options": [
+            "Lily",
+            "Lily's dad",
+            "Lily's mom",
+            "The baker"
+          ]
+        },
+        {
+          "id": 9,
+          "type": "tf",
+          "question": "They have four bottles of cola.",
+          "correct": "true",
+          "options": []
+        },
+        {
+          "id": 10,
+          "type": "tf",
+          "question": "They only need orange juice, not cola.",
+          "correct": "false",
+          "options": []
+        }
+      ]
+    }
+  ],
+  "scramble_sentences": [
+    {
+      "id": 1,
+      "words": [
+        "How",
+        "many",
+        "apples",
+        "do",
+        "you",
+        "need",
+        "?"
+      ],
+      "hint": "Bạn cần bao nhiêu quả táo?"
+    },
+    {
+      "id": 2,
+      "words": [
+        "How",
+        "much",
+        "milk",
+        "is",
+        "there",
+        "?"
+      ],
+      "hint": "Có bao nhiêu sữa?"
+    },
+    {
+      "id": 3,
+      "words": [
+        "There",
+        "are",
+        "a",
+        "lot",
+        "of",
+        "books",
+        "on",
+        "the",
+        "shelf",
+        "."
+      ],
+      "hint": "Có rất nhiều sách trên kệ."
+    },
+    {
+      "id": 4,
+      "words": [
+        "We",
+        "have",
+        "not",
+        "much",
+        "cheese",
+        "left",
+        "."
+      ],
+      "hint": "Chúng tôi không còn nhiều phô mai."
+    },
+    {
+      "id": 5,
+      "words": [
+        "How",
+        "many",
+        "eggs",
+        "do",
+        "you",
+        "want",
+        "for",
+        "breakfast",
+        "?"
+      ],
+      "hint": "Bạn muốn bao nhiêu quả trứng cho bữa sáng?"
+    },
+    {
+      "id": 6,
+      "words": [
+        "There",
+        "is",
+        "a",
+        "kilo",
+        "of",
+        "sugar",
+        "in",
+        "the",
+        "bag",
+        "."
+      ],
+      "hint": "Có một cân đường trong túi."
+    },
+    {
+      "id": 7,
+      "words": [
+        "How",
+        "much",
+        "water",
+        "do",
+        "you",
+        "drink",
+        "every",
+        "day",
+        "?"
+      ],
+      "hint": "Bạn uống bao nhiêu nước mỗi ngày?"
+    },
+    {
+      "id": 8,
+      "words": [
+        "There",
+        "are",
+        "three",
+        "tomatoes",
+        "on",
+        "the",
+        "table",
+        "."
+      ],
+      "hint": "Có ba quả cà chua trên bàn."
+    },
+    {
+      "id": 9,
+      "words": [
+        "How",
+        "many",
+        "children",
+        "are",
+        "in",
+        "your",
+        "class",
+        "?"
+      ],
+      "hint": "Có bao nhiêu trẻ em trong lớp bạn?"
+    },
+    {
+      "id": 10,
+      "words": [
+        "I",
+        "have",
+        "a",
+        "bottle",
+        "of",
+        "olive",
+        "oil",
+        "."
+      ],
+      "hint": "Tôi có một chai dầu ô liu."
+    },
+    {
+      "id": 11,
+      "words": [
+        "How",
+        "much",
+        "money",
+        "do",
+        "you",
+        "have",
+        "?"
+      ],
+      "hint": "Bạn có bao nhiêu tiền?"
+    },
+    {
+      "id": 12,
+      "words": [
+        "She",
+        "needs",
+        "a",
+        "slice",
+        "of",
+        "bread",
+        "."
+      ],
+      "hint": "Cô ấy cần một lát bánh mì."
+    },
+    {
+      "id": 13,
+      "words": [
+        "Are",
+        "there",
+        "any",
+        "bananas",
+        "?"
+      ],
+      "hint": "Có quả chuối nào không?"
+    },
+    {
+      "id": 14,
+      "words": [
+        "Is",
+        "there",
+        "any",
+        "jam",
+        "in",
+        "the",
+        "jar",
+        "?"
+      ],
+      "hint": "Có mứt nào trong lọ không?"
+    },
+    {
+      "id": 15,
+      "words": [
+        "How",
+        "many",
+        "burgers",
+        "can",
+        "you",
+        "eat",
+        "?"
+      ],
+      "hint": "Bạn có thể ăn bao nhiêu cái bánh burger?"
+    }
+  ],
+  "qa_questions": [
+    {
+      "id": 1,
+      "situation": "Bạn muốn biết số lượng táo cần mua.",
+      "question": "What should you ask the seller?",
+      "answers": [
+        "How much apples?",
+        "How many apples?",
+        "How apples much?",
+        "How apples many?"
+      ],
+      "correct": "How many apples?",
+      "explanation": "Dùng 'How many' với danh từ đếm được số nhiều như 'apples'."
+    },
+    {
+      "id": 2,
+      "situation": "Bạn đang ở cửa hàng và muốn mua sữa.",
+      "question": "Which question is correct?",
+      "answers": [
+        "How much milk do you want?",
+        "How many milk do you want?",
+        "How milk much?",
+        "How milk many?"
+      ],
+      "correct": "How much milk do you want?",
+      "explanation": "Dùng 'How much' với danh từ không đếm được như 'milk'."
+    },
+    {
+      "id": 3,
+      "situation": "Bạn đang nhìn vào một đĩa bánh quy và muốn biết số lượng.",
+      "question": "You ask:",
+      "answers": [
+        "How many biscuits are there?",
+        "How much biscuits are there?",
+        "Is there many biscuits?",
+        "Are there much biscuits?"
+      ],
+      "correct": "How many biscuits are there?",
+      "explanation": "Dùng 'How many' với danh từ đếm được số nhiều như 'biscuits'."
+    },
+    {
+      "id": 4,
+      "situation": "Bạn đang chuẩn bị làm bánh và muốn biết mình có bao nhiêu bột mì.",
+      "question": "What should you ask?",
+      "answers": [
+        "How many flour do we have?",
+        "How much flour do we have?",
+        "How flour much?",
+        "Do we have many flour?"
+      ],
+      "correct": "How much flour do we have?",
+      "explanation": "Dùng 'How much' với danh từ không đếm được như 'flour'."
+    },
+    {
+      "id": 5,
+      "situation": "Bạn muốn biết bạn của mình có bao nhiêu tiền.",
+      "question": "You ask:",
+      "answers": [
+        "How many money do you have?",
+        "How much money do you have?",
+        "How money much?",
+        "Do you have many money?"
+      ],
+      "correct": "How much money do you have?",
+      "explanation": "Dùng 'How much' với danh từ không đếm được như 'money'."
+    },
+    {
+      "id": 6,
+      "situation": "Bạn muốn hỏi trong lớp có bao nhiêu bạn trai.",
+      "question": "Which question is correct?",
+      "answers": [
+        "How much boys are in your class?",
+        "How many boys are in your class?",
+        "Are there much boys?",
+        "Is there many boys?"
+      ],
+      "correct": "How many boys are in your class?",
+      "explanation": "Dùng 'How many' với danh từ đếm được số nhiều như 'boys'."
+    },
+    {
+      "id": 7,
+      "situation": "Bạn muốn biết bạn có bao nhiêu quyển sách.",
+      "question": "You say:",
+      "answers": [
+        "How much books do you have?",
+        "How many books do you have?",
+        "How books much?",
+        "Do you have much books?"
+      ],
+      "correct": "How many books do you have?",
+      "explanation": "Dùng 'How many' với danh từ đếm được số nhiều như 'books'."
+    },
+    {
+      "id": 8,
+      "situation": "Bạn đang xem một hộp kem và muốn biết còn bao nhiêu.",
+      "question": "What is the correct question?",
+      "answers": [
+        "How many ice cream is there?",
+        "How much ice cream is there?",
+        "Is there many ice cream?",
+        "Are there much ice cream?"
+      ],
+      "correct": "How much ice cream is there?",
+      "explanation": "Dùng 'How much' với danh từ không đếm được như 'ice cream'."
+    },
+    {
+      "id": 9,
+      "situation": "Bạn muốn biết bạn bè của bạn muốn ăn bao nhiêu bánh mì.",
+      "question": "You ask:",
+      "answers": [
+        "How many bread do your friends want?",
+        "How much bread do your friends want?",
+        "How bread many?",
+        "Do your friends want many bread?"
+      ],
+      "correct": "How much bread do your friends want?",
+      "explanation": "Dùng 'How much' với danh từ không đếm được như 'bread'."
+    },
+    {
+      "id": 10,
+      "situation": "Bạn thấy một số cà chua trên bàn và muốn biết số lượng.",
+      "question": "You ask:",
+      "answers": [
+        "How much tomatoes are there?",
+        "How many tomatoes are there?",
+        "Is there many tomatoes?",
+        "Are there much tomatoes?"
+      ],
+      "correct": "How many tomatoes are there?",
+      "explanation": "Dùng 'How many' với danh từ đếm được số nhiều như 'tomatoes'."
+    },
+    {
+      "id": 11,
+      "situation": "Bạn muốn biết còn bao nhiêu nước cam trong chai.",
+      "question": "What is the correct question?",
+      "answers": [
+        "How many orange juice is there?",
+        "How much orange juice is there?",
+        "Is there many orange juice?",
+        "Are there much orange juice?"
+      ],
+      "correct": "How much orange juice is there?",
+      "explanation": "Dùng 'How much' với danh từ không đếm được như 'orange juice'."
+    },
+    {
+      "id": 12,
+      "situation": "Bạn muốn biết bạn của mình có bao nhiêu bút chì.",
+      "question": "You ask:",
+      "answers": [
+        "How much pencils do you have?",
+        "How many pencils do you have?",
+        "How pencils much?",
+        "Do you have much pencils?"
+      ],
+      "correct": "How many pencils do you have?",
+      "explanation": "Dùng 'How many' với danh từ đếm được số nhiều như 'pencils'."
+    },
+    {
+      "id": 13,
+      "situation": "Bạn muốn biết còn bao nhiêu bơ trong tủ lạnh.",
+      "question": "What is the correct question?",
+      "answers": [
+        "How many butter is there?",
+        "How much butter is there?",
+        "Is there many butter?",
+        "Are there much butter?"
+      ],
+      "correct": "How much butter is there?",
+      "explanation": "Dùng 'How much' với danh từ không đếm được như 'butter'."
+    },
+    {
+      "id": 14,
+      "situation": "Bạn muốn hỏi có bao nhiêu giáo viên trong trường.",
+      "question": "You ask:",
+      "answers": [
+        "How much teachers are there?",
+        "How many teachers are there?",
+        "Are there much teachers?",
+        "Is there many teachers?"
+      ],
+      "correct": "How many teachers are there?",
+      "explanation": "Dùng 'How many' với danh từ đếm được số nhiều như 'teachers'."
+    },
+    {
+      "id": 15,
+      "situation": "Bạn muốn biết còn bao nhiêu cà phê trong cốc.",
+      "question": "What is the correct question?",
+      "answers": [
+        "How many coffee is in the cup?",
+        "How much coffee is in the cup?",
+        "Is there many coffee?",
+        "Are there much coffee?"
+      ],
+      "correct": "How much coffee is in the cup?",
+      "explanation": "Dùng 'How much' với danh từ không đếm được như 'coffee'."
+    }
+  ]
+}

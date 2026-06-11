@@ -1,0 +1,13 @@
+{
+  "name": "new-roundup2-extractor",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Extract Unit content from New Round Up 2 PDF using Gemini API",
+  "scripts": {
+    "extract": "node extract_unit1.js"
+  },
+  "dependencies": {
+    "@google/genai": "^1.0.0",
+    "dotenv": "^16.4.5"
+  }
+}

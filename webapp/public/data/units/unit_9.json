@@ -1,0 +1,919 @@
+{
+  "unit_id": 9,
+  "unit_title": "Prepositions of Time",
+  "emoji": "⏰",
+  "color": "from-amber-400 to-orange-500",
+  "vocabulary": [
+    {
+      "word": "morning",
+      "meaning": "buổi sáng",
+      "phonetic": "ˈmɔːrnɪŋ",
+      "pronunciation_guide": "moóc-ning"
+    },
+    {
+      "word": "afternoon",
+      "meaning": "buổi chiều",
+      "phonetic": "ˌæftərˈnuːn",
+      "pronunciation_guide": "af-tờ-nuun"
+    },
+    {
+      "word": "evening",
+      "meaning": "buổi tối",
+      "phonetic": "ˈiːvnɪŋ",
+      "pronunciation_guide": "ív-ning"
+    },
+    {
+      "word": "night",
+      "meaning": "buổi tối/đêm",
+      "phonetic": "naɪt",
+      "pronunciation_guide": "nai-tờ"
+    },
+    {
+      "word": "noon",
+      "meaning": "giữa trưa",
+      "phonetic": "nuːn",
+      "pronunciation_guide": "nuun"
+    },
+    {
+      "word": "midnight",
+      "meaning": "nửa đêm",
+      "phonetic": "ˈmɪdnaɪt",
+      "pronunciation_guide": "mít-nai-tờ"
+    },
+    {
+      "word": "weekend",
+      "meaning": "cuối tuần",
+      "phonetic": "ˈwiːkˌɛnd",
+      "pronunciation_guide": "wík-en"
+    },
+    {
+      "word": "Sunday",
+      "meaning": "Chủ Nhật",
+      "phonetic": "ˈsʌndeɪ",
+      "pronunciation_guide": "săn-đây"
+    },
+    {
+      "word": "Monday",
+      "meaning": "thứ Hai",
+      "phonetic": "ˈmʌndeɪ",
+      "pronunciation_guide": "măn-đây"
+    },
+    {
+      "word": "Tuesday",
+      "meaning": "thứ Ba",
+      "phonetic": "ˈtjuːzdeɪ",
+      "pronunciation_guide": "tyuuz-đây"
+    },
+    {
+      "word": "Wednesday",
+      "meaning": "thứ Tư",
+      "phonetic": "ˈwɛnzdeɪ",
+      "pronunciation_guide": "wenz-đây"
+    },
+    {
+      "word": "November",
+      "meaning": "tháng 11",
+      "phonetic": "nəʊˈvɛmbər",
+      "pronunciation_guide": "nâu-vem-bờ"
+    },
+    {
+      "word": "summer",
+      "meaning": "mùa hè",
+      "phonetic": "ˈsʌmər",
+      "pronunciation_guide": "săm-mờ"
+    },
+    {
+      "word": "spring",
+      "meaning": "mùa xuân",
+      "phonetic": "sprɪŋ",
+      "pronunciation_guide": "sprinh"
+    },
+    {
+      "word": "autumn",
+      "meaning": "mùa thu",
+      "phonetic": "ˈɔːtəm",
+      "pronunciation_guide": "o-tầm"
+    },
+    {
+      "word": "winter",
+      "meaning": "mùa đông",
+      "phonetic": "ˈwɪntər",
+      "pronunciation_guide": "win-tờ"
+    },
+    {
+      "word": "year",
+      "meaning": "năm",
+      "phonetic": "jɪər",
+      "pronunciation_guide": "ia"
+    },
+    {
+      "word": "o'clock",
+      "meaning": "giờ",
+      "phonetic": "əˈklɒk",
+      "pronunciation_guide": "ơ-clóc"
+    },
+    {
+      "word": "holiday",
+      "meaning": "kỳ nghỉ",
+      "phonetic": "ˈhɒlədeɪ",
+      "pronunciation_guide": "ho-lơ-đây"
+    },
+    {
+      "word": "birthday",
+      "meaning": "sinh nhật",
+      "phonetic": "ˈbɜːrθdeɪ",
+      "pronunciation_guide": "bơth-đây"
+    },
+    {
+      "word": "jogging",
+      "meaning": "chạy bộ",
+      "phonetic": "ˈdʒɒɡɪŋ",
+      "pronunciation_guide": "giog-ging"
+    },
+    {
+      "word": "cinema",
+      "meaning": "rạp chiếu phim",
+      "phonetic": "ˈsɪnəmə",
+      "pronunciation_guide": "xi-nơ-mờ"
+    },
+    {
+      "word": "school",
+      "meaning": "trường học",
+      "phonetic": "skuːl",
+      "pronunciation_guide": "skuul"
+    },
+    {
+      "word": "park",
+      "meaning": "công viên",
+      "phonetic": "pɑːrk",
+      "pronunciation_guide": "paac"
+    },
+    {
+      "word": "homework",
+      "meaning": "bài tập về nhà",
+      "phonetic": "ˈhoʊmˌwɜːrk",
+      "pronunciation_guide": "houm-wơk"
+    }
+  ],
+  "grammar": {
+    "structure": "1. \"In\" được dùng với:\n   * Các buổi trong ngày (morning, afternoon, evening).\n     * Ngoại lệ: at night, at noon.\n   * Các tháng (January, February, ...).\n   * Các mùa (spring, summer, autumn, winter).\n   * Các năm (in 2004, in 1991).\n   * Các giai đoạn dài (in the past, in the future).\n2. \"At\" được dùng với:\n   * Thời gian cụ thể (at 8 o'clock, at 2 o'clock).\n   * Các cụm từ cố định (at noon, at night, at midnight, at the weekend).\n3. \"On\" được dùng với:\n   * Các ngày trong tuần (on Sunday, on Monday).\n   * Các ngày cụ thể (on October 4th, on March 25th).\n   * Các ngày lễ đặc biệt khi nhắc đến ngày đó (on Christmas Day, on my birthday).",
+    "examples": [
+      "I have lunch in the afternoon.",
+      "I play football in November.",
+      "We go swimming in the summer.",
+      "My brother was born in 2005.",
+      "I get up at 7 o'clock.",
+      "They have dinner at night.",
+      "We visit our grandparents on Sunday.",
+      "Her birthday is on July 4th.",
+      "I usually get up at half past nine on Sunday morning.",
+      "Scott has breakfast and goes jogging in the morning.",
+      "He usually plays soccer with his friends in the afternoon.",
+      "Scott goes to bed late at night.",
+      "He never gets up early on Sundays."
+    ]
+  },
+  "listening_passages": [
+    {
+      "id": 1,
+      "title": "A Busy Weekend",
+      "emoji": "🗓️",
+      "color": "from-sky-400 to-blue-600",
+      "sentences": [
+        "Hello, I'm Leo!",
+        "I love weekends because I have a lot of fun.",
+        "On Saturday morning, I usually play football in the park with my friends.",
+        "In the afternoon, my family and I visit our grandma.",
+        "She lives in a big house.",
+        "In the evening, we sometimes go to the cinema.",
+        "Last Saturday, we watched a funny movie.",
+        "On Sunday morning, I sleep late until 9 o'clock.",
+        "Then, I have a big breakfast at home.",
+        "In the afternoon, I read my favourite comic books.",
+        "At night, I always finish my homework.",
+        "My mum says \"Good night\" at 10 o'clock.",
+        "I am happy on weekends.",
+        "What do you do at the weekend?"
+      ],
+      "questions": [
+        {
+          "id": 1,
+          "type": "mc",
+          "question": "What does Leo do on Saturday morning?",
+          "correct": "Plays football in the park",
+          "options": [
+            "Visits his grandma",
+            "Plays football in the park",
+            "Reads comic books",
+            "Goes to the cinema"
+          ]
+        },
+        {
+          "id": 2,
+          "type": "tf",
+          "question": "Leo visits his grandma in the morning on Saturday.",
+          "correct": "false",
+          "options": []
+        },
+        {
+          "id": 3,
+          "type": "mc",
+          "question": "When does Leo usually go to the cinema?",
+          "correct": "On Saturday evening",
+          "options": [
+            "On Saturday morning",
+            "On Sunday evening",
+            "On Saturday evening",
+            "On Sunday morning"
+          ]
+        },
+        {
+          "id": 4,
+          "type": "tf",
+          "question": "Leo watches a sad movie last Saturday.",
+          "correct": "false",
+          "options": []
+        },
+        {
+          "id": 5,
+          "type": "mc",
+          "question": "What time does Leo usually wake up on Sunday morning?",
+          "correct": "At 9 o'clock",
+          "options": [
+            "At 7 o'clock",
+            "At 8 o'clock",
+            "At 9 o'clock",
+            "At 10 o'clock"
+          ]
+        },
+        {
+          "id": 6,
+          "type": "tf",
+          "question": "Leo has a small breakfast on Sunday.",
+          "correct": "false",
+          "options": []
+        },
+        {
+          "id": 7,
+          "type": "mc",
+          "question": "What does Leo read in the afternoon on Sunday?",
+          "correct": "Comic books",
+          "options": [
+            "Newspaper",
+            "Comic books",
+            "School books",
+            "Magazines"
+          ]
+        },
+        {
+          "id": 8,
+          "type": "tf",
+          "question": "Leo never does his homework at night.",
+          "correct": "false",
+          "options": []
+        },
+        {
+          "id": 9,
+          "type": "mc",
+          "question": "What time does Leo's mum say \"Good night\"?",
+          "correct": "At 10 o'clock",
+          "options": [
+            "At 8 o'clock",
+            "At 9 o'clock",
+            "At 10 o'clock",
+            "At midnight"
+          ]
+        },
+        {
+          "id": 10,
+          "type": "tf",
+          "question": "Leo is unhappy on weekends.",
+          "correct": "false",
+          "options": []
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "Tina's Birthday Fun",
+      "emoji": "🎂",
+      "color": "from-pink-500 to-rose-600",
+      "sentences": [
+        "Today is Tina's birthday!",
+        "She is 8 years old.",
+        "Her party is on Saturday afternoon.",
+        "She invited all her friends to come.",
+        "In the morning, Tina's mum is baking a big chocolate cake.",
+        "Tina is helping to decorate the house with balloons.",
+        "At noon, her dad will pick up the party hats.",
+        "In the evening, all the family will have dinner together.",
+        "Tina will open her presents after dinner.",
+        "Her favourite present is usually a new toy.",
+        "On Sunday, Tina wants to play with her new toys.",
+        "She is very excited for her birthday.",
+        "Her friends will arrive at 3 o'clock.",
+        "It will be a fun party!"
+      ],
+      "questions": [
+        {
+          "id": 1,
+          "type": "tf",
+          "question": "Tina's birthday is on Friday.",
+          "correct": "false",
+          "options": []
+        },
+        {
+          "id": 2,
+          "type": "mc",
+          "question": "How old is Tina today?",
+          "correct": "8 years old",
+          "options": [
+            "6 years old",
+            "7 years old",
+            "8 years old",
+            "9 years old"
+          ]
+        },
+        {
+          "id": 3,
+          "type": "tf",
+          "question": "Tina's mum is decorating the house in the morning.",
+          "correct": "false",
+          "options": []
+        },
+        {
+          "id": 4,
+          "type": "mc",
+          "question": "Who will pick up the party hats at noon?",
+          "correct": "Tina's dad",
+          "options": [
+            "Tina",
+            "Tina's mum",
+            "Tina's dad",
+            "Tina's friends"
+          ]
+        },
+        {
+          "id": 5,
+          "type": "tf",
+          "question": "The family will have dinner in the afternoon on Saturday.",
+          "correct": "false",
+          "options": []
+        },
+        {
+          "id": 6,
+          "type": "mc",
+          "question": "When will Tina open her presents?",
+          "correct": "After dinner",
+          "options": [
+            "Before dinner",
+            "After dinner",
+            "In the morning",
+            "At noon"
+          ]
+        },
+        {
+          "id": 7,
+          "type": "tf",
+          "question": "Tina's favourite present is always a new book.",
+          "correct": "false",
+          "options": []
+        },
+        {
+          "id": 8,
+          "type": "mc",
+          "question": "What does Tina want to do on Sunday?",
+          "correct": "Play with her new toys",
+          "options": [
+            "Have another party",
+            "Play with her new toys",
+            "Bake another cake",
+            "Visit her friends"
+          ]
+        },
+        {
+          "id": 9,
+          "type": "tf",
+          "question": "Tina's friends will arrive at 5 o'clock.",
+          "correct": "false",
+          "options": []
+        },
+        {
+          "id": 10,
+          "type": "tf",
+          "question": "Tina is not excited about her birthday.",
+          "correct": "false",
+          "options": []
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "A School Trip",
+      "emoji": "🚌",
+      "color": "from-emerald-400 to-teal-600",
+      "sentences": [
+        "Our class is going on a school trip next Tuesday.",
+        "We are going to the City Museum.",
+        "In the morning, we will meet at the school gate at 8 o'clock.",
+        "Then, we will take a big yellow bus.",
+        "At the museum, we will learn about old robots.",
+        "We will have lunch at noon in the museum cafe.",
+        "In the afternoon, we will watch a short film about space.",
+        "Our teacher, Miss Lily, says it will be very interesting.",
+        "We will leave the museum at 3 o'clock.",
+        "On Wednesday, we will write a report about our trip.",
+        "I am very excited for the trip.",
+        "My friend, Tom, is also coming.",
+        "He wants to see the space rockets.",
+        "We hope to have a great time!"
+      ],
+      "questions": [
+        {
+          "id": 1,
+          "type": "tf",
+          "question": "The school trip is next Wednesday.",
+          "correct": "false",
+          "options": []
+        },
+        {
+          "id": 2,
+          "type": "mc",
+          "question": "Where is the class going on the trip?",
+          "correct": "To the City Museum",
+          "options": [
+            "To the zoo",
+            "To the park",
+            "To the City Museum",
+            "To the cinema"
+          ]
+        },
+        {
+          "id": 3,
+          "type": "tf",
+          "question": "They will meet at the bus stop at 8 o'clock in the morning.",
+          "correct": "false",
+          "options": []
+        },
+        {
+          "id": 4,
+          "type": "mc",
+          "question": "What will they learn about at the museum?",
+          "correct": "Old robots",
+          "options": [
+            "Old cars",
+            "Old robots",
+            "Old animals",
+            "Old houses"
+          ]
+        },
+        {
+          "id": 5,
+          "type": "tf",
+          "question": "They will have lunch at 1 o'clock in the museum cafe.",
+          "correct": "false",
+          "options": []
+        },
+        {
+          "id": 6,
+          "type": "mc",
+          "question": "What will they watch in the afternoon?",
+          "correct": "A film about space",
+          "options": [
+            "A film about animals",
+            "A film about history",
+            "A film about space",
+            "A film about robots"
+          ]
+        },
+        {
+          "id": 7,
+          "type": "tf",
+          "question": "Miss Lily says the trip will be boring.",
+          "correct": "false",
+          "options": []
+        },
+        {
+          "id": 8,
+          "type": "mc",
+          "question": "What time will they leave the museum?",
+          "correct": "At 3 o'clock",
+          "options": [
+            "At 2 o'clock",
+            "At 3 o'clock",
+            "At 4 o'clock",
+            "At 5 o'clock"
+          ]
+        },
+        {
+          "id": 9,
+          "type": "tf",
+          "question": "They will write a report about the trip on Thursday.",
+          "correct": "false",
+          "options": []
+        },
+        {
+          "id": 10,
+          "type": "tf",
+          "question": "Tom wants to see the old robots.",
+          "correct": "false",
+          "options": []
+        }
+      ]
+    }
+  ],
+  "scramble_sentences": [
+    {
+      "id": 1,
+      "words": [
+        "I",
+        "go",
+        "to",
+        "school",
+        "at",
+        "8",
+        "o'clock",
+        "."
+      ],
+      "hint": "Tôi đi học lúc 8 giờ."
+    },
+    {
+      "id": 2,
+      "words": [
+        "We",
+        "play",
+        "football",
+        "on",
+        "Saturday",
+        "."
+      ],
+      "hint": "Chúng tôi chơi bóng đá vào thứ Bảy."
+    },
+    {
+      "id": 3,
+      "words": [
+        "She",
+        "reads",
+        "a",
+        "book",
+        "in",
+        "the",
+        "evening",
+        "."
+      ],
+      "hint": "Cô ấy đọc sách vào buổi tối."
+    },
+    {
+      "id": 4,
+      "words": [
+        "He",
+        "has",
+        "breakfast",
+        "in",
+        "the",
+        "morning",
+        "."
+      ],
+      "hint": "Anh ấy ăn sáng vào buổi sáng."
+    },
+    {
+      "id": 5,
+      "words": [
+        "They",
+        "visit",
+        "their",
+        "grandparents",
+        "on",
+        "Sunday",
+        "."
+      ],
+      "hint": "Họ thăm ông bà vào Chủ Nhật."
+    },
+    {
+      "id": 6,
+      "words": [
+        "The",
+        "party",
+        "is",
+        "at",
+        "night",
+        "."
+      ],
+      "hint": "Bữa tiệc diễn ra vào buổi tối."
+    },
+    {
+      "id": 7,
+      "words": [
+        "My",
+        "birthday",
+        "is",
+        "on",
+        "June",
+        "5th",
+        "."
+      ],
+      "hint": "Sinh nhật của tôi là vào ngày 5 tháng Sáu."
+    },
+    {
+      "id": 8,
+      "words": [
+        "We",
+        "go",
+        "on",
+        "holiday",
+        "in",
+        "summer",
+        "."
+      ],
+      "hint": "Chúng tôi đi nghỉ mát vào mùa hè."
+    },
+    {
+      "id": 9,
+      "words": [
+        "She",
+        "watches",
+        "TV",
+        "in",
+        "the",
+        "afternoon",
+        "."
+      ],
+      "hint": "Cô ấy xem TV vào buổi chiều."
+    },
+    {
+      "id": 10,
+      "words": [
+        "I",
+        "always",
+        "sleep",
+        "late",
+        "at",
+        "the",
+        "weekend",
+        "."
+      ],
+      "hint": "Tôi luôn ngủ nướng vào cuối tuần."
+    },
+    {
+      "id": 11,
+      "words": [
+        "The",
+        "meeting",
+        "is",
+        "at",
+        "noon",
+        "."
+      ],
+      "hint": "Cuộc họp diễn ra vào buổi trưa."
+    },
+    {
+      "id": 12,
+      "words": [
+        "He",
+        "was",
+        "born",
+        "in",
+        "2010",
+        "."
+      ],
+      "hint": "Anh ấy sinh năm 2010."
+    },
+    {
+      "id": 13,
+      "words": [
+        "They",
+        "have",
+        "English",
+        "lessons",
+        "on",
+        "Tuesday",
+        "."
+      ],
+      "hint": "Họ có các bài học tiếng Anh vào thứ Ba."
+    },
+    {
+      "id": 14,
+      "words": [
+        "I",
+        "do",
+        "my",
+        "homework",
+        "in",
+        "the",
+        "evening",
+        "."
+      ],
+      "hint": "Tôi làm bài tập về nhà vào buổi tối."
+    },
+    {
+      "id": 15,
+      "words": [
+        "She",
+        "likes",
+        "to",
+        "walk",
+        "in",
+        "spring",
+        "."
+      ],
+      "hint": "Cô ấy thích đi dạo vào mùa xuân."
+    }
+  ],
+  "qa_questions": [
+    {
+      "id": 1,
+      "situation": "Bạn muốn hỏi bạn mình làm gì vào buổi sáng.",
+      "question": "What do you do ______ the morning?",
+      "answers": [
+        "a) on",
+        "b) in",
+        "c) at",
+        "d) from"
+      ],
+      "correct": "b) in",
+      "explanation": "\"In\" được dùng với các buổi trong ngày (morning, afternoon, evening)."
+    },
+    {
+      "id": 2,
+      "situation": "Bạn muốn nói rằng sinh nhật của bạn là vào thứ Sáu.",
+      "question": "My birthday is ______ Friday.",
+      "answers": [
+        "a) in",
+        "b) at",
+        "c) on",
+        "d) for"
+      ],
+      "correct": "c) on",
+      "explanation": "\"On\" được dùng với các ngày trong tuần (days of week)."
+    },
+    {
+      "id": 3,
+      "situation": "Bạn muốn hỏi bạn mình thức dậy lúc mấy giờ.",
+      "question": "What time do you wake up ______?",
+      "answers": [
+        "a) in the morning",
+        "b) on the morning",
+        "c) at the morning",
+        "d) at morning"
+      ],
+      "correct": "a) in the morning",
+      "explanation": "\"In the morning\" là cụm từ đúng để nói về buổi sáng."
+    },
+    {
+      "id": 4,
+      "situation": "Bạn muốn nói rằng bạn sẽ đi nghỉ vào mùa hè.",
+      "question": "I'm going on holiday ______ summer.",
+      "answers": [
+        "a) on",
+        "b) at",
+        "c) in",
+        "d) with"
+      ],
+      "correct": "c) in",
+      "explanation": "\"In\" được dùng với các mùa trong năm (seasons)."
+    },
+    {
+      "id": 5,
+      "situation": "Bạn muốn hỏi liệu có cuộc họp vào buổi trưa không.",
+      "question": "Is there a meeting ______ noon?",
+      "answers": [
+        "a) in",
+        "b) on",
+        "c) at",
+        "d) during"
+      ],
+      "correct": "c) at",
+      "explanation": "\"At\" được dùng với \"noon\" (giữa trưa)."
+    },
+    {
+      "id": 6,
+      "situation": "Bạn muốn nói rằng bạn không học vào cuối tuần.",
+      "question": "I don't study ______ the weekend.",
+      "answers": [
+        "a) in",
+        "b) on",
+        "c) at",
+        "d) during"
+      ],
+      "correct": "c) at",
+      "explanation": "\"At the weekend\" là cụm từ đúng để nói về cuối tuần."
+    },
+    {
+      "id": 7,
+      "situation": "Bạn muốn hỏi bạn mình có học tiếng Anh vào thứ Hai không.",
+      "question": "Do you have English lessons ______ Monday?",
+      "answers": [
+        "a) in",
+        "b) on",
+        "c) at",
+        "d) for"
+      ],
+      "correct": "b) on",
+      "explanation": "\"On\" được dùng với các ngày trong tuần."
+    },
+    {
+      "id": 8,
+      "situation": "Bạn muốn nói rằng bạn đi ngủ lúc nửa đêm.",
+      "question": "I go to bed ______ midnight.",
+      "answers": [
+        "a) in",
+        "b) on",
+        "c) at",
+        "d) during"
+      ],
+      "correct": "c) at",
+      "explanation": "\"At\" được dùng với \"midnight\" (nửa đêm)."
+    },
+    {
+      "id": 9,
+      "situation": "Bạn muốn hỏi bạn mình có làm bài tập về nhà vào buổi tối không.",
+      "question": "Do you do your homework ______ the evening?",
+      "answers": [
+        "a) on",
+        "b) at",
+        "c) in",
+        "d) during"
+      ],
+      "correct": "c) in",
+      "explanation": "\"In\" được dùng với các buổi trong ngày (evening)."
+    },
+    {
+      "id": 10,
+      "situation": "Bạn muốn nói rằng bạn đến trường lúc 7 giờ sáng.",
+      "question": "I go to school ______ 7 o'clock.",
+      "answers": [
+        "a) in",
+        "b) on",
+        "c) at",
+        "d) from"
+      ],
+      "correct": "c) at",
+      "explanation": "\"At\" được dùng với thời gian cụ thể."
+    },
+    {
+      "id": 11,
+      "situation": "Bạn muốn nói rằng trận đấu bóng đá là vào ngày 10 tháng 5.",
+      "question": "The football match is ______ May 10th.",
+      "answers": [
+        "a) in",
+        "b) on",
+        "c) at",
+        "d) during"
+      ],
+      "correct": "b) on",
+      "explanation": "\"On\" được dùng với ngày cụ thể (date)."
+    },
+    {
+      "id": 12,
+      "situation": "Bạn muốn hỏi bạn mình đã xem TV vào buổi tối qua chưa.",
+      "question": "Did you watch TV ______ last night?",
+      "answers": [
+        "a) in",
+        "b) on",
+        "c) at",
+        "d) for"
+      ],
+      "correct": "c) at",
+      "explanation": "\"At night\" là cụm từ đúng."
+    },
+    {
+      "id": 13,
+      "situation": "Bạn muốn nói rằng bạn sinh vào năm 2008.",
+      "question": "I was born ______ 2008.",
+      "answers": [
+        "a) on",
+        "b) at",
+        "c) in",
+        "d) for"
+      ],
+      "correct": "c) in",
+      "explanation": "\"In\" được dùng với năm (years)."
+    },
+    {
+      "id": 14,
+      "situation": "Bạn muốn nói rằng bạn đi chạy bộ vào buổi sáng.",
+      "question": "I go jogging ______ the morning.",
+      "answers": [
+        "a) on",
+        "b) at",
+        "c) in",
+        "d) for"
+      ],
+      "correct": "c) in",
+      "explanation": "\"In\" được dùng với các buổi trong ngày (morning)."
+    },
+    {
+      "id": 15,
+      "situation": "Bạn muốn hỏi bạn mình có kế hoạch gì vào buổi chiều thứ Tư.",
+      "question": "What are your plans ______ Wednesday afternoon?",
+      "answers": [
+        "a) in",
+        "b) on",
+        "c) at",
+        "d) for"
+      ],
+      "correct": "b) on",
+      "explanation": "Khi có cả ngày và buổi, \"on\" được dùng cho ngày (on Wednesday afternoon)."
+    }
+  ]
+}

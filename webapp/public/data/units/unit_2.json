@@ -1,0 +1,914 @@
+{
+  "unit_id": 2,
+  "unit_title": "Plurals - This / These - That / Those",
+  "emoji": "🍎📚",
+  "color": "from-emerald-400 to-teal-600",
+  "vocabulary": [
+    {
+      "word": "camera",
+      "meaning": "máy ảnh",
+      "phonetic": "/ˈkæmərə/",
+      "pronunciation_guide": "kám-rờ"
+    },
+    {
+      "word": "chair",
+      "meaning": "ghế",
+      "phonetic": "/tʃeər/",
+      "pronunciation_guide": "che-ờ"
+    },
+    {
+      "word": "snake",
+      "meaning": "con rắn",
+      "phonetic": "/sneɪk/",
+      "pronunciation_guide": "sneik"
+    },
+    {
+      "word": "parrot",
+      "meaning": "con vẹt",
+      "phonetic": "/ˈpærət/",
+      "pronunciation_guide": "pá-rợt"
+    },
+    {
+      "word": "doctor",
+      "meaning": "bác sĩ",
+      "phonetic": "/ˈdɒktər/",
+      "pronunciation_guide": "đóc-tờ"
+    },
+    {
+      "word": "apple",
+      "meaning": "quả táo",
+      "phonetic": "/ˈæpl/",
+      "pronunciation_guide": "ép-pồ"
+    },
+    {
+      "word": "bus",
+      "meaning": "xe buýt",
+      "phonetic": "/bʌs/",
+      "pronunciation_guide": "bớt"
+    },
+    {
+      "word": "box",
+      "meaning": "cái hộp",
+      "phonetic": "/bɒks/",
+      "pronunciation_guide": "bóc-s"
+    },
+    {
+      "word": "watch",
+      "meaning": "đồng hồ",
+      "phonetic": "/wɒtʃ/",
+      "pronunciation_guide": "wót-ch"
+    },
+    {
+      "word": "potato",
+      "meaning": "khoai tây",
+      "phonetic": "/pəˈteɪtəʊ/",
+      "pronunciation_guide": "pờ-tê-tô"
+    },
+    {
+      "word": "fox",
+      "meaning": "con cáo",
+      "phonetic": "/fɒks/",
+      "pronunciation_guide": "fóc-s"
+    },
+    {
+      "word": "mosquito",
+      "meaning": "con muỗi",
+      "phonetic": "/məsˈkiːtəʊ/",
+      "pronunciation_guide": "mơ-skí-tô"
+    },
+    {
+      "word": "butterfly",
+      "meaning": "con bướm",
+      "phonetic": "/ˈbʌtərflaɪ/",
+      "pronunciation_guide": "bá-tờ-flai"
+    },
+    {
+      "word": "baby",
+      "meaning": "em bé",
+      "phonetic": "/ˈbeɪbi/",
+      "pronunciation_guide": "bê-bi"
+    },
+    {
+      "word": "leaf",
+      "meaning": "lá cây",
+      "phonetic": "/liːf/",
+      "pronunciation_guide": "líp"
+    },
+    {
+      "word": "knife",
+      "meaning": "con dao",
+      "phonetic": "/naɪf/",
+      "pronunciation_guide": "naif"
+    },
+    {
+      "word": "man",
+      "meaning": "người đàn ông",
+      "phonetic": "/mæn/",
+      "pronunciation_guide": "men"
+    },
+    {
+      "word": "foot",
+      "meaning": "bàn chân",
+      "phonetic": "/fʊt/",
+      "pronunciation_guide": "fut"
+    },
+    {
+      "word": "mouse",
+      "meaning": "con chuột",
+      "phonetic": "/maʊs/",
+      "pronunciation_guide": "maos"
+    },
+    {
+      "word": "bread",
+      "meaning": "bánh mì (không đếm được)",
+      "phonetic": "/bred/",
+      "pronunciation_guide": "bờ-rét"
+    },
+    {
+      "word": "milk",
+      "meaning": "sữa (không đếm được)",
+      "phonetic": "/mɪlk/",
+      "pronunciation_guide": "mil-c"
+    },
+    {
+      "word": "juice",
+      "meaning": "nước ép (không đếm được)",
+      "phonetic": "/dʒuːs/",
+      "pronunciation_guide": "diu-s"
+    },
+    {
+      "word": "some",
+      "meaning": "một vài/một ít",
+      "phonetic": "/sʌm/",
+      "pronunciation_guide": "săm"
+    },
+    {
+      "word": "any",
+      "meaning": "bất kỳ",
+      "phonetic": "/ˈeni/",
+      "pronunciation_guide": "e-ni"
+    },
+    {
+      "word": "carton",
+      "meaning": "hộp giấy (đựng sữa, nước ép)",
+      "phonetic": "/ˈkɑːrtn/",
+      "pronunciation_guide": "cát-tờn"
+    }
+  ],
+  "grammar": {
+    "structure": "1. Danh từ số nhiều (Plural Nouns):\n   - Quy tắc chung: Thêm '-s' vào cuối danh từ (ví dụ: cat -> cats, book -> books).\n   - Danh từ kết thúc bằng -s, -ss, -sh, -ch, -x, -o: Thêm '-es' (ví dụ: bus -> buses, box -> boxes, watch -> watches, tomato -> tomatoes).\n   - Danh từ kết thúc bằng phụ âm + -y: Đổi -y thành -i rồi thêm '-es' (ví dụ: baby -> babies, butterfly -> butterflies, lorry -> lorries).\n   - Danh từ kết thúc bằng -f hoặc -fe: Đổi -f/-fe thành -v rồi thêm '-es' (ví dụ: leaf -> leaves, knife -> knives, scarf -> scarves).\n   - Danh từ bất quy tắc (Irregular Plurals): Không theo quy tắc nào (ví dụ: man -> men, woman -> women, child -> children, foot -> feet, tooth -> teeth, mouse -> mice, goose -> geese, ox -> oxen, fish -> fish, sheep -> sheep, deer -> deer).\n\n2. Đại từ chỉ định (Demonstratives):\n   - Dùng 'This' (số ít) và 'These' (số nhiều) cho người, vật, sự vật ở gần người nói.\n     Công thức: This is + danh từ số ít. / These are + danh từ số nhiều.\n   - Dùng 'That' (số ít) và 'Those' (số nhiều) cho người, vật, sự vật ở xa người nói.\n     Công thức: That is + danh từ số ít. / Those are + danh từ số nhiều.\n\n3. Lượng từ (Quantifiers) 'Some' và 'Any':\n   - 'Some': Dùng trong câu khẳng định với danh từ đếm được số nhiều và danh từ không đếm được. (Nghĩa: một vài, một ít).\n     Công thức: There is some + danh từ không đếm được. / There are some + danh từ đếm được số nhiều.\n   - 'Any': Dùng trong câu hỏi và câu phủ định với danh từ đếm được số nhiều và danh từ không đếm được. (Nghĩa: bất kỳ).\n     Công thức: Is there any + danh từ không đếm được? / Are there any + danh từ đếm được số nhiều?\n     Công thức: There isn't any + danh từ không đếm được. / There aren't any + danh từ đếm được số nhiều.\n\n4. Danh từ đếm được và không đếm được (Countable and Uncountable Nouns):\n   - Danh từ đếm được (Countable Nouns): Là những danh từ có thể đếm được và có cả dạng số ít và số nhiều (ví dụ: an apple, two apples). Có thể dùng a/an với chúng.\n   - Danh từ không đếm được (Uncountable Nouns): Là những danh từ không thể đếm được dưới dạng số riêng lẻ (ví dụ: milk, bread). Không dùng a/an trực tiếp với chúng.\n\n5. Đơn vị đo lường/Chứa đựng cho danh từ không đếm được:\n   - Để đếm danh từ không đếm được, chúng ta dùng các đơn vị đo lường hoặc vật chứa (ví dụ: a bottle of water, a glass of milk, a slice of bread, a kilo of meat, a carton of juice).",
+    "examples": [
+      "This is my new book.",
+      "These are my pens.",
+      "That is a big dog.",
+      "Those are green trees.",
+      "There is some milk in the fridge.",
+      "There are some apples on the table.",
+      "Is there any water?",
+      "Are there any pencils?",
+      "There isn't any cheese.",
+      "There aren't any biscuits.",
+      "I want a glass of juice.",
+      "She has a carton of milk."
+    ]
+  },
+  "listening_passages": [
+    {
+      "id": 1,
+      "title": "Leo's New Toys",
+      "emoji": "🧸🚗",
+      "color": "from-sky-400 to-blue-600",
+      "sentences": [
+        "Hello, Mum! Look at my new toys!",
+        "This is my red car.",
+        "It's very fast.",
+        "And this is a blue ball.",
+        "I can play with it in the park.",
+        "These are my new books.",
+        "They have funny pictures.",
+        "This is my small camera.",
+        "I can take many photos with it.",
+        "Oh, and these are my robots.",
+        "They can dance!",
+        "I like all my new toys so much!"
+      ],
+      "questions": [
+        {
+          "id": 1,
+          "type": "mc",
+          "question": "What is Leo's red car?",
+          "correct": "new",
+          "options": [
+            "slow",
+            "old",
+            "new",
+            "big"
+          ]
+        },
+        {
+          "id": 2,
+          "type": "tf",
+          "question": "Leo has a yellow ball.",
+          "correct": "false"
+        },
+        {
+          "id": 3,
+          "type": "mc",
+          "question": "What do Leo's new books have?",
+          "correct": "funny pictures",
+          "options": [
+            "sad stories",
+            "funny pictures",
+            "many words",
+            "no pictures"
+          ]
+        },
+        {
+          "id": 4,
+          "type": "tf",
+          "question": "Leo's camera is big.",
+          "correct": "false"
+        },
+        {
+          "id": 5,
+          "type": "mc",
+          "question": "What can Leo's robots do?",
+          "correct": "dance",
+          "options": [
+            "sing",
+            "run",
+            "dance",
+            "fly"
+          ]
+        },
+        {
+          "id": 6,
+          "type": "tf",
+          "question": "Leo dislikes his new toys.",
+          "correct": "false"
+        },
+        {
+          "id": 7,
+          "type": "mc",
+          "question": "What does Leo use to take photos?",
+          "correct": "his camera",
+          "options": [
+            "his phone",
+            "his books",
+            "his camera",
+            "his robots"
+          ]
+        },
+        {
+          "id": 8,
+          "type": "tf",
+          "question": "Leo has only one new toy.",
+          "correct": "false"
+        },
+        {
+          "id": 9,
+          "type": "mc",
+          "question": "What color is Leo's car?",
+          "correct": "red",
+          "options": [
+            "blue",
+            "yellow",
+            "green",
+            "red"
+          ]
+        },
+        {
+          "id": 10,
+          "type": "tf",
+          "question": "The ball is blue.",
+          "correct": "true"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "The Farm Visit",
+      "emoji": "🚜🐖",
+      "color": "from-emerald-400 to-teal-600",
+      "sentences": [
+        "Today, Lily and Dad went to a big farm.",
+        "They saw many animals.",
+        "Look, Dad! Those are white sheep in the field.",
+        "And that is a big ox near the barn.",
+        "Oh, I see some small mice running near the fence.",
+        "Look! Those are five beautiful geese swimming in the pond.",
+        "Dad pointed to a big group of fish in the water.",
+        "We also saw some men working in the garden and women feeding the chickens.",
+        "That is a child playing with a dog over there.",
+        "And these are the farmer's big feet!",
+        "It was a fun day at the farm."
+      ],
+      "questions": [
+        {
+          "id": 1,
+          "type": "tf",
+          "question": "Lily and Dad went to a zoo.",
+          "correct": "false"
+        },
+        {
+          "id": 2,
+          "type": "mc",
+          "question": "What did Lily see in the field?",
+          "correct": "sheep",
+          "options": [
+            "horses",
+            "cows",
+            "sheep",
+            "goats"
+          ]
+        },
+        {
+          "id": 3,
+          "type": "tf",
+          "question": "The ox was small.",
+          "correct": "false"
+        },
+        {
+          "id": 4,
+          "type": "mc",
+          "question": "What did Lily see running near the fence?",
+          "correct": "mice",
+          "options": [
+            "birds",
+            "cats",
+            "mice",
+            "rabbits"
+          ]
+        },
+        {
+          "id": 5,
+          "type": "tf",
+          "question": "There were two geese swimming in the pond.",
+          "correct": "false"
+        },
+        {
+          "id": 6,
+          "type": "mc",
+          "question": "Who was working in the garden?",
+          "correct": "men",
+          "options": [
+            "children",
+            "men",
+            "women",
+            "farmers"
+          ]
+        },
+        {
+          "id": 7,
+          "type": "tf",
+          "question": "The women were feeding the ducks.",
+          "correct": "false"
+        },
+        {
+          "id": 8,
+          "type": "mc",
+          "question": "What was the child playing with?",
+          "correct": "a dog",
+          "options": [
+            "a cat",
+            "a ball",
+            "a doll",
+            "a dog"
+          ]
+        },
+        {
+          "id": 9,
+          "type": "tf",
+          "question": "Lily saw the farmer's small feet.",
+          "correct": "false"
+        },
+        {
+          "id": 10,
+          "type": "mc",
+          "question": "What kind of day was it at the farm?",
+          "correct": "fun",
+          "options": [
+            "boring",
+            "bad",
+            "fun",
+            "long"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "Shopping for Dinner",
+      "emoji": "🛒🍎",
+      "color": "from-pink-500 to-rose-600",
+      "sentences": [
+        "Grandma and Max are at the supermarket.",
+        "They want to buy some food for dinner.",
+        "Max, we need some apples.",
+        "Are there any big red apples?",
+        "Yes, there are some in that basket.",
+        "Do we need any potatoes?",
+        "Yes, we need a kilo of potatoes.",
+        "And some tomatoes, please.",
+        "Is there any milk? No, there isn't any milk.",
+        "We need a carton of milk.",
+        "How about some bread? Yes, there is a loaf of bread.",
+        "And some cheese for the sandwiches.",
+        "Great! Let's go home and cook!"
+      ],
+      "questions": [
+        {
+          "id": 1,
+          "type": "tf",
+          "question": "Grandma and Max are at the market.",
+          "correct": "false"
+        },
+        {
+          "id": 2,
+          "type": "mc",
+          "question": "What do they want to buy?",
+          "correct": "food",
+          "options": [
+            "toys",
+            "clothes",
+            "food",
+            "books"
+          ]
+        },
+        {
+          "id": 3,
+          "type": "tf",
+          "question": "Max asked if there were any small green apples.",
+          "correct": "false"
+        },
+        {
+          "id": 4,
+          "type": "mc",
+          "question": "How many potatoes do they need?",
+          "correct": "a kilo",
+          "options": [
+            "a piece",
+            "a box",
+            "a kilo",
+            "a bottle"
+          ]
+        },
+        {
+          "id": 5,
+          "type": "tf",
+          "question": "There was a lot of milk in the supermarket.",
+          "correct": "false"
+        },
+        {
+          "id": 6,
+          "type": "mc",
+          "question": "What do they need to buy for milk?",
+          "correct": "a carton of",
+          "options": [
+            "a glass of",
+            "a cup of",
+            "a carton of",
+            "a slice of"
+          ]
+        },
+        {
+          "id": 7,
+          "type": "tf",
+          "question": "There wasn't any bread.",
+          "correct": "false"
+        },
+        {
+          "id": 8,
+          "type": "mc",
+          "question": "What else do they need for sandwiches?",
+          "correct": "cheese",
+          "options": [
+            "meat",
+            "jam",
+            "cheese",
+            "butter"
+          ]
+        },
+        {
+          "id": 9,
+          "type": "tf",
+          "question": "There was a bottle of orange juice ready to buy.",
+          "correct": "false"
+        },
+        {
+          "id": 10,
+          "type": "mc",
+          "question": "What are they going to do after shopping?",
+          "correct": "cook",
+          "options": [
+            "eat",
+            "cook",
+            "play",
+            "sleep"
+          ]
+        }
+      ]
+    }
+  ],
+  "scramble_sentences": [
+    {
+      "id": 1,
+      "words": [
+        "This",
+        "is",
+        "a",
+        "new",
+        "car",
+        "."
+      ],
+      "hint": "Đây là một chiếc xe hơi mới."
+    },
+    {
+      "id": 2,
+      "words": [
+        "These",
+        "are",
+        "my",
+        "favorite",
+        "books",
+        "."
+      ],
+      "hint": "Đây là những cuốn sách yêu thích của tôi."
+    },
+    {
+      "id": 3,
+      "words": [
+        "That",
+        "is",
+        "a",
+        "tall",
+        "tree",
+        "over",
+        "there",
+        "."
+      ],
+      "hint": "Kia là một cái cây cao ở đằng kia."
+    },
+    {
+      "id": 4,
+      "words": [
+        "Those",
+        "are",
+        "three",
+        "yellow",
+        "birds",
+        "."
+      ],
+      "hint": "Kia là ba con chim màu vàng."
+    },
+    {
+      "id": 5,
+      "words": [
+        "There",
+        "are",
+        "many",
+        "children",
+        "in",
+        "the",
+        "park",
+        "."
+      ],
+      "hint": "Có nhiều trẻ em trong công viên."
+    },
+    {
+      "id": 6,
+      "words": [
+        "Is",
+        "there",
+        "any",
+        "sugar",
+        "in",
+        "the",
+        "bowl",
+        "?"
+      ],
+      "hint": "Có đường trong bát không?"
+    },
+    {
+      "id": 7,
+      "words": [
+        "We",
+        "don't",
+        "have",
+        "any",
+        "milk",
+        "."
+      ],
+      "hint": "Chúng tôi không có sữa."
+    },
+    {
+      "id": 8,
+      "words": [
+        "She",
+        "has",
+        "some",
+        "beautiful",
+        "flowers",
+        "."
+      ],
+      "hint": "Cô ấy có vài bông hoa đẹp."
+    },
+    {
+      "id": 9,
+      "words": [
+        "I",
+        "need",
+        "a",
+        "loaf",
+        "of",
+        "bread",
+        "."
+      ],
+      "hint": "Tôi cần một ổ bánh mì."
+    },
+    {
+      "id": 10,
+      "words": [
+        "Can",
+        "I",
+        "have",
+        "a",
+        "glass",
+        "of",
+        "water",
+        ",",
+        "please",
+        "?"
+      ],
+      "hint": "Làm ơn cho tôi một ly nước được không?"
+    },
+    {
+      "id": 11,
+      "words": [
+        "He",
+        "has",
+        "two",
+        "red",
+        "boxes",
+        "."
+      ],
+      "hint": "Anh ấy có hai cái hộp màu đỏ."
+    },
+    {
+      "id": 12,
+      "words": [
+        "My",
+        "sister",
+        "likes",
+        "to",
+        "draw",
+        "butterflies",
+        "."
+      ],
+      "hint": "Chị gái tôi thích vẽ những con bướm."
+    },
+    {
+      "id": 13,
+      "words": [
+        "There",
+        "are",
+        "some",
+        "men",
+        "and",
+        "women",
+        "at",
+        "the",
+        "market",
+        "."
+      ],
+      "hint": "Có vài người đàn ông và phụ nữ ở chợ."
+    },
+    {
+      "id": 14,
+      "words": [
+        "Look",
+        "at",
+        "those",
+        "geese",
+        "swimming",
+        "in",
+        "the",
+        "lake",
+        "."
+      ],
+      "hint": "Hãy nhìn những con ngỗng đang bơi trong hồ kia."
+    },
+    {
+      "id": 15,
+      "words": [
+        "This",
+        "is",
+        "a",
+        "picture",
+        "of",
+        "my",
+        "two",
+        "feet",
+        "."
+      ],
+      "hint": "Đây là một bức ảnh hai bàn chân của tôi."
+    }
+  ],
+  "qa_questions": [
+    {
+      "id": 1,
+      "situation": "Bạn muốn chỉ một con mèo ở gần bạn.",
+      "question": "What is this?",
+      "answers": [
+        "It's a cats.",
+        "It's a cat.",
+        "These are cats.",
+        "They are a cat."
+      ],
+      "correct": "It's a cat.",
+      "explanation": "\"This is\" dùng cho số ít ở gần. \"A cat\" là danh từ số ít."
+    },
+    {
+      "id": 2,
+      "situation": "Bạn thấy nhiều quả táo ở gần bạn.",
+      "question": "What are these?",
+      "answers": [
+        "It's apples.",
+        "They are an apple.",
+        "These are apples.",
+        "This is apples."
+      ],
+      "correct": "These are apples.",
+      "explanation": "\"These are\" dùng cho số nhiều ở gần. \"Apples\" là danh từ số nhiều."
+    },
+    {
+      "id": 3,
+      "situation": "Bạn nhìn thấy một chiếc xe đạp ở xa.",
+      "question": "What is that?",
+      "answers": [
+        "It's a bikes.",
+        "It's a bike.",
+        "Those are a bike.",
+        "This is a bike."
+      ],
+      "correct": "It's a bike.",
+      "explanation": "\"That is\" dùng cho số ít ở xa. \"A bike\" là danh từ số ít."
+    },
+    {
+      "id": 4,
+      "situation": "Bạn thấy nhiều chiếc ghế ở xa.",
+      "question": "What are those?",
+      "answers": [
+        "Those are chairs.",
+        "That is chairs.",
+        "These is chairs.",
+        "It's chairs."
+      ],
+      "correct": "Those are chairs.",
+      "explanation": "\"Those are\" dùng cho số nhiều ở xa. \"Chairs\" là danh từ số nhiều."
+    },
+    {
+      "id": 5,
+      "situation": "Có nước ép trong tủ lạnh.",
+      "question": "Is there any juice in the fridge?",
+      "answers": [
+        "Yes, there is some juice.",
+        "No, there isn't any juice.",
+        "Yes, there are some juice.",
+        "No, there are any juice."
+      ],
+      "correct": "Yes, there is some juice.",
+      "explanation": "\"Any\" dùng trong câu hỏi, \"some\" trong câu trả lời khẳng định với danh từ không đếm được."
+    },
+    {
+      "id": 6,
+      "situation": "Không có bất kỳ quả cam nào.",
+      "question": "Are there any oranges?",
+      "answers": [
+        "No, there isn't some oranges.",
+        "No, there isn't any oranges.",
+        "No, there aren't some oranges.",
+        "No, there aren't any oranges."
+      ],
+      "correct": "No, there aren't any oranges.",
+      "explanation": "\"Any\" dùng trong câu phủ định, \"aren't\" vì \"oranges\" là số nhiều đếm được."
+    },
+    {
+      "id": 7,
+      "situation": "Bạn muốn xin một ít bánh mì.",
+      "question": "Can I have some bread?",
+      "answers": [
+        "Yes, you can have a bread.",
+        "Yes, you can have some bread.",
+        "No, you can't have any breads.",
+        "No, you can't have a bread."
+      ],
+      "correct": "Yes, you can have some bread.",
+      "explanation": "\"Bread\" là danh từ không đếm được, dùng \"some\"."
+    },
+    {
+      "id": 8,
+      "situation": "Bạn thấy ba con chuột.",
+      "question": "How many mice do you see?",
+      "answers": [
+        "I see three mouses.",
+        "I see three mouse.",
+        "I see three mice.",
+        "I see three fishes."
+      ],
+      "correct": "I see three mice.",
+      "explanation": "\"Mice\" là dạng số nhiều bất quy tắc của \"mouse\"."
+    },
+    {
+      "id": 9,
+      "situation": "Bạn muốn hỏi về số lượng chai nước.",
+      "question": "How many bottles of water do you have?",
+      "answers": [
+        "I have two bottle of water.",
+        "I have two bottles of waters.",
+        "I have two bottles of water.",
+        "I have two water bottles."
+      ],
+      "correct": "I have two bottles of water.",
+      "explanation": "\"Bottles\" là số nhiều, \"water\" là danh từ không đếm được nên giữ nguyên."
+    },
+    {
+      "id": 10,
+      "situation": "Bạn muốn hỏi về một ổ bánh mì.",
+      "question": "Do we need a loaf of bread?",
+      "answers": [
+        "Yes, we need some loafs.",
+        "Yes, we need a loaf of breads.",
+        "Yes, we need a loaf of bread.",
+        "No, we don't need any bread."
+      ],
+      "correct": "Yes, we need a loaf of bread.",
+      "explanation": "\"Loaf\" là số ít, \"bread\" không đếm được."
+    },
+    {
+      "id": 11,
+      "situation": "Bạn muốn hỏi có bất kỳ bàn chải nào không.",
+      "question": "Are there any brushes?",
+      "answers": [
+        "Yes, there is a brush.",
+        "No, there isn't any brushes.",
+        "Yes, there are some brushes.",
+        "No, there aren't some brushes."
+      ],
+      "correct": "Yes, there are some brushes.",
+      "explanation": "\"Brushes\" là danh từ đếm được số nhiều, dùng \"are there any\" cho câu hỏi và \"are some\" cho câu trả lời khẳng định."
+    },
+    {
+      "id": 12,
+      "situation": "Bạn thấy một chiếc khăn quàng cổ đẹp.",
+      "question": "What is this?",
+      "answers": [
+        "It's a scarf.",
+        "It's a scarfs.",
+        "These are a scarf.",
+        "That is scarves."
+      ],
+      "correct": "It's a scarf.",
+      "explanation": "\"Scarf\" là số ít, \"This is\" dùng cho số ít ở gần."
+    },
+    {
+      "id": 13,
+      "situation": "Bạn muốn hỏi về số lượng cà chua.",
+      "question": "How many tomatoes do we need?",
+      "answers": [
+        "We need a tomato.",
+        "We need some tomatoes.",
+        "We need a kilo of tomato.",
+        "We need some tomato."
+      ],
+      "correct": "We need some tomatoes.",
+      "explanation": "\"Tomatoes\" là danh từ đếm được số nhiều."
+    },
+    {
+      "id": 14,
+      "situation": "Bạn muốn nói rằng có một ít pho mát trên đĩa.",
+      "question": "What's on the plate?",
+      "answers": [
+        "There are some cheese.",
+        "There is some cheese.",
+        "There is a cheese.",
+        "There are any cheese."
+      ],
+      "correct": "There is some cheese.",
+      "explanation": "\"Cheese\" là danh từ không đếm được, dùng \"is some\"."
+    },
+    {
+      "id": 15,
+      "situation": "Bạn muốn hỏi về việc mua một lon coca.",
+      "question": "Can I buy a can of cola?",
+      "answers": [
+        "Yes, you can buy some colas.",
+        "No, you can't buy a cola.",
+        "Yes, you can buy a can of cola.",
+        "Yes, you can buy a cola can."
+      ],
+      "correct": "Yes, you can buy a can of cola.",
+      "explanation": "\"Cola\" là danh từ không đếm được, dùng \"a can of\"."
+    }
+  ]
+}

@@ -1,0 +1,909 @@
+{
+  "unit_id": 14,
+  "unit_title": "Past Simple (Was - Were)",
+  "emoji": "🕰️",
+  "color": "from-violet-400 to-purple-600",
+  "vocabulary": [
+    {
+      "word": "was",
+      "meaning": "thì quá khứ đơn của 'be' (dành cho I, he, she, it)",
+      "phonetic": "[wɒz]",
+      "pronunciation_guide": "đọc như 'wóz'"
+    },
+    {
+      "word": "were",
+      "meaning": "thì quá khứ đơn của 'be' (dành cho you, we, they)",
+      "phonetic": "[wɜːr]",
+      "pronunciation_guide": "đọc như 'wơ-rơ'"
+    },
+    {
+      "word": "yesterday",
+      "meaning": "hôm qua",
+      "phonetic": "[ˈjɛstərdeɪ]",
+      "pronunciation_guide": "đọc như 'yét-stơ-đây'"
+    },
+    {
+      "word": "last week",
+      "meaning": "tuần trước",
+      "phonetic": "[lɑːst wiːk]",
+      "pronunciation_guide": "đọc như 'last wík'"
+    },
+    {
+      "word": "last month",
+      "meaning": "tháng trước",
+      "phonetic": "[lɑːst mʌnθ]",
+      "pronunciation_guide": "đọc như 'last mắnth'"
+    },
+    {
+      "word": "last year",
+      "meaning": "năm ngoái",
+      "phonetic": "[lɑːst jɪər]",
+      "pronunciation_guide": "đọc như 'last yia'"
+    },
+    {
+      "word": "ago",
+      "meaning": "trước đây",
+      "phonetic": "[əˈɡoʊ]",
+      "pronunciation_guide": "đọc như 'ơ-gôu'"
+    },
+    {
+      "word": "happy",
+      "meaning": "vui vẻ, hạnh phúc",
+      "phonetic": "[ˈhæpi]",
+      "pronunciation_guide": "đọc như 'háp-pi'"
+    },
+    {
+      "word": "tired",
+      "meaning": "mệt mỏi",
+      "phonetic": "[ˈtaɪərd]",
+      "pronunciation_guide": "đọc như 'thai-ờd'"
+    },
+    {
+      "word": "bored",
+      "meaning": "buồn chán",
+      "phonetic": "[bɔːrd]",
+      "pronunciation_guide": "đọc như 'bo-rd'"
+    },
+    {
+      "word": "scary",
+      "meaning": "đáng sợ",
+      "phonetic": "[ˈskɛəri]",
+      "pronunciation_guide": "đọc như 'ské-ri'"
+    },
+    {
+      "word": "friendly",
+      "meaning": "thân thiện",
+      "phonetic": "[ˈfrɛndli]",
+      "pronunciation_guide": "đọc như 'frén-li'"
+    },
+    {
+      "word": "beautiful",
+      "meaning": "đẹp",
+      "phonetic": "[ˈbjuːtɪfl]",
+      "pronunciation_guide": "đọc như 'biu-ti-ful'"
+    },
+    {
+      "word": "kind",
+      "meaning": "tốt bụng",
+      "phonetic": "[kaɪnd]",
+      "pronunciation_guide": "đọc như 'kaind'"
+    },
+    {
+      "word": "noisy",
+      "meaning": "ồn ào",
+      "phonetic": "[ˈnɔɪzi]",
+      "pronunciation_guide": "đọc như 'noi-zi'"
+    },
+    {
+      "word": "quiet",
+      "meaning": "yên tĩnh",
+      "phonetic": "[ˈkwaɪət]",
+      "pronunciation_guide": "đọc như 'kwai-ợt'"
+    },
+    {
+      "word": "polite",
+      "meaning": "lịch sự",
+      "phonetic": "[pəˈlaɪt]",
+      "pronunciation_guide": "đọc như 'pơ-lait'"
+    },
+    {
+      "word": "rude",
+      "meaning": "thô lỗ",
+      "phonetic": "[ruːd]",
+      "pronunciation_guide": "đọc như 'rúd'"
+    },
+    {
+      "word": "park",
+      "meaning": "công viên",
+      "phonetic": "[pɑːrk]",
+      "pronunciation_guide": "đọc như 'pa-k'"
+    },
+    {
+      "word": "cinema",
+      "meaning": "rạp chiếu phim",
+      "phonetic": "[ˈsɪnəmə]",
+      "pronunciation_guide": "đọc như 'sí-nơ-ma'"
+    },
+    {
+      "word": "supermarket",
+      "meaning": "siêu thị",
+      "phonetic": "[ˈsuːpərmɑːrkɪt]",
+      "pronunciation_guide": "đọc như 'sú-pơ-ma-kịt'"
+    },
+    {
+      "word": "garden",
+      "meaning": "khu vườn",
+      "phonetic": "[ˈɡɑːrdn]",
+      "pronunciation_guide": "đọc như 'ga-rdn'"
+    },
+    {
+      "word": "dog",
+      "meaning": "con chó",
+      "phonetic": "[dɔːɡ]",
+      "pronunciation_guide": "đọc như 'đo-g'"
+    },
+    {
+      "word": "cat",
+      "meaning": "con mèo",
+      "phonetic": "[kæt]",
+      "pronunciation_guide": "đọc như 'két'"
+    },
+    {
+      "word": "fish",
+      "meaning": "con cá",
+      "phonetic": "[fɪʃ]",
+      "pronunciation_guide": "đọc như 'fít-sh'"
+    }
+  ],
+  "grammar": {
+    "structure": "1. Thì Quá Khứ Đơn của Động Từ To Be (Was / Were)<ul><li>**Khẳng định (Affirmative):** Chủ ngữ số ít (I, He, She, It) + **was**; Chủ ngữ số nhiều (You, We, They) + **were**</li><li>**Phủ định (Negative):** Chủ ngữ số ít (I, He, She, It) + **was not (wasn't)**; Chủ ngữ số nhiều (You, We, They) + **were not (weren't)**</li><li>**Nghi vấn (Interrogative):** **Was** + Chủ ngữ số ít (I, he, she, it)...?; **Were** + Chủ ngữ số nhiều (you, we, they)...?</li><li>**Câu trả lời ngắn (Short Answers):** Yes, I/he/she/it was. / No, I/he/she/it wasn't. | Yes, you/we/they were. / No, you/we/they weren't.</li></ul>2. Cách dùng: Diễn tả các hành động hoặc trạng thái đã xảy ra tại một thời điểm xác định trong quá khứ.3. Các cụm từ chỉ thời gian thường gặp: yesterday (hôm qua), last week/month/year (tuần/tháng/năm trước), two days/weeks/months/hours ago (hai ngày/tuần/tháng/giờ trước), then (lúc đó), yesterday morning/afternoon (sáng/chiều hôm qua), last night (tối qua).",
+    "examples": [
+      "I was at the circus yesterday.",
+      "The questions were easy.",
+      "Tina was in London last Sunday.",
+      "Was London beautiful? Yes, it was.",
+      "They weren't happy.",
+      "You were tired last night."
+    ]
+  },
+  "listening_passages": [
+    {
+      "id": 1,
+      "title": "A Day at the Park",
+      "emoji": "🌳",
+      "color": "from-emerald-400 to-teal-600",
+      "sentences": [
+        "Last Sunday, Leo and his family were at the big park.",
+        "It was a very sunny day.",
+        "Leo was so happy because his best friend, Mia, was there too.",
+        "Mia and Leo were friendly.",
+        "They were together for many hours.",
+        "Mia's dog, Max, was with them.",
+        "Max was very playful.",
+        "He was a small brown dog.",
+        "There were many children in the park.",
+        "They were all playing happily.",
+        "Some children were on the swings.",
+        "Others were running on the grass.",
+        "It was a wonderful day for everyone.",
+        "They were a bit tired last night.",
+        "But they were still smiling!"
+      ],
+      "questions": [
+        {
+          "id": 1,
+          "type": "mc",
+          "question": "Where were Leo and his family last Sunday?",
+          "correct": "At the big park",
+          "options": [
+            "At the cinema",
+            "At home",
+            "At the big park",
+            "At the supermarket"
+          ]
+        },
+        {
+          "id": 2,
+          "type": "tf",
+          "question": "The weather last Sunday was rainy.",
+          "correct": "false",
+          "options": []
+        },
+        {
+          "id": 3,
+          "type": "mc",
+          "question": "Who was with Leo at the park?",
+          "correct": "His friend Mia",
+          "options": [
+            "His teacher",
+            "His friend Mia",
+            "His cousin",
+            "His grandma"
+          ]
+        },
+        {
+          "id": 4,
+          "type": "tf",
+          "question": "Max, Mia's dog, was a big black dog.",
+          "correct": "false",
+          "options": []
+        },
+        {
+          "id": 5,
+          "type": "mc",
+          "question": "How were Leo and Mia at the park?",
+          "correct": "They were friendly.",
+          "options": [
+            "They were sad.",
+            "They were angry.",
+            "They were friendly.",
+            "They were bored."
+          ]
+        },
+        {
+          "id": 6,
+          "type": "tf",
+          "question": "There were only a few children in the park.",
+          "correct": "false",
+          "options": []
+        },
+        {
+          "id": 7,
+          "type": "mc",
+          "question": "What were some children doing in the park?",
+          "correct": "On the swings",
+          "options": [
+            "Sleeping",
+            "Eating lunch",
+            "On the swings",
+            "Watching TV"
+          ]
+        },
+        {
+          "id": 8,
+          "type": "tf",
+          "question": "Everyone was sad after the wonderful day.",
+          "correct": "false",
+          "options": []
+        },
+        {
+          "id": 9,
+          "type": "mc",
+          "question": "How were Leo and his family last night?",
+          "correct": "They were a bit tired.",
+          "options": [
+            "They were very happy.",
+            "They were a bit tired.",
+            "They were hungry.",
+            "They were bored."
+          ]
+        },
+        {
+          "id": 10,
+          "type": "tf",
+          "question": "The day at the park was boring.",
+          "correct": "false",
+          "options": []
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "My First Day at School",
+      "emoji": "🏫",
+      "color": "from-sky-400 to-blue-600",
+      "sentences": [
+        "Last year, it was my first day at a new school.",
+        "I was a bit nervous but also very excited.",
+        "My mom was with me.",
+        "She was very supportive.",
+        "The school was big and beautiful.",
+        "My classroom was small and cozy.",
+        "There were many new children in my class.",
+        "They were all very friendly.",
+        "My teacher, Miss Lily, was kind and patient.",
+        "She was tall with long brown hair.",
+        "We were all happy to meet each other.",
+        "The lessons were interesting.",
+        "Lunchtime was fun, we were all outside.",
+        "It was a great first day!",
+        "I wasn't nervous anymore."
+      ],
+      "questions": [
+        {
+          "id": 1,
+          "type": "mc",
+          "question": "When was the narrator's first day at a new school?",
+          "correct": "Last year",
+          "options": [
+            "Last week",
+            "Last month",
+            "Last year",
+            "Yesterday"
+          ]
+        },
+        {
+          "id": 2,
+          "type": "tf",
+          "question": "The narrator was very sad on the first day.",
+          "correct": "false",
+          "options": []
+        },
+        {
+          "id": 3,
+          "type": "mc",
+          "question": "Who was with the narrator?",
+          "correct": "Her mom",
+          "options": [
+            "Her dad",
+            "Her best friend",
+            "Her mom",
+            "Her teacher"
+          ]
+        },
+        {
+          "id": 4,
+          "type": "tf",
+          "question": "The school was small and old.",
+          "correct": "false",
+          "options": []
+        },
+        {
+          "id": 5,
+          "type": "mc",
+          "question": "How were the new children in the class?",
+          "correct": "They were friendly.",
+          "options": [
+            "They were rude.",
+            "They were shy.",
+            "They were friendly.",
+            "They were noisy."
+          ]
+        },
+        {
+          "id": 6,
+          "type": "tf",
+          "question": "Miss Lily, the teacher, was short.",
+          "correct": "false",
+          "options": []
+        },
+        {
+          "id": 7,
+          "type": "mc",
+          "question": "How were the lessons?",
+          "correct": "Interesting",
+          "options": [
+            "Boring",
+            "Difficult",
+            "Interesting",
+            "Easy"
+          ]
+        },
+        {
+          "id": 8,
+          "type": "tf",
+          "question": "Lunchtime was inside the classroom.",
+          "correct": "false",
+          "options": []
+        },
+        {
+          "id": 9,
+          "type": "mc",
+          "question": "How did the narrator feel after the first day?",
+          "correct": "Very happy",
+          "options": [
+            "Still nervous",
+            "Very happy",
+            "Bored",
+            "Tired"
+          ]
+        },
+        {
+          "id": 10,
+          "type": "tf",
+          "question": "The teacher was not patient.",
+          "correct": "false",
+          "options": []
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "A Trip to the Zoo",
+      "emoji": "🦁",
+      "color": "from-pink-500 to-rose-600",
+      "sentences": [
+        "Two days ago, my cousins and I were at the zoo.",
+        "It was a very exciting trip!",
+        "The zoo was quite big.",
+        "There were many interesting animals.",
+        "The lions were majestic but quiet.",
+        "The monkeys were very noisy and playful.",
+        "We were happy to see a baby giraffe.",
+        "It was so cute and friendly.",
+        "The elephants were huge and impressive.",
+        "There were also some beautiful birds.",
+        "My cousins, Lily and Tom, were very excited.",
+        "They were a bit tired in the afternoon.",
+        "But they were not bored at all.",
+        "It was a memorable day for all of us.",
+        "We were all smiling when we went home."
+      ],
+      "questions": [
+        {
+          "id": 1,
+          "type": "mc",
+          "question": "When were the narrator and cousins at the zoo?",
+          "correct": "Two days ago",
+          "options": [
+            "Yesterday",
+            "Last week",
+            "Two days ago",
+            "Last month"
+          ]
+        },
+        {
+          "id": 2,
+          "type": "tf",
+          "question": "The trip to the zoo was boring.",
+          "correct": "false",
+          "options": []
+        },
+        {
+          "id": 3,
+          "type": "mc",
+          "question": "How were the lions?",
+          "correct": "Majestic but quiet",
+          "options": [
+            "Noisy",
+            "Majestic but quiet",
+            "Playful",
+            "Scary"
+          ]
+        },
+        {
+          "id": 4,
+          "type": "tf",
+          "question": "The monkeys were quiet.",
+          "correct": "false",
+          "options": []
+        },
+        {
+          "id": 5,
+          "type": "mc",
+          "question": "What did they see that was cute and friendly?",
+          "correct": "A baby giraffe",
+          "options": [
+            "A baby lion",
+            "A baby elephant",
+            "A baby monkey",
+            "A baby giraffe"
+          ]
+        },
+        {
+          "id": 6,
+          "type": "tf",
+          "question": "Lily and Tom were bored in the afternoon.",
+          "correct": "false",
+          "options": []
+        },
+        {
+          "id": 7,
+          "type": "mc",
+          "question": "How were the elephants?",
+          "correct": "Huge and impressive",
+          "options": [
+            "Small and quiet",
+            "Huge and impressive",
+            "Noisy and playful",
+            "Scary"
+          ]
+        },
+        {
+          "id": 8,
+          "type": "tf",
+          "question": "They also saw some ugly birds.",
+          "correct": "false",
+          "options": []
+        },
+        {
+          "id": 9,
+          "type": "mc",
+          "question": "How did the cousins feel in the afternoon?",
+          "correct": "A bit tired",
+          "options": [
+            "Very excited",
+            "Not bored",
+            "A bit tired",
+            "Angry"
+          ]
+        },
+        {
+          "id": 10,
+          "type": "tf",
+          "question": "Everyone was crying when they went home.",
+          "correct": "false",
+          "options": []
+        }
+      ]
+    }
+  ],
+  "scramble_sentences": [
+    {
+      "id": 1,
+      "words": [
+        "He",
+        "was",
+        "at",
+        "home",
+        "last",
+        "night",
+        "."
+      ],
+      "hint": "Tối qua anh ấy ở nhà."
+    },
+    {
+      "id": 2,
+      "words": [
+        "They",
+        "were",
+        "in",
+        "the",
+        "garden",
+        "yesterday",
+        "."
+      ],
+      "hint": "Hôm qua họ ở trong vườn."
+    },
+    {
+      "id": 3,
+      "words": [
+        "She",
+        "was",
+        "happy",
+        "."
+      ],
+      "hint": "Cô ấy đã vui vẻ."
+    },
+    {
+      "id": 4,
+      "words": [
+        "I",
+        "wasn't",
+        "tired",
+        "last",
+        "week",
+        "."
+      ],
+      "hint": "Tôi không mệt mỏi tuần trước."
+    },
+    {
+      "id": 5,
+      "words": [
+        "Was",
+        "the",
+        "film",
+        "scary",
+        "?"
+      ],
+      "hint": "Bộ phim có đáng sợ không?"
+    },
+    {
+      "id": 6,
+      "words": [
+        "You",
+        "were",
+        "always",
+        "polite",
+        "."
+      ],
+      "hint": "Bạn luôn luôn lịch sự."
+    },
+    {
+      "id": 7,
+      "words": [
+        "My",
+        "friends",
+        "weren't",
+        "at",
+        "the",
+        "cinema",
+        "."
+      ],
+      "hint": "Bạn bè của tôi không ở rạp chiếu phim."
+    },
+    {
+      "id": 8,
+      "words": [
+        "It",
+        "was",
+        "very",
+        "hot",
+        "yesterday",
+        "."
+      ],
+      "hint": "Hôm qua trời rất nóng."
+    },
+    {
+      "id": 9,
+      "words": [
+        "Was",
+        "the",
+        "dog",
+        "noisy",
+        "?"
+      ],
+      "hint": "Con chó có ồn ào không?"
+    },
+    {
+      "id": 10,
+      "words": [
+        "We",
+        "were",
+        "at",
+        "school",
+        "two",
+        "hours",
+        "ago",
+        "."
+      ],
+      "hint": "Chúng tôi ở trường hai giờ trước."
+    },
+    {
+      "id": 11,
+      "words": [
+        "He",
+        "wasn't",
+        "a",
+        "doctor",
+        "."
+      ],
+      "hint": "Anh ấy không phải là bác sĩ."
+    },
+    {
+      "id": 12,
+      "words": [
+        "Were",
+        "they",
+        "in",
+        "London",
+        "last",
+        "year",
+        "?"
+      ],
+      "hint": "Năm ngoái họ ở London phải không?"
+    },
+    {
+      "id": 13,
+      "words": [
+        "The",
+        "children",
+        "were",
+        "quiet",
+        "."
+      ],
+      "hint": "Những đứa trẻ đã yên tĩnh."
+    },
+    {
+      "id": 14,
+      "words": [
+        "She",
+        "was",
+        "a",
+        "nice",
+        "girl",
+        "."
+      ],
+      "hint": "Cô ấy là một cô bé tốt."
+    },
+    {
+      "id": 15,
+      "words": [
+        "I",
+        "wasn't",
+        "bored",
+        "last",
+        "night",
+        "."
+      ],
+      "hint": "Tối qua tôi không buồn chán."
+    }
+  ],
+  "qa_questions": [
+    {
+      "id": 1,
+      "situation": "Bạn muốn biết Lisa có vui vẻ trong bữa tiệc hôm qua không.",
+      "question": "Was Lisa happy at the party yesterday?",
+      "answers": [
+        "Yes, she was.",
+        "No, she wasn't.",
+        "Yes, she is.",
+        "No, she isn't."
+      ],
+      "correct": "Yes, she was.",
+      "explanation": "Dùng \"was\" cho chủ ngữ \"Lisa\" và quá khứ đơn."
+    },
+    {
+      "id": 2,
+      "situation": "Bạn muốn hỏi bạn bè có mệt sau chuyến đi không.",
+      "question": "Were you tired after the trip?",
+      "answers": [
+        "Yes, I was.",
+        "No, I weren't.",
+        "Yes, I am.",
+        "No, I am not."
+      ],
+      "correct": "Yes, I was.",
+      "explanation": "Dùng \"were\" cho chủ ngữ \"you\" trong câu hỏi và \"was\" cho \"I\" trong câu trả lời quá khứ đơn."
+    },
+    {
+      "id": 3,
+      "situation": "Bạn muốn nói rằng bộ phim tuần trước rất hay.",
+      "question": "How was the film last week?",
+      "answers": [
+        "It was great.",
+        "It is great.",
+        "They were great.",
+        "I was great."
+      ],
+      "correct": "It was great.",
+      "explanation": "Dùng \"was\" cho chủ ngữ \"it\" và thì quá khứ đơn."
+    },
+    {
+      "id": 4,
+      "situation": "Bạn muốn biết hôm qua có nhiều người ở công viên không.",
+      "question": "Were there many people in the park yesterday?",
+      "answers": [
+        "Yes, there were.",
+        "No, there was.",
+        "Yes, there is.",
+        "No, there isn't."
+      ],
+      "correct": "Yes, there were.",
+      "explanation": "Dùng \"were there\" cho câu hỏi về số nhiều trong quá khứ."
+    },
+    {
+      "id": 5,
+      "situation": "Bạn muốn hỏi Max có phải là học sinh giỏi không vào năm ngoái.",
+      "question": "Was Max a good student last year?",
+      "answers": [
+        "Yes, he was.",
+        "No, he weren't.",
+        "Yes, he is.",
+        "No, he doesn't."
+      ],
+      "correct": "Yes, he was.",
+      "explanation": "Dùng \"was\" cho chủ ngữ \"Max\" và quá khứ đơn."
+    },
+    {
+      "id": 6,
+      "situation": "Bạn muốn nói rằng hôm qua trời không mưa.",
+      "question": "Was it rainy yesterday?",
+      "answers": [
+        "Yes, it was.",
+        "No, it wasn't.",
+        "Yes, it is.",
+        "No, it isn't."
+      ],
+      "correct": "No, it wasn't.",
+      "explanation": "Dùng \"wasn't\" cho chủ ngữ \"it\" trong câu phủ định quá khứ đơn."
+    },
+    {
+      "id": 7,
+      "situation": "Bạn muốn biết bố mẹ bạn có ở nhà tối qua không.",
+      "question": "Were your parents at home last night?",
+      "answers": [
+        "Yes, they were.",
+        "No, they wasn't.",
+        "Yes, they are.",
+        "No, they don't."
+      ],
+      "correct": "Yes, they were.",
+      "explanation": "Dùng \"were\" cho chủ ngữ số nhiều \"your parents\" và quá khứ đơn."
+    },
+    {
+      "id": 8,
+      "situation": "Bạn muốn nói rằng bạn không đói vào buổi sáng.",
+      "question": "Were you hungry this morning?",
+      "answers": [
+        "Yes, I was.",
+        "No, I wasn't.",
+        "Yes, I am.",
+        "No, I don't."
+      ],
+      "correct": "No, I wasn't.",
+      "explanation": "Dùng \"wasn't\" cho chủ ngữ \"I\" trong câu phủ định quá khứ đơn."
+    },
+    {
+      "id": 9,
+      "situation": "Bạn muốn hỏi ngôi nhà có cũ không.",
+      "question": "Was the house old?",
+      "answers": [
+        "Yes, it was.",
+        "No, it were.",
+        "Yes, it is.",
+        "No, it wasn't."
+      ],
+      "correct": "Yes, it was.",
+      "explanation": "Dùng \"was\" cho chủ ngữ số ít \"the house\" và thì quá khứ đơn."
+    },
+    {
+      "id": 10,
+      "situation": "Bạn muốn nói rằng những người bạn rất thân thiện.",
+      "question": "How were your new friends?",
+      "answers": [
+        "They were friendly.",
+        "They was friendly.",
+        "They are friendly.",
+        "It was friendly."
+      ],
+      "correct": "They were friendly.",
+      "explanation": "Dùng \"were\" cho chủ ngữ số nhiều \"They\" và thì quá khứ đơn."
+    },
+    {
+      "id": 11,
+      "situation": "Bạn muốn biết buổi hòa nhạc tuần trước có thú vị không.",
+      "question": "Was the concert interesting last week?",
+      "answers": [
+        "Yes, it was.",
+        "No, it isn't.",
+        "Yes, it is.",
+        "No, it weren't."
+      ],
+      "correct": "Yes, it was.",
+      "explanation": "Dùng \"was\" cho chủ ngữ số ít \"the concert\" và quá khứ đơn."
+    },
+    {
+      "id": 12,
+      "situation": "Bạn muốn hỏi em gái bạn có ở trường hôm qua không.",
+      "question": "Was your sister at school yesterday?",
+      "answers": [
+        "Yes, she was.",
+        "No, she aren't.",
+        "Yes, she is.",
+        "No, she wasn't."
+      ],
+      "correct": "Yes, she was.",
+      "explanation": "Dùng \"was\" cho chủ ngữ \"your sister\" và quá khứ đơn."
+    },
+    {
+      "id": 13,
+      "situation": "Bạn muốn nói rằng chúng tôi rất vui vẻ trong chuyến đi dã ngoại.",
+      "question": "How was your picnic trip?",
+      "answers": [
+        "We were fun.",
+        "It was fun.",
+        "They were fun.",
+        "I was fun."
+      ],
+      "correct": "It was fun.",
+      "explanation": "\"Trip\" là danh từ số ít, dùng \"It was\"."
+    },
+    {
+      "id": 14,
+      "situation": "Bạn muốn hỏi những cuốn sách có trên bàn không.",
+      "question": "Were the books on the table?",
+      "answers": [
+        "Yes, they were.",
+        "No, they wasn't.",
+        "Yes, they are.",
+        "No, they is."
+      ],
+      "correct": "Yes, they were.",
+      "explanation": "Dùng \"were\" cho chủ ngữ số nhiều \"the books\" và quá khứ đơn."
+    },
+    {
+      "id": 15,
+      "situation": "Bạn muốn nói rằng cô giáo rất tốt bụng.",
+      "question": "Was your teacher kind?",
+      "answers": [
+        "Yes, she was.",
+        "No, she weren't.",
+        "Yes, she is.",
+        "No, she don't."
+      ],
+      "correct": "Yes, she was.",
+      "explanation": "Dùng \"was\" cho chủ ngữ số ít \"your teacher\" và quá khứ đơn."
+    }
+  ]
+}

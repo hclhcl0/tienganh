@@ -1,0 +1,788 @@
+{
+  "unit_id": 104,
+  "unit_title": "Progress Test 4 (Units 13-16)",
+  "type": "revision",
+  "emoji": "🏁",
+  "color": "from-amber-500 to-orange-600",
+  "vocabulary": [
+    {
+      "word": "park",
+      "meaning": "công viên",
+      "phonetic": "/pɑːk/",
+      "pronunciation_guide": "paak"
+    },
+    {
+      "word": "path",
+      "meaning": "lối đi",
+      "phonetic": "/pɑːθ/",
+      "pronunciation_guide": "paath"
+    },
+    {
+      "word": "pond",
+      "meaning": "ao, hồ nhỏ",
+      "phonetic": "/pɒnd/",
+      "pronunciation_guide": "pond"
+    },
+    {
+      "word": "grass",
+      "meaning": "cỏ",
+      "phonetic": "/ɡrɑːs/",
+      "pronunciation_guide": "graas"
+    },
+    {
+      "word": "rubbish",
+      "meaning": "rác",
+      "phonetic": "/ˈrʌbɪʃ/",
+      "pronunciation_guide": "rắp-bịch"
+    },
+    {
+      "word": "uniform",
+      "meaning": "đồng phục",
+      "phonetic": "/ˈjuːnɪfɔːm/",
+      "pronunciation_guide": "yu-ni-fom"
+    },
+    {
+      "word": "homework",
+      "meaning": "bài tập về nhà",
+      "phonetic": "/ˈhəʊmwɜːk/",
+      "pronunciation_guide": "hô-m-work"
+    },
+    {
+      "word": "dish",
+      "meaning": "đĩa, món ăn",
+      "phonetic": "/dɪʃ/",
+      "pronunciation_guide": "đích"
+    },
+    {
+      "word": "sandwich",
+      "meaning": "bánh sandwich",
+      "phonetic": "/ˈsænwɪdʒ/",
+      "pronunciation_guide": "san-quýt"
+    },
+    {
+      "word": "window",
+      "meaning": "cửa sổ",
+      "phonetic": "/ˈwɪndəʊ/",
+      "pronunciation_guide": "win-đô"
+    },
+    {
+      "word": "tired",
+      "meaning": "mệt mỏi",
+      "phonetic": "/ˈtaɪəd/",
+      "pronunciation_guide": "thai-ờd"
+    },
+    {
+      "word": "bored",
+      "meaning": "chán nản",
+      "phonetic": "/bɔːd/",
+      "pronunciation_guide": "boord"
+    },
+    {
+      "word": "happy",
+      "meaning": "vui vẻ",
+      "phonetic": "/ˈhæpi/",
+      "pronunciation_guide": "hép-pi"
+    },
+    {
+      "word": "beautiful",
+      "meaning": "đẹp",
+      "phonetic": "/ˈbjuːtɪfəl/",
+      "pronunciation_guide": "byu-ti-phồ"
+    },
+    {
+      "word": "swim",
+      "meaning": "bơi",
+      "phonetic": "/swɪm/",
+      "pronunciation_guide": "xoim"
+    },
+    {
+      "word": "climb",
+      "meaning": "trèo",
+      "phonetic": "/klaɪm/",
+      "pronunciation_guide": "khlaim"
+    },
+    {
+      "word": "dance",
+      "meaning": "nhảy",
+      "phonetic": "/dɑːns/",
+      "pronunciation_guide": "đaans"
+    },
+    {
+      "word": "sing",
+      "meaning": "hát",
+      "phonetic": "/sɪŋ/",
+      "pronunciation_guide": "xing"
+    },
+    {
+      "word": "play",
+      "meaning": "chơi",
+      "phonetic": "/pleɪ/",
+      "pronunciation_guide": "plei"
+    },
+    {
+      "word": "visit",
+      "meaning": "thăm",
+      "phonetic": "/ˈvɪzɪt/",
+      "pronunciation_guide": "vi-zit"
+    }
+  ],
+  "grammar": {
+    "structure": "Ôn tập các cấu trúc: Must / Mustn't (Nghĩa vụ, Cấm đoán), Have to / Don't have to (Sự cần thiết, không cần thiết), Shall / May (Đề xuất, Xin phép), và Thì Quá Khứ Đơn với động từ 'to be' (was/were), 'have' (had), 'can' (could), và các động từ quy tắc.",
+    "examples": [
+      "You must do your homework every day.",
+      "We mustn't eat in class.",
+      "I have to wear a uniform at school.",
+      "You don't have to come to the party with me.",
+      "Shall I make you a cup of tea?",
+      "May I open the door?",
+      "I was at the circus yesterday.",
+      "Amadeus Mozart could play the piano when he was four.",
+      "I played basketball yesterday."
+    ]
+  },
+  "quiz_questions": [
+    {
+      "id": 1,
+      "question": "There aren't ___ knives on the table.",
+      "options": [
+        "some",
+        "any",
+        "a",
+        "an"
+      ],
+      "correct": "any",
+      "explanation": "'Any' dùng trong câu phủ định."
+    },
+    {
+      "id": 2,
+      "question": "___ sugar do we need?",
+      "options": [
+        "How much",
+        "How many",
+        "How",
+        "What"
+      ],
+      "correct": "How much",
+      "explanation": "'Sugar' là danh từ không đếm được, dùng 'How much'."
+    },
+    {
+      "id": 3,
+      "question": "There is ___ cheese in the fridge.",
+      "options": [
+        "some",
+        "any",
+        "a",
+        "an"
+      ],
+      "correct": "some",
+      "explanation": "'Some' dùng trong câu khẳng định với danh từ không đếm được."
+    },
+    {
+      "id": 4,
+      "question": "___ apples do you need?",
+      "options": [
+        "How much",
+        "How many",
+        "How",
+        "What"
+      ],
+      "correct": "How many",
+      "explanation": "'Apples' là danh từ đếm được số nhiều, dùng 'How many'."
+    },
+    {
+      "id": 5,
+      "question": "Are there ___ oranges left?",
+      "options": [
+        "some",
+        "any",
+        "a",
+        "an"
+      ],
+      "correct": "any",
+      "explanation": "'Any' dùng trong câu hỏi."
+    },
+    {
+      "id": 6,
+      "question": "There aren't ___ boys in my class.",
+      "options": [
+        "some",
+        "any",
+        "a",
+        "an"
+      ],
+      "correct": "any",
+      "explanation": "'Any' dùng trong câu phủ định."
+    },
+    {
+      "id": 7,
+      "question": "___ chairs do we need?",
+      "options": [
+        "How much",
+        "How many",
+        "How",
+        "What"
+      ],
+      "correct": "How many",
+      "explanation": "'Chairs' là danh từ đếm được số nhiều, dùng 'How many'."
+    },
+    {
+      "id": 8,
+      "question": "___ your room yesterday?",
+      "options": [
+        "Did you clean",
+        "Are you cleaning",
+        "Do you clean",
+        "Have you cleaned"
+      ],
+      "correct": "Did you clean",
+      "explanation": "'Yesterday' là dấu hiệu của thì Quá khứ đơn."
+    },
+    {
+      "id": 9,
+      "question": "Kelly is in the kitchen. She ___ the dishes.",
+      "options": [
+        "washes",
+        "is washing",
+        "washed",
+        "will wash"
+      ],
+      "correct": "is washing",
+      "explanation": "Hành động đang xảy ra tại thời điểm nói ('is in the kitchen')."
+    },
+    {
+      "id": 10,
+      "question": "When ___ us? Next month?",
+      "options": [
+        "are you going to visit",
+        "did you visit",
+        "do you visit",
+        "will you visit"
+      ],
+      "correct": "are you going to visit",
+      "explanation": "'Next month' chỉ kế hoạch trong tương lai, dùng 'be going to'."
+    },
+    {
+      "id": 11,
+      "question": "He ___ his mother with the housework. He's such a nice boy.",
+      "options": [
+        "often helped",
+        "often helps",
+        "is often going to help",
+        "will often help"
+      ],
+      "correct": "often helps",
+      "explanation": "Nói về thói quen, sự thật, dùng Hiện tại đơn với trạng từ tần suất."
+    },
+    {
+      "id": 12,
+      "question": "Why ___? What's wrong?",
+      "options": [
+        "did you cry",
+        "do you cry",
+        "are you crying",
+        "have you cried"
+      ],
+      "correct": "are you crying",
+      "explanation": "'What's wrong?' hỏi về tình hình hiện tại, gợi ý Hiện tại tiếp diễn."
+    },
+    {
+      "id": 13,
+      "question": "You ___ tell me the truth.",
+      "options": [
+        "must",
+        "may",
+        "can",
+        "should"
+      ],
+      "correct": "must",
+      "explanation": "'Must' thể hiện sự bắt buộc, cần thiết."
+    },
+    {
+      "id": 14,
+      "question": "___ watch this film, please? I like action films.",
+      "options": [
+        "Can I",
+        "Do I have to",
+        "May I",
+        "Shall I"
+      ],
+      "correct": "Can I",
+      "explanation": "'Can I' dùng để xin phép một cách thân mật."
+    },
+    {
+      "id": 15,
+      "question": "___ we eat now? I'm starving.",
+      "options": [
+        "Shall",
+        "Must",
+        "May",
+        "Do"
+      ],
+      "correct": "Shall",
+      "explanation": "'Shall we' dùng để đề xuất."
+    },
+    {
+      "id": 16,
+      "question": "I ___ swim when I was three.",
+      "options": [
+        "can",
+        "could",
+        "will be able to",
+        "must"
+      ],
+      "correct": "could",
+      "explanation": "'When I was three' chỉ khả năng trong quá khứ, dùng 'could'."
+    },
+    {
+      "id": 17,
+      "question": "You ___ bring a camera. I have one.",
+      "options": [
+        "don't have to",
+        "can't",
+        "mustn't",
+        "shouldn't"
+      ],
+      "correct": "don't have to",
+      "explanation": "'Don't have to' thể hiện sự không cần thiết."
+    },
+    {
+      "id": 18,
+      "question": "___ wear this uniform? I hate it!",
+      "options": [
+        "May I",
+        "Do I have to",
+        "Shall I",
+        "Can I"
+      ],
+      "correct": "Do I have to",
+      "explanation": "'Do I have to' hỏi về sự bắt buộc."
+    },
+    {
+      "id": 19,
+      "question": "You ___ be quiet in here. People are studying.",
+      "options": [
+        "can",
+        "must",
+        "may",
+        "should"
+      ],
+      "correct": "must",
+      "explanation": "'Must' thể hiện sự bắt buộc mạnh mẽ (vì người khác đang học)."
+    },
+    {
+      "id": 20,
+      "question": "___ I ask you a question, please?",
+      "options": [
+        "May",
+        "Must",
+        "Shall",
+        "Can"
+      ],
+      "correct": "May",
+      "explanation": "'May I' dùng để xin phép một cách lịch sự."
+    }
+  ],
+  "scramble_sentences": [
+    {
+      "id": 1,
+      "words": [
+        "You",
+        "must",
+        "do",
+        "your",
+        "homework",
+        "every",
+        "day",
+        "."
+      ],
+      "hint": "Bạn phải làm bài tập về nhà mỗi ngày."
+    },
+    {
+      "id": 2,
+      "words": [
+        "We",
+        "mustn't",
+        "eat",
+        "in",
+        "class",
+        "."
+      ],
+      "hint": "Chúng ta không được ăn trong lớp."
+    },
+    {
+      "id": 3,
+      "words": [
+        "She",
+        "has",
+        "to",
+        "wear",
+        "a",
+        "uniform",
+        "at",
+        "school",
+        "."
+      ],
+      "hint": "Cô ấy phải mặc đồng phục ở trường."
+    },
+    {
+      "id": 4,
+      "words": [
+        "I",
+        "don't",
+        "have",
+        "to",
+        "get",
+        "up",
+        "early",
+        "tomorrow",
+        "."
+      ],
+      "hint": "Tôi không cần phải dậy sớm vào ngày mai."
+    },
+    {
+      "id": 5,
+      "words": [
+        "Shall",
+        "I",
+        "help",
+        "you",
+        "with",
+        "your",
+        "bags",
+        "?"
+      ],
+      "hint": "Tôi giúp bạn xách túi nhé?"
+    },
+    {
+      "id": 6,
+      "words": [
+        "May",
+        "I",
+        "open",
+        "the",
+        "window",
+        ",",
+        "please",
+        "?"
+      ],
+      "hint": "Tôi có thể mở cửa sổ được không?"
+    },
+    {
+      "id": 7,
+      "words": [
+        "He",
+        "was",
+        "at",
+        "the",
+        "park",
+        "yesterday",
+        "."
+      ],
+      "hint": "Anh ấy đã ở công viên ngày hôm qua."
+    },
+    {
+      "id": 8,
+      "words": [
+        "They",
+        "were",
+        "happy",
+        "last",
+        "week",
+        "."
+      ],
+      "hint": "Họ đã vui vẻ vào tuần trước."
+    },
+    {
+      "id": 9,
+      "words": [
+        "She",
+        "had",
+        "long",
+        "hair",
+        "when",
+        "she",
+        "was",
+        "young",
+        "."
+      ],
+      "hint": "Cô ấy có mái tóc dài khi còn trẻ."
+    },
+    {
+      "id": 10,
+      "words": [
+        "I",
+        "couldn't",
+        "swim",
+        "when",
+        "I",
+        "was",
+        "three",
+        "."
+      ],
+      "hint": "Tôi không thể bơi khi tôi ba tuổi."
+    },
+    {
+      "id": 11,
+      "words": [
+        "He",
+        "played",
+        "football",
+        "last",
+        "Saturday",
+        "."
+      ],
+      "hint": "Anh ấy đã chơi bóng đá vào thứ Bảy tuần trước."
+    },
+    {
+      "id": 12,
+      "words": [
+        "My",
+        "dad",
+        "cooked",
+        "dinner",
+        "yesterday",
+        "evening",
+        "."
+      ],
+      "hint": "Bố tôi đã nấu bữa tối vào tối qua."
+    },
+    {
+      "id": 13,
+      "words": [
+        "Did",
+        "you",
+        "visit",
+        "your",
+        "grandparents",
+        "last",
+        "weekend",
+        "?"
+      ],
+      "hint": "Bạn có thăm ông bà vào cuối tuần trước không?"
+    },
+    {
+      "id": 14,
+      "words": [
+        "She",
+        "walked",
+        "to",
+        "school",
+        "this",
+        "morning",
+        "."
+      ],
+      "hint": "Cô ấy đã đi bộ đến trường sáng nay."
+    },
+    {
+      "id": 15,
+      "words": [
+        "The",
+        "children",
+        "watched",
+        "a",
+        "film",
+        "on",
+        "TV",
+        "."
+      ],
+      "hint": "Bọn trẻ đã xem một bộ phim trên TV."
+    }
+  ],
+  "qa_questions": [
+    {
+      "id": 1,
+      "situation": "Bạn thấy bạn mình trông rất mệt mỏi.",
+      "question": "You look so tired! Must you work late tonight?",
+      "answers": [
+        "Yes, I must.",
+        "No, I don't have to.",
+        "Yes, I have to.",
+        "No, I mustn't."
+      ],
+      "correct": "Yes, I have to.",
+      "explanation": "Hỏi về sự bắt buộc, không phải nghĩa vụ đạo đức."
+    },
+    {
+      "id": 2,
+      "situation": "Bạn muốn ăn bánh.",
+      "question": "Shall I make you a sandwich?",
+      "answers": [
+        "Yes, please!",
+        "No, you mustn't.",
+        "Yes, you have to.",
+        "No, I don't want to."
+      ],
+      "correct": "Yes, please!",
+      "explanation": "'Shall I' là câu đề xuất, phản ứng lịch sự là chấp nhận."
+    },
+    {
+      "id": 3,
+      "situation": "Bạn đang ở thư viện.",
+      "question": "Must we be quiet in the library?",
+      "answers": [
+        "Yes, we must.",
+        "No, we don't have to.",
+        "No, we mustn't.",
+        "Yes, we can."
+      ],
+      "correct": "Yes, we must.",
+      "explanation": "Thư viện là nơi cần giữ trật tự, 'must' thể hiện sự bắt buộc."
+    },
+    {
+      "id": 4,
+      "situation": "Bạn muốn xin phép dùng máy tính của bạn mình.",
+      "question": "May I use your computer, please?",
+      "answers": [
+        "Yes, you may.",
+        "No, you mustn't.",
+        "Yes, you must.",
+        "No, you don't have to."
+      ],
+      "correct": "Yes, you may.",
+      "explanation": "'May I' là câu xin phép lịch sự."
+    },
+    {
+      "id": 5,
+      "situation": "Bạn muốn biết ai đã ở nhà bạn hôm qua.",
+      "question": "Who was at your house yesterday?",
+      "answers": [
+        "My friends were.",
+        "My friend was.",
+        "It was my friends.",
+        "They were my friend."
+      ],
+      "correct": "My friends were.",
+      "explanation": "Hỏi về chủ ngữ số nhiều trong quá khứ, dùng 'were'."
+    },
+    {
+      "id": 6,
+      "situation": "Bạn hỏi bạn mình có thể bơi khi còn nhỏ không.",
+      "question": "Could you swim when you were five?",
+      "answers": [
+        "Yes, I could.",
+        "No, I couldn't.",
+        "Yes, I can.",
+        "No, I can't."
+      ],
+      "correct": "Yes, I could.",
+      "explanation": "Hỏi về khả năng trong quá khứ dùng 'could'."
+    },
+    {
+      "id": 7,
+      "situation": "Bạn hỏi bạn mình đã làm gì cuối tuần trước.",
+      "question": "What did you do last weekend?",
+      "answers": [
+        "I visited my grandparents.",
+        "I was visiting my grandparents.",
+        "I have visited my grandparents.",
+        "I will visit my grandparents."
+      ],
+      "correct": "I visited my grandparents.",
+      "explanation": "Hỏi về hành động đã xảy ra trong quá khứ, dùng Quá khứ đơn."
+    },
+    {
+      "id": 8,
+      "situation": "Bạn không cần phải mua sữa.",
+      "question": "Do I have to buy milk?",
+      "answers": [
+        "No, you don't have to. It's not necessary.",
+        "Yes, you must. We need it.",
+        "No, you mustn't. We have plenty.",
+        "Yes, you do. Please hurry."
+      ],
+      "correct": "No, you don't have to. It's not necessary.",
+      "explanation": "'Don't have to' thể hiện sự không cần thiết."
+    },
+    {
+      "id": 9,
+      "situation": "Bạn muốn đề xuất đi xem phim.",
+      "question": "Shall we go to the cinema tonight?",
+      "answers": [
+        "That sounds great!",
+        "No, we mustn't.",
+        "Yes, we have to.",
+        "No, we don't have to."
+      ],
+      "correct": "That sounds great!",
+      "explanation": "'Shall we' là câu đề xuất, phản hồi tích cực."
+    },
+    {
+      "id": 10,
+      "situation": "Bạn hỏi ai đó đã ăn bánh quy.",
+      "question": "Who ate the biscuits?",
+      "answers": [
+        "My brother did.",
+        "My brother was.",
+        "My brother had.",
+        "My brother ate it."
+      ],
+      "correct": "My brother did.",
+      "explanation": "Hỏi về chủ ngữ của hành động trong quá khứ, dùng trợ động từ 'did' để trả lời ngắn gọn."
+    },
+    {
+      "id": 11,
+      "situation": "Bạn đang nói về một quy tắc ở trường.",
+      "question": "Students ___ wear a uniform every day.",
+      "answers": [
+        "must",
+        "may",
+        "can",
+        "don't have to"
+      ],
+      "correct": "must",
+      "explanation": "Quy tắc bắt buộc, dùng 'must'."
+    },
+    {
+      "id": 12,
+      "situation": "Bạn muốn hỏi về việc tưới cây nhưng không biết có cần thiết không.",
+      "question": "Do I have to water the plants?",
+      "answers": [
+        "No, you don't have to. It rained yesterday.",
+        "Yes, you must. They are dry.",
+        "No, you can't. It's too late.",
+        "Yes, you may. If you want."
+      ],
+      "correct": "No, you don't have to. It rained yesterday.",
+      "explanation": "Hỏi về sự cần thiết, phản hồi về việc không cần thiết với lý do."
+    },
+    {
+      "id": 13,
+      "situation": "Bạn hỏi ai đó có mái tóc vàng khi còn nhỏ không.",
+      "question": "Did she have fair hair when she was a child?",
+      "answers": [
+        "Yes, she did.",
+        "No, she had.",
+        "Yes, she was.",
+        "No, she didn't had."
+      ],
+      "correct": "Yes, she did.",
+      "explanation": "Hỏi về sở hữu trong quá khứ, dùng 'did'."
+    },
+    {
+      "id": 14,
+      "situation": "Bạn hỏi về việc xem TV tối qua.",
+      "question": "Did you watch TV last night?",
+      "answers": [
+        "Yes, I watched a great film.",
+        "No, I didn't watched TV.",
+        "Yes, I was watching it.",
+        "No, I didn't."
+      ],
+      "correct": "Yes, I watched a great film.",
+      "explanation": "Hỏi về hành động đã xảy ra trong quá khứ, trả lời bằng Quá khứ đơn."
+    },
+    {
+      "id": 15,
+      "situation": "Bạn muốn đề xuất mang áo khoác vì trời lạnh.",
+      "question": "It's cold. Shall I bring your coat?",
+      "answers": [
+        "Yes, please, that would be great!",
+        "No, you mustn't.",
+        "Yes, you have to.",
+        "No, I don't need it."
+      ],
+      "correct": "Yes, please, that would be great!",
+      "explanation": "'Shall I' là câu đề xuất, phản hồi tích cực."
+    }
+  ]
+}

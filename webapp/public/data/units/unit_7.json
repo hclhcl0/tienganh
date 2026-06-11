@@ -1,0 +1,877 @@
+{
+  "unit_id": 7,
+  "unit_title": "The Imperative",
+  "emoji": "🗣️",
+  "color": "from-sky-400 to-blue-600",
+  "vocabulary": [
+    {
+      "word": "stand up",
+      "meaning": "đứng dậy",
+      "phonetic": "/stænd ʌp/",
+      "pronunciation_guide": "stend ắp"
+    },
+    {
+      "word": "sit down",
+      "meaning": "ngồi xuống",
+      "phonetic": "/sɪt daʊn/",
+      "pronunciation_guide": "sít đaun"
+    },
+    {
+      "word": "jump",
+      "meaning": "nhảy",
+      "phonetic": "/dʒʌmp/",
+      "pronunciation_guide": "dzămp"
+    },
+    {
+      "word": "draw",
+      "meaning": "vẽ",
+      "phonetic": "/drɔː/",
+      "pronunciation_guide": "đro"
+    },
+    {
+      "word": "come down",
+      "meaning": "đi xuống",
+      "phonetic": "/kʌm daʊn/",
+      "pronunciation_guide": "kăm đaun"
+    },
+    {
+      "word": "throw",
+      "meaning": "ném",
+      "phonetic": "/θrəʊ/",
+      "pronunciation_guide": "thờ-râu"
+    },
+    {
+      "word": "stop fighting",
+      "meaning": "ngừng đánh nhau",
+      "phonetic": "/stɒp ˈfaɪtɪŋ/",
+      "pronunciation_guide": "stop fai-ting"
+    },
+    {
+      "word": "cry",
+      "meaning": "khóc",
+      "phonetic": "/kraɪ/",
+      "pronunciation_guide": "krai"
+    },
+    {
+      "word": "go to bed",
+      "meaning": "đi ngủ",
+      "phonetic": "/ɡəʊ tuː bɛd/",
+      "pronunciation_guide": "gâu tu bét"
+    },
+    {
+      "word": "wash",
+      "meaning": "rửa, giặt",
+      "phonetic": "/wɒʃ/",
+      "pronunciation_guide": "wósh"
+    },
+    {
+      "word": "clap",
+      "meaning": "vỗ tay",
+      "phonetic": "/klæp/",
+      "pronunciation_guide": "klép"
+    },
+    {
+      "word": "stamp",
+      "meaning": "dậm chân",
+      "phonetic": "/stæmp/",
+      "pronunciation_guide": "stémp"
+    },
+    {
+      "word": "break",
+      "meaning": "làm vỡ",
+      "phonetic": "/breɪk/",
+      "pronunciation_guide": "brâyk"
+    },
+    {
+      "word": "catch",
+      "meaning": "bắt",
+      "phonetic": "/kætʃ/",
+      "pronunciation_guide": "kétch"
+    },
+    {
+      "word": "be careful",
+      "meaning": "cẩn thận",
+      "phonetic": "/biː ˈkɛəfʊl/",
+      "pronunciation_guide": "bi ke-ful"
+    },
+    {
+      "word": "help",
+      "meaning": "giúp đỡ",
+      "phonetic": "/hɛlp/",
+      "pronunciation_guide": "help"
+    },
+    {
+      "word": "clean",
+      "meaning": "dọn dẹp",
+      "phonetic": "/kliːn/",
+      "pronunciation_guide": "kìn"
+    },
+    {
+      "word": "listen",
+      "meaning": "lắng nghe",
+      "phonetic": "/ˈlɪsən/",
+      "pronunciation_guide": "lí-sần"
+    },
+    {
+      "word": "read",
+      "meaning": "đọc",
+      "phonetic": "/riːd/",
+      "pronunciation_guide": "rìd"
+    },
+    {
+      "word": "write",
+      "meaning": "viết",
+      "phonetic": "/raɪt/",
+      "pronunciation_guide": "rait"
+    },
+    {
+      "word": "eat",
+      "meaning": "ăn",
+      "phonetic": "/iːt/",
+      "pronunciation_guide": "ìt"
+    },
+    {
+      "word": "drink",
+      "meaning": "uống",
+      "phonetic": "/drɪŋk/",
+      "pronunciation_guide": "đrink"
+    }
+  ],
+  "grammar": {
+    "structure": "1. Affirmative Imperative (Mệnh lệnh khẳng định): Dùng để ra lệnh, yêu cầu hoặc đưa ra chỉ dẫn. Cấu trúc: Base form of the verb + (Object/Complement)2. Negative Imperative (Mệnh lệnh phủ định): Dùng để cấm đoán hoặc ngăn chặn ai đó làm gì. Cấu trúc: Don't + Base form of the verb + (Object/Complement)",
+    "examples": [
+      "Stand up.",
+      "Come here.",
+      "Be careful.",
+      "Don't sit down.",
+      "Don't break the bowl.",
+      "Don't jump!",
+      "Stop fighting!",
+      "Go to bed!",
+      "Wash your face!"
+    ]
+  },
+  "listening_passages": [
+    {
+      "id": 1,
+      "title": "Fun Time at Green Park",
+      "emoji": "🌳",
+      "color": "from-emerald-400 to-teal-600",
+      "sentences": [
+        "Hello, kids! Let's go to Green Park today.",
+        "First, run to the big slide.",
+        "Don't push your friends, be polite.",
+        "Now, climb up the ladder carefully.",
+        "Slide down fast!",
+        "Then, go to the swings.",
+        "Swing high, but don't stand up on the swings.",
+        "Next, find the sandpit.",
+        "Build a big castle there.",
+        "Don't throw sand, please.",
+        "Later, we can play football.",
+        "Kick the ball to me!",
+        "Don't run too fast with the ball.",
+        "Listen to your coach.",
+        "Have fun, everyone!"
+      ],
+      "questions": [
+        {
+          "id": 1,
+          "type": "mc",
+          "question": "Where are the kids going today?",
+          "correct": "To Green Park",
+          "options": [
+            "To the beach",
+            "To Green Park",
+            "To the cinema",
+            "To school"
+          ]
+        },
+        {
+          "id": 2,
+          "type": "tf",
+          "question": "The first instruction is to climb a tree.",
+          "correct": "false",
+          "options": []
+        },
+        {
+          "id": 3,
+          "type": "mc",
+          "question": "What should kids NOT do on the slide?",
+          "correct": "Push friends",
+          "options": [
+            "Slide fast",
+            "Be polite",
+            "Push friends",
+            "Climb carefully"
+          ]
+        },
+        {
+          "id": 4,
+          "type": "tf",
+          "question": "It's okay to stand up on the swings.",
+          "correct": "false",
+          "options": []
+        },
+        {
+          "id": 5,
+          "type": "mc",
+          "question": "What should they build in the sandpit?",
+          "correct": "A castle",
+          "options": [
+            "A house",
+            "A car",
+            "A castle",
+            "A mountain"
+          ]
+        },
+        {
+          "id": 6,
+          "type": "tf",
+          "question": "They should throw sand to their friends.",
+          "correct": "false",
+          "options": []
+        },
+        {
+          "id": 7,
+          "type": "mc",
+          "question": "What game can they play after the sandpit?",
+          "correct": "Football",
+          "options": [
+            "Basketball",
+            "Football",
+            "Tennis",
+            "Chess"
+          ]
+        },
+        {
+          "id": 8,
+          "type": "tf",
+          "question": "The coach tells them to run very fast with the ball.",
+          "correct": "false",
+          "options": []
+        },
+        {
+          "id": 9,
+          "type": "mc",
+          "question": "What is the last instruction given?",
+          "correct": "Have fun",
+          "options": [
+            "Go home",
+            "Be quiet",
+            "Listen to music",
+            "Have fun"
+          ]
+        },
+        {
+          "id": 10,
+          "type": "tf",
+          "question": "The passage gives many commands and instructions.",
+          "correct": "true",
+          "options": []
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "Let's Bake a Yummy Cake!",
+      "emoji": "🎂",
+      "color": "from-pink-500 to-rose-600",
+      "sentences": [
+        "Today, let's bake a delicious cake.",
+        "First, wash your hands thoroughly.",
+        "Get the flour, sugar, and eggs from the cupboard.",
+        "Don't forget the milk from the fridge.",
+        "Mix the butter and sugar in a big bowl.",
+        "Then, add the eggs one by one.",
+        "Stir the mixture gently.",
+        "Now, add the flour and milk.",
+        "Don't stir too fast!",
+        "Pour the batter into the cake tin.",
+        "Ask an adult to put the cake in the oven.",
+        "Wait for 30 minutes.",
+        "Don't open the oven door during baking.",
+        "Be patient!",
+        "Enjoy your yummy cake!"
+      ],
+      "questions": [
+        {
+          "id": 1,
+          "type": "mc",
+          "question": "What are they going to make today?",
+          "correct": "A cake",
+          "options": [
+            "A pie",
+            "Biscuits",
+            "A cake",
+            "Bread"
+          ]
+        },
+        {
+          "id": 2,
+          "type": "tf",
+          "question": "The first step is to get ingredients from the cupboard.",
+          "correct": "false",
+          "options": []
+        },
+        {
+          "id": 3,
+          "type": "mc",
+          "question": "Which ingredient is not mentioned to get?",
+          "correct": "Salt",
+          "options": [
+            "Flour",
+            "Salt",
+            "Sugar",
+            "Eggs"
+          ]
+        },
+        {
+          "id": 4,
+          "type": "tf",
+          "question": "They should stir the mixture very fast.",
+          "correct": "false",
+          "options": []
+        },
+        {
+          "id": 5,
+          "type": "mc",
+          "question": "Where should they pour the batter?",
+          "correct": "Into a cake tin",
+          "options": [
+            "Into a cup",
+            "Into a bowl",
+            "Into a cake tin",
+            "Onto the table"
+          ]
+        },
+        {
+          "id": 6,
+          "type": "tf",
+          "question": "Kids should put the cake in the oven by themselves.",
+          "correct": "false",
+          "options": []
+        },
+        {
+          "id": 7,
+          "type": "mc",
+          "question": "How long should they wait for the cake to bake?",
+          "correct": "30 minutes",
+          "options": [
+            "10 minutes",
+            "20 minutes",
+            "30 minutes",
+            "An hour"
+          ]
+        },
+        {
+          "id": 8,
+          "type": "tf",
+          "question": "They can open the oven door anytime during baking.",
+          "correct": "false",
+          "options": []
+        },
+        {
+          "id": 9,
+          "type": "mc",
+          "question": "What word describes the final cake?",
+          "correct": "Yummy",
+          "options": [
+            "Spicy",
+            "Salty",
+            "Bitter",
+            "Yummy"
+          ]
+        },
+        {
+          "id": 10,
+          "type": "tf",
+          "question": "This passage gives instructions using imperative sentences.",
+          "correct": "true",
+          "options": []
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "Rules for Our School Library",
+      "emoji": "📚",
+      "color": "from-violet-400 to-purple-600",
+      "sentences": [
+        "Welcome to our school library.",
+        "Please, be quiet inside the library.",
+        "Don't run or shout here.",
+        "Find a comfortable chair and sit down.",
+        "Read books carefully.",
+        "Don't write in the books.",
+        "Put the books back on the shelf after you finish.",
+        "Don't eat or drink in the library.",
+        "Keep the library clean and tidy.",
+        "Ask the librarian for help if you need it.",
+        "Don't forget to borrow books using your library card.",
+        "Return books on time, please.",
+        "Share books with your friends.",
+        "Enjoy reading!",
+        "Remember, the library is for everyone."
+      ],
+      "questions": [
+        {
+          "id": 1,
+          "type": "mc",
+          "question": "Where is this place?",
+          "correct": "A school library",
+          "options": [
+            "A classroom",
+            "A playground",
+            "A school library",
+            "A cafeteria"
+          ]
+        },
+        {
+          "id": 2,
+          "type": "tf",
+          "question": "It's okay to shout and run in the library.",
+          "correct": "false",
+          "options": []
+        },
+        {
+          "id": 3,
+          "type": "mc",
+          "question": "What should you do with books after reading?",
+          "correct": "Put them back on the shelf",
+          "options": [
+            "Take them home",
+            "Put them on the floor",
+            "Put them back on the shelf",
+            "Throw them away"
+          ]
+        },
+        {
+          "id": 4,
+          "type": "tf",
+          "question": "You can eat and drink snacks in the library.",
+          "correct": "false",
+          "options": []
+        },
+        {
+          "id": 5,
+          "type": "mc",
+          "question": "Who should you ask for help?",
+          "correct": "The librarian",
+          "options": [
+            "Your teacher",
+            "Your friend",
+            "The principal",
+            "The librarian"
+          ]
+        },
+        {
+          "id": 6,
+          "type": "tf",
+          "question": "You don't need a library card to borrow books.",
+          "correct": "false",
+          "options": []
+        },
+        {
+          "id": 7,
+          "type": "mc",
+          "question": "What is the instruction about returning books?",
+          "correct": "Return them on time",
+          "options": [
+            "Return them late",
+            "Return them on time",
+            "Don't return them",
+            "Give them to friends"
+          ]
+        },
+        {
+          "id": 8,
+          "type": "tf",
+          "question": "The library is only for specific students.",
+          "correct": "false",
+          "options": []
+        },
+        {
+          "id": 9,
+          "type": "mc",
+          "question": "What should you do with books if your friends want to read them?",
+          "correct": "Share them",
+          "options": [
+            "Keep them",
+            "Hide them",
+            "Share them",
+            "Sell them"
+          ]
+        },
+        {
+          "id": 10,
+          "type": "tf",
+          "question": "This passage provides rules and guidelines for using the library.",
+          "correct": "true",
+          "options": []
+        }
+      ]
+    }
+  ],
+  "scramble_sentences": [
+    {
+      "id": 1,
+      "words": [
+        "Stand",
+        "up",
+        "."
+      ],
+      "hint": "Đứng dậy."
+    },
+    {
+      "id": 2,
+      "words": [
+        "Don't",
+        "sit",
+        "down",
+        "."
+      ],
+      "hint": "Đừng ngồi xuống."
+    },
+    {
+      "id": 3,
+      "words": [
+        "Clap",
+        "your",
+        "hands",
+        "."
+      ],
+      "hint": "Vỗ tay đi."
+    },
+    {
+      "id": 4,
+      "words": [
+        "Don't",
+        "make",
+        "a",
+        "noise",
+        "."
+      ],
+      "hint": "Đừng làm ồn."
+    },
+    {
+      "id": 5,
+      "words": [
+        "Listen",
+        "to",
+        "your",
+        "teacher",
+        "."
+      ],
+      "hint": "Lắng nghe giáo viên của bạn."
+    },
+    {
+      "id": 6,
+      "words": [
+        "Open",
+        "the",
+        "book",
+        "."
+      ],
+      "hint": "Mở sách ra."
+    },
+    {
+      "id": 7,
+      "words": [
+        "Close",
+        "the",
+        "door",
+        "."
+      ],
+      "hint": "Đóng cửa lại."
+    },
+    {
+      "id": 8,
+      "words": [
+        "Don't",
+        "run",
+        "in",
+        "the",
+        "corridor",
+        "."
+      ],
+      "hint": "Đừng chạy trong hành lang."
+    },
+    {
+      "id": 9,
+      "words": [
+        "Be",
+        "quiet",
+        ",",
+        "please",
+        "."
+      ],
+      "hint": "Hãy yên lặng, làm ơn."
+    },
+    {
+      "id": 10,
+      "words": [
+        "Wash",
+        "your",
+        "hands",
+        "before",
+        "meals",
+        "."
+      ],
+      "hint": "Rửa tay trước bữa ăn."
+    },
+    {
+      "id": 11,
+      "words": [
+        "Eat",
+        "your",
+        "vegetables",
+        "."
+      ],
+      "hint": "Ăn rau của bạn đi."
+    },
+    {
+      "id": 12,
+      "words": [
+        "Don't",
+        "throw",
+        "rubbish",
+        "on",
+        "the",
+        "floor",
+        "."
+      ],
+      "hint": "Đừng vứt rác ra sàn nhà."
+    },
+    {
+      "id": 13,
+      "words": [
+        "Help",
+        "your",
+        "friends",
+        "."
+      ],
+      "hint": "Giúp đỡ bạn bè của bạn."
+    },
+    {
+      "id": 14,
+      "words": [
+        "Come",
+        "here",
+        ",",
+        "Jenny",
+        "."
+      ],
+      "hint": "Đến đây, Jenny."
+    },
+    {
+      "id": 15,
+      "words": [
+        "Don't",
+        "touch",
+        "that",
+        "hot",
+        "stove",
+        "."
+      ],
+      "hint": "Đừng chạm vào cái bếp nóng đó."
+    }
+  ],
+  "qa_questions": [
+    {
+      "id": 1,
+      "situation": "Bạn muốn bạn mình ngồi xuống.",
+      "question": "...",
+      "answers": [
+        "Sit up!",
+        "Sit down!",
+        "Stand up!",
+        "Don't sit!"
+      ],
+      "correct": "Sit down!",
+      "explanation": "\"Sit down!\" là mệnh lệnh để yêu cầu ai đó ngồi xuống."
+    },
+    {
+      "id": 2,
+      "situation": "Bạn thấy một bạn nhỏ đang làm ồn.",
+      "question": "...",
+      "answers": [
+        "Be quiet!",
+        "Be loud!",
+        "Shout!",
+        "Talk!"
+      ],
+      "correct": "Be quiet!",
+      "explanation": "\"Be quiet!\" là mệnh lệnh để yêu cầu ai đó yên lặng."
+    },
+    {
+      "id": 3,
+      "situation": "Bạn muốn bạn mình đưa cho bạn cây bút chì.",
+      "question": "...",
+      "answers": [
+        "Give me the pencil!",
+        "Take the pencil!",
+        "Lend me the pencil?",
+        "I want the pencil."
+      ],
+      "correct": "Give me the pencil!",
+      "explanation": "\"Give me the pencil!\" là một cách lịch sự để yêu cầu đưa vật gì đó."
+    },
+    {
+      "id": 4,
+      "situation": "Bạn thấy em mình đang chạy trong nhà.",
+      "question": "...",
+      "answers": [
+        "Run fast!",
+        "Don't run!",
+        "Walk!",
+        "Run here!"
+      ],
+      "correct": "Don't run!",
+      "explanation": "\"Don't run!\" là mệnh lệnh để cấm chạy trong nhà."
+    },
+    {
+      "id": 5,
+      "situation": "Bạn muốn nhắc em mình rửa tay trước khi ăn.",
+      "question": "...",
+      "answers": [
+        "Eat now!",
+        "Wash hands!",
+        "Don't wash hands!",
+        "Play with water!"
+      ],
+      "correct": "Wash hands!",
+      "explanation": "\"Wash hands!\" là mệnh lệnh để yêu cầu rửa tay."
+    },
+    {
+      "id": 6,
+      "situation": "Bạn muốn em mình dọn dẹp phòng.",
+      "question": "...",
+      "answers": [
+        "Make a mess!",
+        "Don't clean!",
+        "Clean your room!",
+        "Leave it dirty!"
+      ],
+      "correct": "Clean your room!",
+      "explanation": "\"Clean your room!\" là mệnh lệnh để yêu cầu dọn dẹp phòng."
+    },
+    {
+      "id": 7,
+      "situation": "Bạn thấy một người đang vứt rác ra đất.",
+      "question": "...",
+      "answers": [
+        "Throw rubbish!",
+        "Don't throw rubbish!",
+        "Keep dirty!",
+        "Make rubbish!"
+      ],
+      "correct": "Don't throw rubbish!",
+      "explanation": "\"Don't throw rubbish!\" là mệnh lệnh cấm vứt rác."
+    },
+    {
+      "id": 8,
+      "situation": "Bạn muốn bạn mình mở cửa sổ vì nóng.",
+      "question": "...",
+      "answers": [
+        "Close the window!",
+        "Open the window!",
+        "Shut the door!",
+        "Don't open it!"
+      ],
+      "correct": "Open the window!",
+      "explanation": "\"Open the window!\" là mệnh lệnh để yêu cầu mở cửa sổ."
+    },
+    {
+      "id": 9,
+      "situation": "Bạn muốn bạn mình lắng nghe câu chuyện của bạn.",
+      "question": "...",
+      "answers": [
+        "Don't listen!",
+        "Talk now!",
+        "Listen to me!",
+        "Sing a song!"
+      ],
+      "correct": "Listen to me!",
+      "explanation": "\"Listen to me!\" là mệnh lệnh để yêu cầu lắng nghe."
+    },
+    {
+      "id": 10,
+      "situation": "Bạn muốn nhắc em mình đi ngủ sớm.",
+      "question": "...",
+      "answers": [
+        "Stay up late!",
+        "Go to bed now!",
+        "Play more!",
+        "Don't sleep!"
+      ],
+      "correct": "Go to bed now!",
+      "explanation": "\"Go to bed now!\" là mệnh lệnh để yêu cầu đi ngủ."
+    },
+    {
+      "id": 11,
+      "situation": "Bạn thấy con chó đang chạy trên cỏ, nơi có biển báo \"Cấm dẫm lên cỏ\".",
+      "question": "...",
+      "answers": [
+        "Play on the grass!",
+        "Walk on the grass!",
+        "Keep off the grass!",
+        "Run on the grass!"
+      ],
+      "correct": "Keep off the grass!",
+      "explanation": "\"Keep off the grass!\" là mệnh lệnh để cấm dẫm lên cỏ."
+    },
+    {
+      "id": 12,
+      "situation": "Bạn muốn bạn mình nhìn vào bức tranh.",
+      "question": "...",
+      "answers": [
+        "Don't look!",
+        "Look at the picture!",
+        "Close your eyes!",
+        "Ignore it!"
+      ],
+      "correct": "Look at the picture!",
+      "explanation": "\"Look at the picture!\" là mệnh lệnh để yêu cầu nhìn vào tranh."
+    },
+    {
+      "id": 13,
+      "situation": "Bạn muốn bạn mình vỗ tay cho màn trình diễn.",
+      "question": "...",
+      "answers": [
+        "Clap your hands!",
+        "Stamp your feet!",
+        "Be quiet!",
+        "Stop clapping!"
+      ],
+      "correct": "Clap your hands!",
+      "explanation": "\"Clap your hands!\" là mệnh lệnh để yêu cầu vỗ tay."
+    },
+    {
+      "id": 14,
+      "situation": "Bạn thấy em mình đang cầm đồ vật dễ vỡ.",
+      "question": "...",
+      "answers": [
+        "Be careless!",
+        "Be careful!",
+        "Break it!",
+        "Throw it!"
+      ],
+      "correct": "Be careful!",
+      "explanation": "\"Be careful!\" là mệnh lệnh để yêu cầu cẩn thận."
+    },
+    {
+      "id": 15,
+      "situation": "Bạn muốn bạn mình giúp bạn làm bài tập về nhà.",
+      "question": "...",
+      "answers": [
+        "Don't help me!",
+        "Do my homework!",
+        "Help me with my homework!",
+        "I can do it myself."
+      ],
+      "correct": "Help me with my homework!",
+      "explanation": "\"Help me with my homework!\" là mệnh lệnh lịch sự để yêu cầu giúp đỡ."
+    }
+  ]
+}

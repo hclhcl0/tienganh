@@ -1,0 +1,912 @@
+{
+  "unit_id": 5,
+  "unit_title": "Present Continuous",
+  "emoji": "🏃‍♀️",
+  "color": "from-emerald-400 to-teal-600",
+  "vocabulary": [
+    {
+      "word": "work",
+      "meaning": "Làm việc",
+      "phonetic": "/wɜːrk/",
+      "pronunciation_guide": "guơk"
+    },
+    {
+      "word": "play",
+      "meaning": "Chơi",
+      "phonetic": "/pleɪ/",
+      "pronunciation_guide": "plây"
+    },
+    {
+      "word": "walk",
+      "meaning": "Đi bộ",
+      "phonetic": "/wɔːk/",
+      "pronunciation_guide": "wohk"
+    },
+    {
+      "word": "run",
+      "meaning": "Chạy",
+      "phonetic": "/rʌn/",
+      "pronunciation_guide": "răn"
+    },
+    {
+      "word": "eat",
+      "meaning": "Ăn",
+      "phonetic": "/iːt/",
+      "pronunciation_guide": "iit"
+    },
+    {
+      "word": "sleep",
+      "meaning": "Ngủ",
+      "phonetic": "/sliːp/",
+      "pronunciation_guide": "sliip"
+    },
+    {
+      "word": "read",
+      "meaning": "Đọc",
+      "phonetic": "/riːd/",
+      "pronunciation_guide": "riid"
+    },
+    {
+      "word": "swim",
+      "meaning": "Bơi",
+      "phonetic": "/swɪm/",
+      "pronunciation_guide": "swim"
+    },
+    {
+      "word": "dance",
+      "meaning": "Nhảy múa",
+      "phonetic": "/dæns/",
+      "pronunciation_guide": "daens"
+    },
+    {
+      "word": "sing",
+      "meaning": "Hát",
+      "phonetic": "/sɪŋ/",
+      "pronunciation_guide": "sing"
+    },
+    {
+      "word": "cook",
+      "meaning": "Nấu ăn",
+      "phonetic": "/kʊk/",
+      "pronunciation_guide": "kúk"
+    },
+    {
+      "word": "drive",
+      "meaning": "Lái xe",
+      "phonetic": "/draɪv/",
+      "pronunciation_guide": "draiv"
+    },
+    {
+      "word": "laugh",
+      "meaning": "Cười",
+      "phonetic": "/læf/",
+      "pronunciation_guide": "laef"
+    },
+    {
+      "word": "cry",
+      "meaning": "Khóc",
+      "phonetic": "/kraɪ/",
+      "pronunciation_guide": "kraai"
+    },
+    {
+      "word": "throw",
+      "meaning": "Ném",
+      "phonetic": "/θroʊ/",
+      "pronunciation_guide": "throu"
+    },
+    {
+      "word": "make",
+      "meaning": "Làm/Tạo",
+      "phonetic": "/meɪk/",
+      "pronunciation_guide": "mâyk"
+    },
+    {
+      "word": "wear",
+      "meaning": "Mặc/Đeo",
+      "phonetic": "/wɛər/",
+      "pronunciation_guide": "we-ơ"
+    },
+    {
+      "word": "snow",
+      "meaning": "Tuyết rơi (động từ)",
+      "phonetic": "/snoʊ/",
+      "pronunciation_guide": "snou"
+    },
+    {
+      "word": "rain",
+      "meaning": "Mưa (động từ)",
+      "phonetic": "/reɪn/",
+      "pronunciation_guide": "rây-n"
+    },
+    {
+      "word": "listen",
+      "meaning": "Nghe",
+      "phonetic": "/ˈlɪsən/",
+      "pronunciation_guide": "li-sần"
+    },
+    {
+      "word": "visit",
+      "meaning": "Thăm",
+      "phonetic": "/ˈvɪzɪt/",
+      "pronunciation_guide": "vi-zịt"
+    },
+    {
+      "word": "fight",
+      "meaning": "Đánh nhau",
+      "phonetic": "/faɪt/",
+      "pronunciation_guide": "fai-t"
+    },
+    {
+      "word": "bring",
+      "meaning": "Mang",
+      "phonetic": "/brɪŋ/",
+      "pronunciation_guide": "bring"
+    },
+    {
+      "word": "send",
+      "meaning": "Gửi",
+      "phonetic": "/sɛnd/",
+      "pronunciation_guide": "sen-d"
+    },
+    {
+      "word": "clean",
+      "meaning": "Dọn dẹp/Lau chùi",
+      "phonetic": "/kliːn/",
+      "pronunciation_guide": "klin"
+    }
+  ],
+  "grammar": {
+    "structure": "Chúng ta dùng thì Hiện tại tiếp diễn (Present Continuous) để diễn tả những hành động đang xảy ra tại thời điểm nói hoặc xung quanh thời điểm nói.Công thức:\n1. Khẳng định (Affirmative): S + am/is/are + V-ing\n   - I am working.\n   - You/We/They are working.\n   - He/She/It is working.\n2. Phủ định (Negative): S + am/is/are + not + V-ing\n   - I am not working.\n   - You/We/They are not working.\n   - He/She/It is not working.\n3. Nghi vấn (Interrogative): Am/Is/Are + S + V-ing?\n   - Am I working?\n   - Are you/we/they working?\n   - Is he/she/it working?\n4. Câu trả lời ngắn (Short answers):\n   - Yes, S + am/is/are. / No, S + am/is/are not.\n\nQuy tắc thêm -ing vào động từ:\n- Hầu hết các động từ: thêm -ing vào cuối (ví dụ: work -> working, play -> playing).\n- Động từ kết thúc bằng -e: bỏ -e rồi thêm -ing (ví dụ: dance -> dancing, drive -> driving, make -> making).\n- Động từ một âm tiết kết thúc bằng nguyên âm + phụ âm: gấp đôi phụ âm cuối rồi thêm -ing (ví dụ: run -> running, sit -> sitting, swim -> swimming).\n- Động từ kết thúc bằng -ie: đổi -ie thành -y rồi thêm -ing (ví dụ: lie -> lying).",
+    "examples": [
+      "He is reading a newspaper.",
+      "She is bringing the salad.",
+      "The children are fighting.",
+      "The cat is eating the chicken.",
+      "Jenny is helping her mum now.",
+      "You are visiting your grandma at the moment.",
+      "My dad is sleeping on the sofa.",
+      "We are walking to school now.",
+      "He's playing the violin."
+    ]
+  },
+  "listening_passages": [
+    {
+      "id": 1,
+      "title": "A Busy Morning",
+      "emoji": "☕",
+      "color": "from-sky-400 to-blue-600",
+      "sentences": [
+        "It is a lovely Saturday morning.",
+        "The sun is shining brightly.",
+        "My mum is cooking pancakes in the kitchen.",
+        "My dad is reading the newspaper in the living room.",
+        "My sister, Lily, is playing with her dolls.",
+        "She is singing a sweet song.",
+        "I am listening to music in my bedroom.",
+        "My little brother, Tom, is eating a big banana.",
+        "Oh, wait! It is starting to rain now.",
+        "The cat is sleeping on the sofa.",
+        "Everyone is happy at home today."
+      ],
+      "questions": [
+        {
+          "id": 1,
+          "type": "mc",
+          "question": "What day is it?",
+          "correct": "Saturday",
+          "options": [
+            "Monday",
+            "Friday",
+            "Saturday",
+            "Sunday"
+          ]
+        },
+        {
+          "id": 2,
+          "type": "tf",
+          "question": "The sun is not shining.",
+          "correct": "false",
+          "options": []
+        },
+        {
+          "id": 3,
+          "type": "mc",
+          "question": "What is Mum doing?",
+          "correct": "Cooking pancakes",
+          "options": [
+            "Reading a book",
+            "Cooking pancakes",
+            "Sleeping",
+            "Watching TV"
+          ]
+        },
+        {
+          "id": 4,
+          "type": "tf",
+          "question": "Dad is watching TV.",
+          "correct": "false",
+          "options": []
+        },
+        {
+          "id": 5,
+          "type": "mc",
+          "question": "Who is playing with dolls?",
+          "correct": "Lily",
+          "options": [
+            "Lily",
+            "Tom",
+            "Mum",
+            "Dad"
+          ]
+        },
+        {
+          "id": 6,
+          "type": "tf",
+          "question": "The narrator is playing a game.",
+          "correct": "false",
+          "options": []
+        },
+        {
+          "id": 7,
+          "type": "mc",
+          "question": "What is Tom eating?",
+          "correct": "A banana",
+          "options": [
+            "An apple",
+            "Pancakes",
+            "A banana",
+            "Cereal"
+          ]
+        },
+        {
+          "id": 8,
+          "type": "tf",
+          "question": "It is starting to rain now.",
+          "correct": "true",
+          "options": []
+        },
+        {
+          "id": 9,
+          "type": "mc",
+          "question": "Where is the cat?",
+          "correct": "On the sofa",
+          "options": [
+            "Under the table",
+            "On the bed",
+            "On the sofa",
+            "In the garden"
+          ]
+        },
+        {
+          "id": 10,
+          "type": "tf",
+          "question": "Everyone is sad at home.",
+          "correct": "false",
+          "options": []
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "The Park Adventure",
+      "emoji": "🌳",
+      "color": "from-emerald-400 to-teal-600",
+      "sentences": [
+        "Look! We are at the park today.",
+        "Many children are playing.",
+        "Some boys are running very fast.",
+        "Two girls are jumping rope.",
+        "My friend, Max, is riding his new bicycle.",
+        "He is laughing loudly.",
+        "I am eating an ice cream.",
+        "My little sister, Mia, is feeding the ducks in the pond.",
+        "A family is having a picnic under a big tree.",
+        "They are talking and smiling.",
+        "A dog is walking with its owner.",
+        "Everyone is enjoying the sunny weather."
+      ],
+      "questions": [
+        {
+          "id": 1,
+          "type": "mc",
+          "question": "Where are they today?",
+          "correct": "At the park",
+          "options": [
+            "At the zoo",
+            "At home",
+            "At the park",
+            "At school"
+          ]
+        },
+        {
+          "id": 2,
+          "type": "tf",
+          "question": "The boys are walking slowly.",
+          "correct": "false",
+          "options": []
+        },
+        {
+          "id": 3,
+          "type": "mc",
+          "question": "What is Max doing?",
+          "correct": "Riding his bike",
+          "options": [
+            "Jumping rope",
+            "Riding his bike",
+            "Eating ice cream",
+            "Feeding ducks"
+          ]
+        },
+        {
+          "id": 4,
+          "type": "tf",
+          "question": "The narrator is feeding ducks.",
+          "correct": "false",
+          "options": []
+        },
+        {
+          "id": 5,
+          "type": "mc",
+          "question": "Who is feeding the ducks?",
+          "correct": "Mia",
+          "options": [
+            "Max",
+            "Mia",
+            "The narrator",
+            "A boy"
+          ]
+        },
+        {
+          "id": 6,
+          "type": "tf",
+          "question": "A family is having a picnic.",
+          "correct": "true",
+          "options": []
+        },
+        {
+          "id": 7,
+          "type": "mc",
+          "question": "What are the family members doing?",
+          "correct": "Talking and smiling",
+          "options": [
+            "Sleeping",
+            "Running",
+            "Talking and smiling",
+            "Playing games"
+          ]
+        },
+        {
+          "id": 8,
+          "type": "tf",
+          "question": "A cat is walking with its owner.",
+          "correct": "false",
+          "options": []
+        },
+        {
+          "id": 9,
+          "type": "mc",
+          "question": "What is the weather like?",
+          "correct": "Sunny",
+          "options": [
+            "Rainy",
+            "Cloudy",
+            "Windy",
+            "Sunny"
+          ]
+        },
+        {
+          "id": 10,
+          "type": "tf",
+          "question": "Everyone is bored at the park.",
+          "correct": "false",
+          "options": []
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "A Rainy Day Inside",
+      "emoji": "☔",
+      "color": "from-pink-500 to-rose-600",
+      "sentences": [
+        "It is a very rainy day today.",
+        "We are staying inside.",
+        "My mum is cooking a delicious soup for lunch.",
+        "My dad is watching TV in the living room.",
+        "He is laughing at a funny show.",
+        "My sister, Clara, is drawing a beautiful picture of a rainbow.",
+        "I am writing a story about a brave knight.",
+        "My brother, Leo, is playing a board game with our friends.",
+        "They are drinking hot chocolate.",
+        "The cat is sleeping soundly by the fireplace.",
+        "We are all having a cozy day at home."
+      ],
+      "questions": [
+        {
+          "id": 1,
+          "type": "mc",
+          "question": "What kind of day is it?",
+          "correct": "Rainy",
+          "options": [
+            "Sunny",
+            "Windy",
+            "Rainy",
+            "Cloudy"
+          ]
+        },
+        {
+          "id": 2,
+          "type": "tf",
+          "question": "They are playing outside.",
+          "correct": "false",
+          "options": []
+        },
+        {
+          "id": 3,
+          "type": "mc",
+          "question": "What is Mum cooking?",
+          "correct": "Soup",
+          "options": [
+            "Pizza",
+            "Soup",
+            "Pancakes",
+            "Sandwiches"
+          ]
+        },
+        {
+          "id": 4,
+          "type": "tf",
+          "question": "Dad is reading a book.",
+          "correct": "false",
+          "options": []
+        },
+        {
+          "id": 5,
+          "type": "mc",
+          "question": "Who is drawing a rainbow?",
+          "correct": "Clara",
+          "options": [
+            "Leo",
+            "Clara",
+            "Mum",
+            "The narrator"
+          ]
+        },
+        {
+          "id": 6,
+          "type": "tf",
+          "question": "The narrator is watching TV.",
+          "correct": "false",
+          "options": []
+        },
+        {
+          "id": 7,
+          "type": "mc",
+          "question": "What are Leo and his friends doing?",
+          "correct": "Playing board games",
+          "options": [
+            "Playing video games",
+            "Playing board games",
+            "Singing songs",
+            "Reading books"
+          ]
+        },
+        {
+          "id": 8,
+          "type": "tf",
+          "question": "They are drinking cold juice.",
+          "correct": "false",
+          "options": []
+        },
+        {
+          "id": 9,
+          "type": "mc",
+          "question": "Where is the cat sleeping?",
+          "correct": "By the fireplace",
+          "options": [
+            "On the bed",
+            "Under the table",
+            "By the window",
+            "By the fireplace"
+          ]
+        },
+        {
+          "id": 10,
+          "type": "tf",
+          "question": "They are having a boring day.",
+          "correct": "false",
+          "options": []
+        }
+      ]
+    }
+  ],
+  "scramble_sentences": [
+    {
+      "id": 1,
+      "words": [
+        "He",
+        "is",
+        "playing",
+        "his",
+        "guitar",
+        "."
+      ],
+      "hint": "Anh ấy đang chơi đàn guitar của mình."
+    },
+    {
+      "id": 2,
+      "words": [
+        "She",
+        "is",
+        "reading",
+        "a",
+        "book",
+        "."
+      ],
+      "hint": "Cô ấy đang đọc một cuốn sách."
+    },
+    {
+      "id": 3,
+      "words": [
+        "The",
+        "children",
+        "are",
+        "running",
+        "in",
+        "the",
+        "park",
+        "."
+      ],
+      "hint": "Bọn trẻ đang chạy trong công viên."
+    },
+    {
+      "id": 4,
+      "words": [
+        "I",
+        "am",
+        "listening",
+        "to",
+        "music",
+        "."
+      ],
+      "hint": "Tôi đang nghe nhạc."
+    },
+    {
+      "id": 5,
+      "words": [
+        "They",
+        "are",
+        "eating",
+        "lunch",
+        "now",
+        "."
+      ],
+      "hint": "Họ đang ăn trưa bây giờ."
+    },
+    {
+      "id": 6,
+      "words": [
+        "My",
+        "dad",
+        "is",
+        "driving",
+        "the",
+        "car",
+        "."
+      ],
+      "hint": "Bố tôi đang lái xe."
+    },
+    {
+      "id": 7,
+      "words": [
+        "We",
+        "are",
+        "watching",
+        "a",
+        "movie",
+        "on",
+        "TV",
+        "."
+      ],
+      "hint": "Chúng tôi đang xem một bộ phim trên TV."
+    },
+    {
+      "id": 8,
+      "words": [
+        "The",
+        "cat",
+        "is",
+        "sleeping",
+        "on",
+        "the",
+        "sofa",
+        "."
+      ],
+      "hint": "Con mèo đang ngủ trên ghế sofa."
+    },
+    {
+      "id": 9,
+      "words": [
+        "She",
+        "is",
+        "crying",
+        "because",
+        "she",
+        "is",
+        "sad",
+        "."
+      ],
+      "hint": "Cô ấy đang khóc vì cô ấy buồn."
+    },
+    {
+      "id": 10,
+      "words": [
+        "The",
+        "sun",
+        "is",
+        "shining",
+        "brightly",
+        "."
+      ],
+      "hint": "Mặt trời đang chiếu sáng rực rỡ."
+    },
+    {
+      "id": 11,
+      "words": [
+        "He",
+        "is",
+        "not",
+        "working",
+        "today",
+        "."
+      ],
+      "hint": "Anh ấy không làm việc hôm nay."
+    },
+    {
+      "id": 12,
+      "words": [
+        "Are",
+        "you",
+        "walking",
+        "to",
+        "school",
+        "?"
+      ],
+      "hint": "Bạn đang đi bộ đến trường phải không?"
+    },
+    {
+      "id": 13,
+      "words": [
+        "They",
+        "are",
+        "having",
+        "a",
+        "picnic",
+        "."
+      ],
+      "hint": "Họ đang đi dã ngoại."
+    },
+    {
+      "id": 14,
+      "words": [
+        "Is",
+        "your",
+        "mum",
+        "cooking",
+        "dinner",
+        "?"
+      ],
+      "hint": "Mẹ bạn đang nấu bữa tối phải không?"
+    },
+    {
+      "id": 15,
+      "words": [
+        "I",
+        "am",
+        "waiting",
+        "for",
+        "the",
+        "bus",
+        "."
+      ],
+      "hint": "Tôi đang đợi xe buýt."
+    }
+  ],
+  "qa_questions": [
+    {
+      "id": 1,
+      "situation": "Bạn thấy bạn của mình đang nhìn ra ngoài cửa sổ khi trời đang mưa.",
+      "question": "What are you doing, Tom?",
+      "answers": [
+        "I'm watching TV.",
+        "I'm looking out the window.",
+        "I'm playing a game.",
+        "I'm eating lunch."
+      ],
+      "correct": "I'm looking out the window.",
+      "explanation": "Tom đang nhìn ra ngoài cửa sổ, hành động \"looking out the window\" phù hợp nhất với tình huống."
+    },
+    {
+      "id": 2,
+      "situation": "Mẹ bạn đang rất bận rộn trong bếp.",
+      "question": "Is Mum cooking dinner now?",
+      "answers": [
+        "Yes, she is.",
+        "No, she isn't.",
+        "Yes, I am.",
+        "No, I don't."
+      ],
+      "correct": "Yes, she is.",
+      "explanation": "\"Yes, she is\" là câu trả lời ngắn khẳng định cho câu hỏi \"Is she cooking...?\""
+    },
+    {
+      "id": 3,
+      "situation": "Bạn và bạn bè đang ở công viên và thấy một nhóm trẻ em đang chạy.",
+      "question": "What are the children doing?",
+      "answers": [
+        "They are eating.",
+        "They are running.",
+        "They are sleeping.",
+        "They are reading."
+      ],
+      "correct": "They are running.",
+      "explanation": "Tình huống nói trẻ em đang chạy, nên \"running\" là hành động đúng."
+    },
+    {
+      "id": 4,
+      "situation": "Bạn thấy anh trai mình đang ngồi trên ghế sofa và tập đàn.",
+      "question": "Is your brother playing the guitar?",
+      "answers": [
+        "No, he isn't.",
+        "Yes, he is.",
+        "Yes, I am.",
+        "No, I don't."
+      ],
+      "correct": "Yes, he is.",
+      "explanation": "\"Yes, he is\" là câu trả lời ngắn khẳng định cho câu hỏi \"Is he playing...?\""
+    },
+    {
+      "id": 5,
+      "situation": "Bạn thấy một người đàn ông đang mặc áo khoác giữa trời nắng.",
+      "question": "Why is he wearing a coat?",
+      "answers": [
+        "He is cold.",
+        "He is hot.",
+        "He is happy.",
+        "He is sleepy."
+      ],
+      "correct": "He is cold.",
+      "explanation": "Người đàn ông mặc áo khoác có thể vì trời lạnh."
+    },
+    {
+      "id": 6,
+      "situation": "Bạn hỏi em gái mình đang làm gì trong phòng.",
+      "question": "What are you drawing, Lisa?",
+      "answers": [
+        "I'm cooking.",
+        "I'm singing.",
+        "I'm drawing a cat.",
+        "I'm reading."
+      ],
+      "correct": "I'm drawing a cat.",
+      "explanation": "Câu hỏi hỏi \"What are you drawing?\", vậy đáp án phải liên quan đến hành động vẽ."
+    },
+    {
+      "id": 7,
+      "situation": "Bạn muốn biết liệu bạn của mình có đang đi bộ đến trường không.",
+      "question": "Are you walking to school right now?",
+      "answers": [
+        "Yes, I do.",
+        "No, I'm not.",
+        "Yes, I am.",
+        "No, I don't."
+      ],
+      "correct": "Yes, I am.",
+      "explanation": "\"Yes, I am\" là câu trả lời ngắn khẳng định cho câu hỏi \"Are you walking...?\""
+    },
+    {
+      "id": 8,
+      "situation": "Mẹ hỏi bạn có đang xem TV không.",
+      "question": "Are you watching TV?",
+      "answers": [
+        "No, I'm not. I'm doing my homework.",
+        "Yes, I am watching TV.",
+        "Yes, I like TV.",
+        "No, I'm not watching TV."
+      ],
+      "correct": "No, I'm not. I'm doing my homework.",
+      "explanation": "Cung cấp một câu trả lời phủ định kèm theo một hành động khác đang xảy ra."
+    },
+    {
+      "id": 9,
+      "situation": "Bạn thấy một con chó đang ngủ dưới bàn.",
+      "question": "Is the dog sleeping under the table?",
+      "answers": [
+        "Yes, it is.",
+        "No, it isn't.",
+        "Yes, I am.",
+        "No, I don't."
+      ],
+      "correct": "Yes, it is.",
+      "explanation": "\"Yes, it is\" là câu trả lời ngắn khẳng định cho câu hỏi \"Is it sleeping...?\""
+    },
+    {
+      "id": 10,
+      "situation": "Bố hỏi bạn có đang giúp mẹ nấu ăn không.",
+      "question": "Are you helping Mum cook?",
+      "answers": [
+        "No, I'm not. I'm reading.",
+        "Yes, I am.",
+        "No, I don't.",
+        "Yes, I do."
+      ],
+      "correct": "No, I'm not. I'm reading.",
+      "explanation": "Cung cấp một câu trả lời phủ định kèm theo một hành động khác đang xảy ra."
+    },
+    {
+      "id": 11,
+      "situation": "Bạn thấy một nhóm bạn đang cười rất vui vẻ.",
+      "question": "Why are they laughing?",
+      "answers": [
+        "They are sad.",
+        "They are eating.",
+        "They are watching a funny movie.",
+        "They are running."
+      ],
+      "correct": "They are watching a funny movie.",
+      "explanation": "\"Laughing\" thường đi kèm với việc xem hoặc nghe điều gì đó hài hước."
+    },
+    {
+      "id": 12,
+      "situation": "Bạn thấy một em bé đang khóc.",
+      "question": "Why is the baby crying?",
+      "answers": [
+        "He is happy.",
+        "He is eating.",
+        "He is hungry.",
+        "He is sleeping."
+      ],
+      "correct": "He is hungry.",
+      "explanation": "Em bé khóc thường là dấu hiệu của việc đói."
+    },
+    {
+      "id": 13,
+      "situation": "Bạn và bạn bè đang có một buổi dã ngoại.",
+      "question": "Are we having a picnic?",
+      "answers": [
+        "No, we aren't.",
+        "Yes, we are.",
+        "Yes, I am.",
+        "No, I don't."
+      ],
+      "correct": "Yes, we are.",
+      "explanation": "\"Yes, we are\" là câu trả lời ngắn khẳng định cho câu hỏi \"Are we having...?\""
+    },
+    {
+      "id": 14,
+      "situation": "Bạn hỏi một người bạn đang đi đâu.",
+      "question": "Where are you going?",
+      "answers": [
+        "I'm reading a book.",
+        "I'm going to the supermarket.",
+        "I'm sleeping.",
+        "I'm eating."
+      ],
+      "correct": "I'm going to the supermarket.",
+      "explanation": "Câu hỏi về địa điểm nên câu trả lời phải là một địa điểm."
+    },
+    {
+      "id": 15,
+      "situation": "Bạn thấy trời đang tuyết rơi.",
+      "question": "Is it snowing now?",
+      "answers": [
+        "Yes, it is.",
+        "No, it isn't.",
+        "Yes, it does.",
+        "No, it doesn't."
+      ],
+      "correct": "Yes, it is.",
+      "explanation": "\"Yes, it is\" là câu trả lời ngắn khẳng định cho câu hỏi \"Is it snowing...?\""
+    }
+  ]
+}

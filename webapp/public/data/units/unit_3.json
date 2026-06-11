@@ -1,0 +1,904 @@
+{
+  "unit_id": 3,
+  "unit_title": "Possessives",
+  "emoji": "🔑",
+  "color": "from-pink-500 to-rose-600",
+  "vocabulary": [
+    {
+      "word": "hair",
+      "meaning": "tóc",
+      "phonetic": "/hɛər/",
+      "pronunciation_guide": "he-a"
+    },
+    {
+      "word": "eyes",
+      "meaning": "mắt",
+      "phonetic": "/aɪz/",
+      "pronunciation_guide": "ai-z"
+    },
+    {
+      "word": "rabbit",
+      "meaning": "thỏ",
+      "phonetic": "/ˈræbɪt/",
+      "pronunciation_guide": "ra-bịt"
+    },
+    {
+      "word": "computer",
+      "meaning": "máy tính",
+      "phonetic": "/kəmˈpjuːtər/",
+      "pronunciation_guide": "cơm-piu-tờ"
+    },
+    {
+      "word": "sweater",
+      "meaning": "áo len",
+      "phonetic": "/ˈswɛtər/",
+      "pronunciation_guide": "sờ-wet-tờ"
+    },
+    {
+      "word": "bag",
+      "meaning": "túi",
+      "phonetic": "/bæɡ/",
+      "pronunciation_guide": "bæg"
+    },
+    {
+      "word": "comics",
+      "meaning": "truyện tranh",
+      "phonetic": "/ˈkɒmɪks/",
+      "pronunciation_guide": "co-mịcx"
+    },
+    {
+      "word": "bike",
+      "meaning": "xe đạp",
+      "phonetic": "/baɪk/",
+      "pronunciation_guide": "bai-k"
+    },
+    {
+      "word": "sandwich",
+      "meaning": "bánh mì kẹp",
+      "phonetic": "/ˈsænwɪtʃ/",
+      "pronunciation_guide": "san-witch"
+    },
+    {
+      "word": "brother",
+      "meaning": "anh/em trai",
+      "phonetic": "/ˈbrʌðər/",
+      "pronunciation_guide": "brơ-thờ"
+    },
+    {
+      "word": "book",
+      "meaning": "sách",
+      "phonetic": "/bʊk/",
+      "pronunciation_guide": "buuk"
+    },
+    {
+      "word": "tail",
+      "meaning": "đuôi",
+      "phonetic": "/teɪl/",
+      "pronunciation_guide": "tay-l"
+    },
+    {
+      "word": "hat",
+      "meaning": "mũ",
+      "phonetic": "/hæt/",
+      "pronunciation_guide": "hæt"
+    },
+    {
+      "word": "umbrella",
+      "meaning": "ô/dù",
+      "phonetic": "/ʌmˈbrɛlə/",
+      "pronunciation_guide": "am-bré-lờ"
+    },
+    {
+      "word": "camera",
+      "meaning": "máy ảnh",
+      "phonetic": "/ˈkæmərə/",
+      "pronunciation_guide": "ka-mờ-ra"
+    },
+    {
+      "word": "flower",
+      "meaning": "bông hoa",
+      "phonetic": "/ˈflaʊər/",
+      "pronunciation_guide": "flao-ờ"
+    },
+    {
+      "word": "ball",
+      "meaning": "quả bóng",
+      "phonetic": "/bɔːl/",
+      "pronunciation_guide": "bohl"
+    },
+    {
+      "word": "car",
+      "meaning": "xe hơi",
+      "phonetic": "/kɑːr/",
+      "pronunciation_guide": "caa"
+    },
+    {
+      "word": "ice cream",
+      "meaning": "kem",
+      "phonetic": "/aɪs kriːm/",
+      "pronunciation_guide": "ai-s kriim"
+    },
+    {
+      "word": "whose",
+      "meaning": "của ai (để hỏi)",
+      "phonetic": "/huːz/",
+      "pronunciation_guide": "huuz"
+    },
+    {
+      "word": "pencil",
+      "meaning": "bút chì",
+      "phonetic": "/ˈpɛnsəl/",
+      "pronunciation_guide": "pen-sờl"
+    },
+    {
+      "word": "eraser",
+      "meaning": "cục tẩy",
+      "phonetic": "/ɪˈreɪsər/",
+      "pronunciation_guide": "i-ray-sờ"
+    },
+    {
+      "word": "friend",
+      "meaning": "bạn",
+      "phonetic": "/frɛnd/",
+      "pronunciation_guide": "frend"
+    }
+  ],
+  "grammar": {
+    "structure": "1. Tính từ sở hữu (Possessive Adjectives) - Đứng trước danh từ để chỉ vật thuộc về ai:\n   - I → my (của tôi)\n   - You → your (của bạn/các bạn)\n   - He → his (của anh ấy)\n   - She → her (của cô ấy)\n   - It → its (của nó)\n   - We → our (của chúng tôi)\n   - They → their (của họ)\n2. Đại từ sở hữu (Possessive Pronouns) - Đứng một mình, thay thế cho cụm danh từ có sở hữu, không cần danh từ theo sau:\n   - I → mine (của tôi)\n   - You → yours (của bạn/các bạn)\n   - He → his (của anh ấy)\n   - She → hers (của cô ấy)\n   - It → (không dùng dạng này)\n   - We → ours (của chúng tôi)\n   - They → theirs (của họ)\n3. Dạng sở hữu với 's / s' (Possessive Case)\n   - Với danh từ số ít hoặc tên riêng: thêm 's (ví dụ: John's hat, the boy's ball).\n   - Với danh từ số nhiều kết thúc bằng -s: thêm s' (ví dụ: the girls' skirts).\n   - Với danh từ số nhiều không kết thúc bằng -s (danh từ bất quy tắc): thêm 's (ví dụ: the children's books, the men's umbrellas).\n   - Dùng để hỏi về quyền sở hữu: \"Whose...?\" (Ví dụ: Whose car is this? It's mine./It's Tom's car.)",
+    "examples": [
+      "I am Fred. My hair is short and red.",
+      "No, this is your hat and that hat is mine.",
+      "Mike has got a computer. It's his.",
+      "I have got a rabbit. It's mine.",
+      "I'm Becky. This is my rabbit.",
+      "The boy's hat.",
+      "The girls' skirts.",
+      "Whose skirt is it? It's Linda's.",
+      "It's Tom's camera.",
+      "Whose camera is it? It's Tom's.",
+      "Where's the roof of my car?",
+      "Whose hat is it? It's Mike's."
+    ]
+  },
+  "listening_passages": [
+    {
+      "id": 1,
+      "title": "Lily's New Pet",
+      "emoji": "🐱",
+      "color": "from-sky-400 to-blue-600",
+      "sentences": [
+        "Hello, my name is Lily.",
+        "I have a new pet.",
+        "It is a cat.",
+        "Her name is Luna.",
+        "Luna's fur is very soft and white.",
+        "Her eyes are big and green.",
+        "I love playing with my cat.",
+        "This is her favourite toy mouse.",
+        "My brother, Tom, also loves Luna.",
+        "He says Luna's tail is long and fluffy.",
+        "Sometimes, Luna jumps onto Tom's bed.",
+        "Tom often gives Luna his old toy ball to play with.",
+        "We all love our sweet pet.",
+        "Luna makes our house happy."
+      ],
+      "questions": [
+        {
+          "id": 1,
+          "type": "mc",
+          "question": "What is Lily's new pet?",
+          "correct": "A cat",
+          "options": [
+            "A dog",
+            "A bird",
+            "A cat",
+            "A fish"
+          ]
+        },
+        {
+          "id": 2,
+          "type": "mc",
+          "question": "What color is Luna's fur?",
+          "correct": "White",
+          "options": [
+            "Black",
+            "Brown",
+            "White",
+            "Gray"
+          ]
+        },
+        {
+          "id": 3,
+          "type": "tf",
+          "question": "Are Luna's eyes small and blue?",
+          "correct": "false",
+          "options": []
+        },
+        {
+          "id": 4,
+          "type": "mc",
+          "question": "What is Luna's favourite toy?",
+          "correct": "A toy mouse",
+          "options": [
+            "A toy ball",
+            "A toy mouse",
+            "A toy car",
+            "A toy bird"
+          ]
+        },
+        {
+          "id": 5,
+          "type": "tf",
+          "question": "Does Tom like Luna?",
+          "correct": "true",
+          "options": []
+        },
+        {
+          "id": 6,
+          "type": "mc",
+          "question": "What does Tom say about Luna's tail?",
+          "correct": "It's long and fluffy",
+          "options": [
+            "It's short and thin",
+            "It's long and fluffy",
+            "It's small and black",
+            "It's short and brown"
+          ]
+        },
+        {
+          "id": 7,
+          "type": "mc",
+          "question": "Whose bed does Luna sometimes jump on?",
+          "correct": "Tom's bed",
+          "options": [
+            "Lily's bed",
+            "Tom's bed",
+            "Mum's bed",
+            "Dad's bed"
+          ]
+        },
+        {
+          "id": 8,
+          "type": "mc",
+          "question": "What does Tom give Luna to play with?",
+          "correct": "His old toy ball",
+          "options": [
+            "His new toy car",
+            "His old toy ball",
+            "His new comic book",
+            "His toy mouse"
+          ]
+        },
+        {
+          "id": 9,
+          "type": "tf",
+          "question": "Does Luna make their house sad?",
+          "correct": "false",
+          "options": []
+        },
+        {
+          "id": 10,
+          "type": "tf",
+          "question": "Is Luna Lily's pet?",
+          "correct": "true",
+          "options": []
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "The Picnic Basket",
+      "emoji": "🧺",
+      "color": "from-emerald-400 to-teal-600",
+      "sentences": [
+        "Today is a sunny day.",
+        "Our family is going for a picnic in the park.",
+        "My mum prepared a big picnic basket.",
+        "This basket is hers.",
+        "Inside, there are lots of tasty sandwiches.",
+        "My dad packed his favourite orange juice.",
+        "My sister, Clara, brought her red apples.",
+        "The blanket on the grass is ours.",
+        "Those colourful kites flying high are theirs, belonging to the children over there.",
+        "We are sitting on our big blanket.",
+        "Everyone is enjoying their food.",
+        "This picnic is really fun for our family."
+      ],
+      "questions": [
+        {
+          "id": 1,
+          "type": "mc",
+          "question": "What is the family doing today?",
+          "correct": "Going for a picnic",
+          "options": [
+            "Going to the cinema",
+            "Going for a picnic",
+            "Going to school",
+            "Going to the zoo"
+          ]
+        },
+        {
+          "id": 2,
+          "type": "tf",
+          "question": "Is the picnic basket Dad's?",
+          "correct": "false",
+          "options": []
+        },
+        {
+          "id": 3,
+          "type": "mc",
+          "question": "What kind of juice did Dad pack?",
+          "correct": "Orange juice",
+          "options": [
+            "Apple juice",
+            "Grape juice",
+            "Orange juice",
+            "Lemonade"
+          ]
+        },
+        {
+          "id": 4,
+          "type": "mc",
+          "question": "Whose apples did Clara bring?",
+          "correct": "Her red apples",
+          "options": [
+            "Her green apples",
+            "Her red apples",
+            "Her yellow apples",
+            "Her brother's apples"
+          ]
+        },
+        {
+          "id": 5,
+          "type": "mc",
+          "question": "What color are the kites mentioned in the passage?",
+          "correct": "Colourful",
+          "options": [
+            "Red",
+            "Blue",
+            "Green",
+            "Colourful"
+          ]
+        },
+        {
+          "id": 6,
+          "type": "tf",
+          "question": "Is the blanket on the grass theirs?",
+          "correct": "true",
+          "options": []
+        },
+        {
+          "id": 7,
+          "type": "tf",
+          "question": "Are they sitting on their small blanket?",
+          "correct": "false",
+          "options": []
+        },
+        {
+          "id": 8,
+          "type": "tf",
+          "question": "Are the kites hers?",
+          "correct": "false",
+          "options": []
+        },
+        {
+          "id": 9,
+          "type": "mc",
+          "question": "What are they doing in the park?",
+          "correct": "Having a picnic",
+          "options": [
+            "Playing football",
+            "Having a picnic",
+            "Reading books",
+            "Sleeping"
+          ]
+        },
+        {
+          "id": 10,
+          "type": "tf",
+          "question": "Is the picnic boring?",
+          "correct": "false",
+          "options": []
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "At the Toy Shop",
+      "emoji": "🧸",
+      "color": "from-amber-400 to-orange-500",
+      "sentences": [
+        "Jack and his brother, Leo, are at the toy shop.",
+        "Their mum is waiting outside.",
+        "Jack wants a new toy car.",
+        "He points to a red car and says, 'That red car is mine!'",
+        "Leo likes the big robot.",
+        "'Is that robot yours, Leo?' Jack asks.",
+        "Leo says, 'No, it's not mine, but I wish it was!'",
+        "Their mum comes in.",
+        "'Whose turn is it to choose a toy?' she asks.",
+        "'It's Jack's turn!' says Leo.",
+        "Jack chooses his toy car.",
+        "Leo picks a blue airplane.",
+        "They love their new toys very much.",
+        "This toy shop has many wonderful things."
+      ],
+      "questions": [
+        {
+          "id": 1,
+          "type": "mc",
+          "question": "Who is at the toy shop?",
+          "correct": "Jack and Leo",
+          "options": [
+            "Jack and his mum",
+            "Leo and his mum",
+            "Jack and Leo",
+            "Jack, Leo, and their mum"
+          ]
+        },
+        {
+          "id": 2,
+          "type": "tf",
+          "question": "Is their mum inside the shop at first?",
+          "correct": "false",
+          "options": []
+        },
+        {
+          "id": 3,
+          "type": "mc",
+          "question": "What does Jack want?",
+          "correct": "A new toy car",
+          "options": [
+            "A big robot",
+            "A blue airplane",
+            "A new toy car",
+            "A doll"
+          ]
+        },
+        {
+          "id": 4,
+          "type": "mc",
+          "question": "What color is the car Jack points to?",
+          "correct": "Red",
+          "options": [
+            "Blue",
+            "Red",
+            "Green",
+            "Yellow"
+          ]
+        },
+        {
+          "id": 5,
+          "type": "mc",
+          "question": "Whose robot does Leo like?",
+          "correct": "The big robot",
+          "options": [
+            "Jack's robot",
+            "Leo's robot",
+            "The small robot",
+            "The big robot"
+          ]
+        },
+        {
+          "id": 6,
+          "type": "tf",
+          "question": "Does Leo own the robot?",
+          "correct": "false",
+          "options": []
+        },
+        {
+          "id": 7,
+          "type": "mc",
+          "question": "Whose turn is it to choose a toy?",
+          "correct": "Jack's turn",
+          "options": [
+            "Leo's turn",
+            "Mum's turn",
+            "Jack's turn",
+            "No one's turn"
+          ]
+        },
+        {
+          "id": 8,
+          "type": "mc",
+          "question": "What does Leo pick?",
+          "correct": "A blue airplane",
+          "options": [
+            "A toy car",
+            "A big robot",
+            "A blue airplane",
+            "A comic book"
+          ]
+        },
+        {
+          "id": 9,
+          "type": "tf",
+          "question": "Do they like their new toys?",
+          "correct": "true",
+          "options": []
+        },
+        {
+          "id": 10,
+          "type": "mc",
+          "question": "What kind of shop is it?",
+          "correct": "A toy shop",
+          "options": [
+            "A book shop",
+            "A clothes shop",
+            "A toy shop",
+            "A food shop"
+          ]
+        }
+      ]
+    }
+  ],
+  "scramble_sentences": [
+    {
+      "id": 1,
+      "words": [
+        "My",
+        "hat",
+        "is",
+        "red",
+        "."
+      ],
+      "hint": "Cái mũ của tôi màu đỏ."
+    },
+    {
+      "id": 2,
+      "words": [
+        "This",
+        "car",
+        "is",
+        "his",
+        "."
+      ],
+      "hint": "Chiếc xe này là của anh ấy."
+    },
+    {
+      "id": 3,
+      "words": [
+        "The",
+        "bike",
+        "is",
+        "hers",
+        "."
+      ],
+      "hint": "Chiếc xe đạp là của cô ấy."
+    },
+    {
+      "id": 4,
+      "words": [
+        "Their",
+        "toys",
+        "are",
+        "fun",
+        "."
+      ],
+      "hint": "Đồ chơi của họ thật vui."
+    },
+    {
+      "id": 5,
+      "words": [
+        "She",
+        "has",
+        "got",
+        "a",
+        "doll",
+        "."
+      ],
+      "hint": "Cô ấy có một con búp bê."
+    },
+    {
+      "id": 6,
+      "words": [
+        "This",
+        "is",
+        "John's",
+        "book",
+        "."
+      ],
+      "hint": "Đây là cuốn sách của John."
+    },
+    {
+      "id": 7,
+      "words": [
+        "The",
+        "girls'",
+        "skirt",
+        "is",
+        "pink",
+        "."
+      ],
+      "hint": "Chiếc váy của các cô gái màu hồng."
+    },
+    {
+      "id": 8,
+      "words": [
+        "The",
+        "house",
+        "is",
+        "ours",
+        "big",
+        "."
+      ],
+      "hint": "Ngôi nhà to đó là của chúng tôi."
+    },
+    {
+      "id": 9,
+      "words": [
+        "Your",
+        "bag",
+        "is",
+        "black",
+        "."
+      ],
+      "hint": "Cái túi của bạn màu đen."
+    },
+    {
+      "id": 10,
+      "words": [
+        "This",
+        "dog",
+        "wags",
+        "its",
+        "tail",
+        "."
+      ],
+      "hint": "Con chó này vẫy đuôi của nó."
+    },
+    {
+      "id": 11,
+      "words": [
+        "The",
+        "children's",
+        "shoes",
+        "are",
+        "new",
+        "."
+      ],
+      "hint": "Những đôi giày của bọn trẻ thì mới."
+    },
+    {
+      "id": 12,
+      "words": [
+        "My",
+        "friend",
+        "is",
+        "old",
+        "."
+      ],
+      "hint": "Bạn của tôi đã già."
+    },
+    {
+      "id": 13,
+      "words": [
+        "Whose",
+        "computer",
+        "is",
+        "this",
+        "?"
+      ],
+      "hint": "Đây là máy tính của ai?"
+    },
+    {
+      "id": 14,
+      "words": [
+        "Is",
+        "that",
+        "umbrella",
+        "hers",
+        "?"
+      ],
+      "hint": "Cái ô đó có phải của cô ấy không?"
+    },
+    {
+      "id": 15,
+      "words": [
+        "These",
+        "are",
+        "my",
+        "pencils",
+        "."
+      ],
+      "hint": "Đây là những cây bút chì của tôi."
+    }
+  ],
+  "qa_questions": [
+    {
+      "id": 1,
+      "situation": "Bạn muốn nói rằng chiếc bút này thuộc về bạn.",
+      "question": "Whose pen is this?",
+      "answers": [
+        "It's my.",
+        "It's mine.",
+        "It's I pen.",
+        "It's me."
+      ],
+      "correct": "It's mine.",
+      "explanation": "\"Mine\" là đại từ sở hữu, đứng một mình thay thế cho \"my pen\"."
+    },
+    {
+      "id": 2,
+      "situation": "Bạn đang chỉ vào một chiếc xe hơi thuộc về anh ấy.",
+      "question": "Look at that car! Which sentence is correct?",
+      "answers": [
+        "It's him car.",
+        "It's his.",
+        "It's he's car.",
+        "It's his car."
+      ],
+      "correct": "It's his car.",
+      "explanation": "\"His\" là tính từ sở hữu, đứng trước danh từ \"car\". \"It's his\" cũng đúng nhưng \"It's his car\" là cụ thể nhất với ngữ cảnh."
+    },
+    {
+      "id": 3,
+      "situation": "Bạn muốn hỏi chiếc mũ này của ai.",
+      "question": "How do you ask about the hat's owner?",
+      "answers": [
+        "Who hat is this?",
+        "Whose hat is this?",
+        "Who's hat is this?",
+        "What hat is this?"
+      ],
+      "correct": "Whose hat is this?",
+      "explanation": "\"Whose\" dùng để hỏi về quyền sở hữu."
+    },
+    {
+      "id": 4,
+      "situation": "Bạn muốn nói rằng cuốn sách này là của cô ấy.",
+      "question": "This is her book. What is another way to say this?",
+      "answers": [
+        "This book is she.",
+        "This book is her.",
+        "This book is hers.",
+        "This is hers book."
+      ],
+      "correct": "This book is hers.",
+      "explanation": "\"Hers\" là đại từ sở hữu, đứng một mình thay thế cho \"her book\"."
+    },
+    {
+      "id": 5,
+      "situation": "Bạn và bạn của bạn đang chơi bóng đá, quả bóng là của cả hai bạn.",
+      "question": "We are playing football. The ball is...",
+      "answers": [
+        "our.",
+        "we.",
+        "ours.",
+        "us."
+      ],
+      "correct": "ours.",
+      "explanation": "\"Ours\" là đại từ sở hữu, đứng một mình thay thế cho \"our ball\"."
+    },
+    {
+      "id": 6,
+      "situation": "Bạn muốn nói rằng những chiếc váy này là của những cô gái.",
+      "question": "These dresses belong to the girls.",
+      "answers": [
+        "These are the girls's dresses.",
+        "These are the girls' dresses.",
+        "These are the girl's dresses.",
+        "These are girls' dresses."
+      ],
+      "correct": "These are the girls' dresses.",
+      "explanation": "Với danh từ số nhiều kết thúc bằng -s, thêm s' để chỉ sở hữu."
+    },
+    {
+      "id": 7,
+      "situation": "Bạn muốn nói rằng đây là chiếc xe đạp của John.",
+      "question": "This is John's bike. Which is correct?",
+      "answers": [
+        "This bike is John's.",
+        "This bike is John.",
+        "This bike is of John.",
+        "This is John bike."
+      ],
+      "correct": "This bike is John's.",
+      "explanation": "Dùng 's với tên riêng để chỉ sở hữu."
+    },
+    {
+      "id": 8,
+      "situation": "Bạn đang chỉ vào một chiếc máy tính thuộc về bạn.",
+      "question": "This is... computer.",
+      "answers": [
+        "I",
+        "me",
+        "my",
+        "mine"
+      ],
+      "correct": "my",
+      "explanation": "\"My\" là tính từ sở hữu, đứng trước danh từ \"computer\"."
+    },
+    {
+      "id": 9,
+      "situation": "Bạn muốn hỏi ai đó có máy ảnh của bạn không.",
+      "question": "Do you have... camera?",
+      "answers": [
+        "I",
+        "mine",
+        "my",
+        "me's"
+      ],
+      "correct": "my",
+      "explanation": "\"My\" là tính từ sở hữu, đứng trước danh từ \"camera\"."
+    },
+    {
+      "id": 10,
+      "situation": "Bạn muốn nói rằng những chiếc giày này là của họ.",
+      "question": "These shoes are...",
+      "answers": [
+        "their.",
+        "they.",
+        "theirs.",
+        "them."
+      ],
+      "correct": "theirs.",
+      "explanation": "\"Theirs\" là đại từ sở hữu, đứng một mình thay thế cho \"their shoes\"."
+    },
+    {
+      "id": 11,
+      "situation": "Bạn thấy một quả bóng và muốn hỏi nó có phải của Peter không.",
+      "question": "Is this Peter's ball? How can you ask using a pronoun?",
+      "answers": [
+        "Is this his ball?",
+        "Is this ball his?",
+        "Is this ball he?",
+        "Is this ball Peter?"
+      ],
+      "correct": "Is this ball his?",
+      "explanation": "\"His\" là đại từ sở hữu, có thể đứng sau động từ \"to be\" để chỉ sở hữu."
+    },
+    {
+      "id": 12,
+      "situation": "Bạn muốn nói rằng con mèo có cái đuôi dài.",
+      "question": "The cat has a long...",
+      "answers": [
+        "it's tail.",
+        "its tail.",
+        "it tail.",
+        "it's' tail."
+      ],
+      "correct": "its tail.",
+      "explanation": "\"Its\" là tính từ sở hữu của \"it\", không có dấu phẩy. \"It's\" là viết tắt của \"it is\" hoặc \"it has\"."
+    },
+    {
+      "id": 13,
+      "situation": "Bạn muốn nói rằng đây là chiếc dù của trẻ em.",
+      "question": "This is the... umbrella.",
+      "answers": [
+        "children's",
+        "childrens'",
+        "child's",
+        "childs'"
+      ],
+      "correct": "children's",
+      "explanation": "\"Children\" là danh từ số nhiều bất quy tắc, thêm 's để chỉ sở hữu."
+    },
+    {
+      "id": 14,
+      "situation": "Bạn muốn hỏi những bông hoa này có phải của bạn không (số nhiều).",
+      "question": "Are these... flowers?",
+      "answers": [
+        "you",
+        "your",
+        "yours",
+        "you's"
+      ],
+      "correct": "your",
+      "explanation": "\"Your\" là tính từ sở hữu, đứng trước danh từ \"flowers\"."
+    },
+    {
+      "id": 15,
+      "situation": "Bạn muốn nói rằng những cây bút chì này là của chúng ta.",
+      "question": "These pencils are...",
+      "answers": [
+        "we",
+        "our",
+        "ours",
+        "us"
+      ],
+      "correct": "ours",
+      "explanation": "\"Ours\" là đại từ sở hữu, đứng một mình thay thế cho \"our pencils\"."
+    }
+  ]
+}

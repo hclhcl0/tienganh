@@ -1,0 +1,928 @@
+{
+  "unit_id": 15,
+  "unit_title": "Past Simple (Had - Could)",
+  "emoji": "🕰️",
+  "color": "from-violet-400 to-purple-600",
+  "vocabulary": [
+    {
+      "word": "had",
+      "meaning": "đã có/đã ăn/đã trải qua",
+      "phonetic": "/hæd/",
+      "pronunciation_guide": "hét"
+    },
+    {
+      "word": "could",
+      "meaning": "đã có thể",
+      "phonetic": "/kʊd/",
+      "pronunciation_guide": "kút"
+    },
+    {
+      "word": "couldn't",
+      "meaning": "đã không thể",
+      "phonetic": "/ˈkʊdnt/",
+      "pronunciation_guide": "kút-đừn-t"
+    },
+    {
+      "word": "swim",
+      "meaning": "bơi",
+      "phonetic": "/swɪm/",
+      "pronunciation_guide": "swim"
+    },
+    {
+      "word": "climb",
+      "meaning": "leo trèo",
+      "phonetic": "/klaɪm/",
+      "pronunciation_guide": "klaim"
+    },
+    {
+      "word": "sing",
+      "meaning": "hát",
+      "phonetic": "/sɪŋ/",
+      "pronunciation_guide": "sing"
+    },
+    {
+      "word": "read",
+      "meaning": "đọc",
+      "phonetic": "/riːd/",
+      "pronunciation_guide": "rít"
+    },
+    {
+      "word": "ride",
+      "meaning": "cưỡi/lái (xe)",
+      "phonetic": "/raɪd/",
+      "pronunciation_guide": "raid"
+    },
+    {
+      "word": "play",
+      "meaning": "chơi",
+      "phonetic": "/pleɪ/",
+      "pronunciation_guide": "plei"
+    },
+    {
+      "word": "piano",
+      "meaning": "đàn piano",
+      "phonetic": "/ˈpiːænoʊ/",
+      "pronunciation_guide": "pi-a-nô"
+    },
+    {
+      "word": "concert",
+      "meaning": "buổi hòa nhạc",
+      "phonetic": "/ˈkɒnsərt/",
+      "pronunciation_guide": "kon-sợt"
+    },
+    {
+      "word": "fish",
+      "meaning": "cá (món ăn)",
+      "phonetic": "/fɪʃ/",
+      "pronunciation_guide": "fish"
+    },
+    {
+      "word": "dinner",
+      "meaning": "bữa tối",
+      "phonetic": "/ˈdɪnər/",
+      "pronunciation_guide": "đi-nờ"
+    },
+    {
+      "word": "breakfast",
+      "meaning": "bữa sáng",
+      "phonetic": "/ˈbrekfəst/",
+      "pronunciation_guide": "brek-phơ-st"
+    },
+    {
+      "word": "juice",
+      "meaning": "nước ép",
+      "phonetic": "/dʒuːs/",
+      "pronunciation_guide": "giu-s"
+    },
+    {
+      "word": "chocolate",
+      "meaning": "sô cô la",
+      "phonetic": "/ˈtʃɒkəlɪt/",
+      "pronunciation_guide": "chóc-lít"
+    },
+    {
+      "word": "sandwich",
+      "meaning": "bánh mì kẹp",
+      "phonetic": "/ˈsænwɪtʃ/",
+      "pronunciation_guide": "san-wich"
+    },
+    {
+      "word": "toys",
+      "meaning": "đồ chơi",
+      "phonetic": "/tɔɪz/",
+      "pronunciation_guide": "toi-z"
+    },
+    {
+      "word": "tired",
+      "meaning": "mệt mỏi",
+      "phonetic": "/ˈtaɪərd/",
+      "pronunciation_guide": "tai-ờd"
+    },
+    {
+      "word": "ill",
+      "meaning": "ốm, bệnh",
+      "phonetic": "/ɪl/",
+      "pronunciation_guide": "il"
+    },
+    {
+      "word": "party",
+      "meaning": "bữa tiệc",
+      "phonetic": "/ˈpɑːrti/",
+      "pronunciation_guide": "pa-ti"
+    },
+    {
+      "word": "spell",
+      "meaning": "đánh vần",
+      "phonetic": "/spel/",
+      "pronunciation_guide": "spel"
+    },
+    {
+      "word": "museum",
+      "meaning": "viện bảo tàng",
+      "phonetic": "/mjuːˈziːəm/",
+      "pronunciation_guide": "miu-zi-ờm"
+    },
+    {
+      "word": "cinema",
+      "meaning": "rạp chiếu phim",
+      "phonetic": "/ˈsɪnəmə/",
+      "pronunciation_guide": "xi-nơ-mờ"
+    }
+  ],
+  "grammar": {
+    "structure": "1. Past Simple of 'have (got)' (Diễn tả những gì đã có/đã trải qua trong quá khứ)a. Khẳng định: Subject + had + object (Ví dụ: I had a great time.)b. Phủ định: Subject + didn't have + object (Ví dụ: She didn't have long hair.)c. Nghi vấn: Did + Subject + have + object? (Ví dụ: Did you have a tennis lesson?)2. Past Simple of 'can' (could/couldn't) (Diễn tả khả năng đã có/không có trong quá khứ)a. Khẳng định: Subject + could + base verb (Ví dụ: He could swim when he was five.)b. Phủ định: Subject + couldn't + base verb (Ví dụ: She couldn't speak French.)c. Nghi vấn: Could + Subject + base verb? (Ví dụ: Could you draw when you were ten?)",
+    "examples": [
+      "I had pasta for lunch.",
+      "I didn't have a shower in the morning.",
+      "Did Lisa and Jenny have milk?",
+      "When Jamie was a young boy, he had long hair.",
+      "Amadeus Mozart could play the piano when he was four.",
+      "Albert Einstein couldn't spell.",
+      "She could swim.",
+      "I couldn't swim but I could play computer games."
+    ]
+  },
+  "listening_passages": [
+    {
+      "id": 1,
+      "title": "Lily's Wonderful Weekend",
+      "emoji": "🏞️",
+      "color": "from-sky-400 to-blue-600",
+      "sentences": [
+        "Last weekend, Lily had a wonderful time with her family.",
+        "On Saturday, they had a picnic in the park.",
+        "Lily had a big sandwich and some orange juice.",
+        "Her brother, Tom, had a small pizza and a cola.",
+        "They didn't have any chocolate, but they had a lot of fruit.",
+        "On Sunday, they went to the cinema.",
+        "Lily had a great time watching a funny movie.",
+        "Her dad didn't have popcorn, but he had a big ice cream.",
+        "Lily's mum had a small box of sweets.",
+        "They all had a happy day.",
+        "It was a perfect weekend for everyone."
+      ],
+      "questions": [
+        {
+          "id": 1,
+          "type": "mc",
+          "question": "What did Lily do last weekend?",
+          "correct": "She had a wonderful time with her family.",
+          "options": [
+            "She stayed at home.",
+            "She had a wonderful time with her family.",
+            "She went to school.",
+            "She visited her friends."
+          ]
+        },
+        {
+          "id": 2,
+          "type": "tf",
+          "question": "Lily and her family had a picnic on Sunday.",
+          "correct": "false",
+          "options": []
+        },
+        {
+          "id": 3,
+          "type": "mc",
+          "question": "What did Lily have for the picnic?",
+          "correct": "A big sandwich and some orange juice.",
+          "options": [
+            "A small pizza and a cola.",
+            "Some chocolate.",
+            "A big sandwich and some orange juice.",
+            "Only fruit."
+          ]
+        },
+        {
+          "id": 4,
+          "type": "tf",
+          "question": "Tom had chocolate at the picnic.",
+          "correct": "false",
+          "options": []
+        },
+        {
+          "id": 5,
+          "type": "mc",
+          "question": "Where did they go on Sunday?",
+          "correct": "To the cinema.",
+          "options": [
+            "To the park.",
+            "To the museum.",
+            "To the cinema.",
+            "To a restaurant."
+          ]
+        },
+        {
+          "id": 6,
+          "type": "tf",
+          "question": "Lily's dad had popcorn at the cinema.",
+          "correct": "false",
+          "options": []
+        },
+        {
+          "id": 7,
+          "type": "mc",
+          "question": "What did Lily's mum have at the cinema?",
+          "correct": "A small box of sweets.",
+          "options": [
+            "A big ice cream.",
+            "A big sandwich.",
+            "A small box of sweets.",
+            "Some orange juice."
+          ]
+        },
+        {
+          "id": 8,
+          "type": "tf",
+          "question": "Everyone had a terrible day.",
+          "correct": "false",
+          "options": []
+        },
+        {
+          "id": 9,
+          "type": "mc",
+          "question": "What kind of movie did Lily watch?",
+          "correct": "A funny movie.",
+          "options": [
+            "A sad movie.",
+            "A scary movie.",
+            "A boring movie.",
+            "A funny movie."
+          ]
+        },
+        {
+          "id": 10,
+          "type": "tf",
+          "question": "Lily's weekend was perfect.",
+          "correct": "true",
+          "options": []
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "Max's Childhood Talents",
+      "emoji": "🎨",
+      "color": "from-emerald-400 to-teal-600",
+      "sentences": [
+        "When Max was a little boy, he could do many interesting things.",
+        "When he was three, he could swim very well.",
+        "He couldn't ride a bike yet, but he could ride his toy horse.",
+        "At five, Max could draw beautiful pictures of animals.",
+        "He couldn't spell big words, but he could count to twenty.",
+        "He loved music; he could sing his favorite songs loudly.",
+        "Max's grandma couldn't play the piano, but Max could play simple tunes.",
+        "His younger sister, Mia, couldn't dance, but Max could dance very well.",
+        "Everyone in the family thought Max was a talented child.",
+        "He had a happy childhood full of fun activities."
+      ],
+      "questions": [
+        {
+          "id": 1,
+          "type": "tf",
+          "question": "Max couldn't swim when he was three.",
+          "correct": "false",
+          "options": []
+        },
+        {
+          "id": 2,
+          "type": "mc",
+          "question": "What could Max ride when he was three?",
+          "correct": "His toy horse.",
+          "options": [
+            "A bike.",
+            "A real horse.",
+            "His toy horse.",
+            "A scooter."
+          ]
+        },
+        {
+          "id": 3,
+          "type": "tf",
+          "question": "Max couldn't draw pictures at five.",
+          "correct": "false",
+          "options": []
+        },
+        {
+          "id": 4,
+          "type": "mc",
+          "question": "What was Max unable to do with words at five?",
+          "correct": "Spell big words.",
+          "options": [
+            "Read small words.",
+            "Spell big words.",
+            "Write his name.",
+            "Count to ten."
+          ]
+        },
+        {
+          "id": 5,
+          "type": "tf",
+          "question": "Max's grandma could play the piano.",
+          "correct": "false",
+          "options": []
+        },
+        {
+          "id": 6,
+          "type": "mc",
+          "question": "What could Max do with music?",
+          "correct": "Sing his favorite songs loudly.",
+          "options": [
+            "Play the guitar.",
+            "Sing his favorite songs loudly.",
+            "Compose music.",
+            "Listen to music only."
+          ]
+        },
+        {
+          "id": 7,
+          "type": "tf",
+          "question": "Max's sister, Mia, could dance very well.",
+          "correct": "false",
+          "options": []
+        },
+        {
+          "id": 8,
+          "type": "mc",
+          "question": "What did the family think of Max?",
+          "correct": "He was a talented child.",
+          "options": [
+            "He was a noisy child.",
+            "He was a shy child.",
+            "He was a talented child.",
+            "He was a lazy child."
+          ]
+        },
+        {
+          "id": 9,
+          "type": "tf",
+          "question": "Max had a sad childhood.",
+          "correct": "false",
+          "options": []
+        },
+        {
+          "id": 10,
+          "type": "mc",
+          "question": "What could Max count to when he was five?",
+          "correct": "Twenty.",
+          "options": [
+            "Ten.",
+            "Fifteen.",
+            "Twenty.",
+            "One hundred."
+          ]
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "The Lost Toy Bus",
+      "emoji": "🚌",
+      "color": "from-amber-400 to-orange-500",
+      "sentences": [
+        "Yesterday, Tim had a big problem.",
+        "He couldn't find his favorite toy bus.",
+        "He had it yesterday morning when he played in his room.",
+        "He looked under his bed, but the bus wasn't there.",
+        "He looked in his toy box, but he didn't have the bus.",
+        "Tim felt very sad because he really loved that toy.",
+        "He asked his mum, 'Mum, could you see my toy bus?'",
+        "His mum said, 'No, dear, I couldn't. Did you have it in the garden?'",
+        "Tim remembered, 'Oh, yes! I had it there!'",
+        "So he ran to the garden.",
+        "And there it was, under a big rose bush!",
+        "Tim could play with his toy bus again.",
+        "He was very happy and learned to be more careful."
+      ],
+      "questions": [
+        {
+          "id": 1,
+          "type": "tf",
+          "question": "Tim found his toy bus easily yesterday.",
+          "correct": "false",
+          "options": []
+        },
+        {
+          "id": 2,
+          "type": "mc",
+          "question": "What was Tim's problem yesterday?",
+          "correct": "He couldn't find his toy bus.",
+          "options": [
+            "He had a toothache.",
+            "He was tired.",
+            "He couldn't find his toy bus.",
+            "He didn't have lunch."
+          ]
+        },
+        {
+          "id": 3,
+          "type": "tf",
+          "question": "He had the toy bus in the kitchen in the morning.",
+          "correct": "false",
+          "options": []
+        },
+        {
+          "id": 4,
+          "type": "mc",
+          "question": "Where did Tim look for the bus first?",
+          "correct": "Under his bed.",
+          "options": [
+            "In his toy box.",
+            "In the garden.",
+            "Under his bed.",
+            "On the table."
+          ]
+        },
+        {
+          "id": 5,
+          "type": "tf",
+          "question": "Tim's mum had seen the toy bus in the garden.",
+          "correct": "false",
+          "options": []
+        },
+        {
+          "id": 6,
+          "type": "mc",
+          "question": "How did Tim feel when he couldn't find the bus?",
+          "correct": "Very sad.",
+          "options": [
+            "Happy.",
+            "Angry.",
+            "Very sad.",
+            "Bored."
+          ]
+        },
+        {
+          "id": 7,
+          "type": "tf",
+          "question": "Tim's mum asked if he had the bus in his toy box.",
+          "correct": "false",
+          "options": []
+        },
+        {
+          "id": 8,
+          "type": "mc",
+          "question": "Where was the toy bus?",
+          "correct": "Under a big rose bush in the garden.",
+          "options": [
+            "In his toy box.",
+            "Under a big rose bush in the garden.",
+            "On the table.",
+            "In his mum's hands."
+          ]
+        },
+        {
+          "id": 9,
+          "type": "tf",
+          "question": "Tim learned to be more careless.",
+          "correct": "false",
+          "options": []
+        },
+        {
+          "id": 10,
+          "type": "mc",
+          "question": "What did Tim do when he found the bus?",
+          "correct": "He was very happy and could play with it again.",
+          "options": [
+            "He cried.",
+            "He threw it away.",
+            "He was very happy and could play with it again.",
+            "He went to sleep."
+          ]
+        }
+      ]
+    }
+  ],
+  "scramble_sentences": [
+    {
+      "id": 1,
+      "words": [
+        "I",
+        "had",
+        "a",
+        "bike",
+        "when",
+        "I",
+        "was",
+        "five",
+        "."
+      ],
+      "hint": "Tôi đã có một chiếc xe đạp khi tôi năm tuổi."
+    },
+    {
+      "id": 2,
+      "words": [
+        "She",
+        "couldn't",
+        "swim",
+        "last",
+        "year",
+        "."
+      ],
+      "hint": "Cô ấy không thể bơi vào năm ngoái."
+    },
+    {
+      "id": 3,
+      "words": [
+        "Did",
+        "you",
+        "have",
+        "fun",
+        "at",
+        "the",
+        "party",
+        "yesterday",
+        "?"
+      ],
+      "hint": "Hôm qua bạn có vui vẻ ở bữa tiệc không?"
+    },
+    {
+      "id": 4,
+      "words": [
+        "He",
+        "could",
+        "sing",
+        "very",
+        "well",
+        "as",
+        "a",
+        "child",
+        "."
+      ],
+      "hint": "Anh ấy có thể hát rất hay khi còn nhỏ."
+    },
+    {
+      "id": 5,
+      "words": [
+        "They",
+        "didn't",
+        "have",
+        "any",
+        "homework",
+        "last",
+        "night",
+        "."
+      ],
+      "hint": "Tối qua họ không có bài tập về nhà."
+    },
+    {
+      "id": 6,
+      "words": [
+        "Could",
+        "she",
+        "play",
+        "the",
+        "piano",
+        "at",
+        "ten",
+        "?"
+      ],
+      "hint": "Cô ấy có thể chơi piano lúc mười tuổi không?"
+    },
+    {
+      "id": 7,
+      "words": [
+        "We",
+        "had",
+        "delicious",
+        "chocolate",
+        "for",
+        "dessert",
+        "."
+      ],
+      "hint": "Chúng tôi đã có sô cô la ngon cho món tráng miệng."
+    },
+    {
+      "id": 8,
+      "words": [
+        "The",
+        "cat",
+        "couldn't",
+        "climb",
+        "the",
+        "tall",
+        "tree",
+        "."
+      ],
+      "hint": "Con mèo không thể trèo cây cao."
+    },
+    {
+      "id": 9,
+      "words": [
+        "My",
+        "grandma",
+        "had",
+        "long",
+        "hair",
+        "when",
+        "she",
+        "was",
+        "young",
+        "."
+      ],
+      "hint": "Bà tôi có mái tóc dài khi còn trẻ."
+    },
+    {
+      "id": 10,
+      "words": [
+        "Could",
+        "he",
+        "ride",
+        "a",
+        "horse",
+        "before",
+        "?"
+      ],
+      "hint": "Anh ấy đã có thể cưỡi ngựa trước đây không?"
+    },
+    {
+      "id": 11,
+      "words": [
+        "They",
+        "had",
+        "a",
+        "great",
+        "time",
+        "at",
+        "the",
+        "cinema",
+        "."
+      ],
+      "hint": "Họ đã có một khoảng thời gian tuyệt vời ở rạp chiếu phim."
+    },
+    {
+      "id": 12,
+      "words": [
+        "I",
+        "could",
+        "read",
+        "when",
+        "I",
+        "was",
+        "four",
+        "."
+      ],
+      "hint": "Tôi đã có thể đọc khi tôi bốn tuổi."
+    },
+    {
+      "id": 13,
+      "words": [
+        "He",
+        "didn't",
+        "have",
+        "his",
+        "toy",
+        "bus",
+        "yesterday",
+        "."
+      ],
+      "hint": "Hôm qua anh ấy không có xe buýt đồ chơi của mình."
+    },
+    {
+      "id": 14,
+      "words": [
+        "Could",
+        "you",
+        "spell",
+        "difficult",
+        "words",
+        "at",
+        "six",
+        "?"
+      ],
+      "hint": "Bạn đã có thể đánh vần những từ khó lúc sáu tuổi không?"
+    },
+    {
+      "id": 15,
+      "words": [
+        "She",
+        "had",
+        "many",
+        "toys",
+        "when",
+        "she",
+        "was",
+        "little",
+        "."
+      ],
+      "hint": "Cô ấy đã có rất nhiều đồ chơi khi còn nhỏ."
+    }
+  ],
+  "qa_questions": [
+    {
+      "id": 1,
+      "situation": "Bạn muốn hỏi một người bạn xem hôm qua họ có vui vẻ không.",
+      "question": "Did you have a good time yesterday?",
+      "answers": [
+        "Yes, I did!",
+        "No, I didn't have much fun.",
+        "Yes, I could.",
+        "No, I couldn't."
+      ],
+      "correct": "Yes, I did!",
+      "explanation": "Sử dụng 'Did...have' để hỏi về quá khứ và 'Yes, I did' để trả lời."
+    },
+    {
+      "id": 2,
+      "situation": "Bạn không thể bơi khi còn nhỏ và muốn nói điều đó.",
+      "question": "What couldn't you do when you were little?",
+      "answers": [
+        "I didn't have a car.",
+        "I couldn't swim.",
+        "I had no toys.",
+        "I couldn't read."
+      ],
+      "correct": "I couldn't swim.",
+      "explanation": "Sử dụng 'couldn't + verb' để diễn tả khả năng không có trong quá khứ."
+    },
+    {
+      "id": 3,
+      "situation": "Bạn muốn hỏi bạn của mình xem họ đã có bữa sáng gì hôm qua.",
+      "question": "What did you have for breakfast yesterday?",
+      "answers": [
+        "I had eggs.",
+        "I could eat bread.",
+        "I didn't have juice.",
+        "I have cereal."
+      ],
+      "correct": "I had eggs.",
+      "explanation": "Sử dụng 'Did...have' để hỏi về bữa ăn trong quá khứ và 'had' để trả lời."
+    },
+    {
+      "id": 4,
+      "situation": "Khi còn nhỏ, bạn có thể hát rất hay. Bạn muốn chia sẻ điều đó.",
+      "question": "Could you sing well as a child?",
+      "answers": [
+        "No, I didn't.",
+        "Yes, I had.",
+        "Yes, I could!",
+        "No, I couldn't have."
+      ],
+      "correct": "Yes, I could!",
+      "explanation": "Sử dụng 'Could...verb' để hỏi về khả năng trong quá khứ và 'Yes, I could' để trả lời."
+    },
+    {
+      "id": 5,
+      "situation": "Bạn không có bài tập về nhà tối qua.",
+      "question": "Did you have any homework last night?",
+      "answers": [
+        "Yes, I had a lot.",
+        "No, I didn't have any.",
+        "Yes, I did some.",
+        "No, I couldn't finish it."
+      ],
+      "correct": "No, I didn't have any.",
+      "explanation": "Sử dụng 'didn't have' để diễn tả việc không có thứ gì trong quá khứ."
+    },
+    {
+      "id": 6,
+      "situation": "Bạn muốn hỏi một người bạn xem họ có thể chơi piano lúc 10 tuổi không.",
+      "question": "Could you play the piano at ten years old?",
+      "answers": [
+        "Yes, I did.",
+        "No, I couldn't.",
+        "Yes, I could.",
+        "No, I didn't."
+      ],
+      "correct": "Yes, I could.",
+      "explanation": "Sử dụng 'Could...verb' để hỏi về khả năng trong quá khứ và 'Yes, I could' để trả lời."
+    },
+    {
+      "id": 7,
+      "situation": "Bạn đã không có thời gian để xem phim hôm qua.",
+      "question": "Why didn't you have time to watch the film yesterday?",
+      "answers": [
+        "I had too much work.",
+        "I couldn't go.",
+        "I could watch it later.",
+        "I have no TV."
+      ],
+      "correct": "I had too much work.",
+      "explanation": "Sử dụng 'had' để giải thích lý do có một việc gì đó (trong quá khứ) ngăn cản."
+    },
+    {
+      "id": 8,
+      "situation": "Bạn muốn nói rằng con chó của bạn không thể nói chuyện.",
+      "question": "What couldn't your dog do?",
+      "answers": [
+        "It didn't have toys.",
+        "It couldn't swim.",
+        "It couldn't talk.",
+        "It had no food."
+      ],
+      "correct": "It couldn't talk.",
+      "explanation": "Sử dụng 'couldn't + verb' để diễn tả khả năng không có trong quá khứ."
+    },
+    {
+      "id": 9,
+      "situation": "Bạn muốn hỏi bạn của mình xem họ có thú cưng khi còn nhỏ không.",
+      "question": "Did you have a pet when you were a child?",
+      "answers": [
+        "Yes, I had a cat.",
+        "No, I couldn't.",
+        "Yes, I could.",
+        "No, I didn't have any."
+      ],
+      "correct": "Yes, I had a cat.",
+      "explanation": "Sử dụng 'Did...have' để hỏi về quá khứ và 'had' để trả lời."
+    },
+    {
+      "id": 10,
+      "situation": "Bạn muốn nói rằng bạn có thể đọc khi bạn bốn tuổi.",
+      "question": "Could you read when you were four?",
+      "answers": [
+        "I had a book.",
+        "I could read.",
+        "I didn't have time.",
+        "I can read now."
+      ],
+      "correct": "I could read.",
+      "explanation": "Sử dụng 'could + verb' để diễn tả khả năng trong quá khứ."
+    },
+    {
+      "id": 11,
+      "situation": "Bạn hỏi xem bạn của mình có bất kỳ sô cô la nào không.",
+      "question": "Did you have any chocolate?",
+      "answers": [
+        "No, I didn't.",
+        "Yes, I could.",
+        "No, I couldn't.",
+        "Yes, I did."
+      ],
+      "correct": "Yes, I did.",
+      "explanation": "Sử dụng 'Did...have' để hỏi về việc có thứ gì đó và 'Yes, I did' để trả lời."
+    },
+    {
+      "id": 12,
+      "situation": "Bạn không có kính mắt khi còn trẻ.",
+      "question": "Did you have glasses when you were young?",
+      "answers": [
+        "No, I didn't have any.",
+        "Yes, I could.",
+        "No, I couldn't see.",
+        "Yes, I did."
+      ],
+      "correct": "No, I didn't have any.",
+      "explanation": "Sử dụng 'didn't have' để diễn tả việc không có thứ gì trong quá khứ."
+    },
+    {
+      "id": 13,
+      "situation": "Bạn muốn nói rằng bạn có thể leo cây khi bạn năm tuổi.",
+      "question": "Could you climb trees at five years old?",
+      "answers": [
+        "No, I didn't.",
+        "Yes, I had.",
+        "Yes, I could.",
+        "No, I couldn't have."
+      ],
+      "correct": "Yes, I could.",
+      "explanation": "Sử dụng 'could + verb' để diễn tả khả năng trong quá khứ."
+    },
+    {
+      "id": 14,
+      "situation": "Bạn không có đủ nước trái cây cho bữa tiệc.",
+      "question": "Did you have enough juice for the party?",
+      "answers": [
+        "No, I didn't have enough.",
+        "Yes, I could make more.",
+        "No, I couldn't buy any.",
+        "Yes, I did."
+      ],
+      "correct": "No, I didn't have enough.",
+      "explanation": "Sử dụng 'didn't have' để diễn tả việc không có đủ thứ gì trong quá khứ."
+    },
+    {
+      "id": 15,
+      "situation": "Bạn muốn hỏi xem Jamie có mái tóc xoăn khi còn nhỏ không.",
+      "question": "Did Jamie have curly hair when he was a young boy?",
+      "answers": [
+        "Yes, he had.",
+        "No, he didn't have.",
+        "Yes, he did.",
+        "No, he could not."
+      ],
+      "correct": "No, he didn't have.",
+      "explanation": "Sử dụng 'Did...have' để hỏi về quá khứ và 'No, he didn't have' để trả lời."
+    }
+  ]
+}

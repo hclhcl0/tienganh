@@ -1,0 +1,991 @@
+{
+  "unit_id": 13,
+  "unit_title": "Must - Mustn't - Have to - Shall - May",
+  "emoji": "📝",
+  "color": "from-violet-400 to-purple-600",
+  "vocabulary": [
+    {
+      "word": "must",
+      "meaning": "phải (nghĩa vụ, cần thiết)",
+      "phonetic": "/mʌst/",
+      "pronunciation_guide": "mớt"
+    },
+    {
+      "word": "mustn't",
+      "meaning": "không được phép (cấm)",
+      "phonetic": "/ˈmʌsnt/",
+      "pronunciation_guide": "mớt-sừn"
+    },
+    {
+      "word": "have to",
+      "meaning": "phải (bắt buộc)",
+      "phonetic": "/ˈhæv tuː/",
+      "pronunciation_guide": "hép-tu"
+    },
+    {
+      "word": "don't have to",
+      "meaning": "không cần phải",
+      "phonetic": "/dəʊnt ˈhæv tuː/",
+      "pronunciation_guide": "đôn-hép-tu"
+    },
+    {
+      "word": "shall",
+      "meaning": "nên, sẽ (đề nghị, gợi ý)",
+      "phonetic": "/ʃæl/",
+      "pronunciation_guide": "shồl"
+    },
+    {
+      "word": "may",
+      "meaning": "có thể (xin phép, cho phép)",
+      "phonetic": "/meɪ/",
+      "pronunciation_guide": "mây"
+    },
+    {
+      "word": "obligation",
+      "meaning": "nghĩa vụ, bổn phận",
+      "phonetic": "/ˌɒblɪˈɡeɪʃn/",
+      "pronunciation_guide": "o-bli-gây-sừn"
+    },
+    {
+      "word": "necessity",
+      "meaning": "sự cần thiết",
+      "phonetic": "/nɪˈsesəti/",
+      "pronunciation_guide": "ni-se-sơ-ti"
+    },
+    {
+      "word": "prohibition",
+      "meaning": "sự cấm đoán",
+      "phonetic": "/ˌprəʊɪˈbɪʃn/",
+      "pronunciation_guide": "prô-i-bi-sừn"
+    },
+    {
+      "word": "permission",
+      "meaning": "sự cho phép",
+      "phonetic": "/pəˈmɪʃn/",
+      "pronunciation_guide": "pơ-mi-sừn"
+    },
+    {
+      "word": "park",
+      "meaning": "đậu xe",
+      "phonetic": "/pɑːk/",
+      "pronunciation_guide": "pa-kh"
+    },
+    {
+      "word": "path",
+      "meaning": "lối đi, đường mòn",
+      "phonetic": "/pɑːθ/",
+      "pronunciation_guide": "pa-th"
+    },
+    {
+      "word": "drive slowly",
+      "meaning": "lái xe chậm",
+      "phonetic": "/draɪv ˈsləʊli/",
+      "pronunciation_guide": "đraiv sờ-lâu-li"
+    },
+    {
+      "word": "swim in the pond",
+      "meaning": "bơi trong ao",
+      "phonetic": "/swɪm ɪn ðə pɒnd/",
+      "pronunciation_guide": "swim in đờ pond"
+    },
+    {
+      "word": "keep off the grass",
+      "meaning": "không giẫm lên cỏ",
+      "phonetic": "/kiːp ɒf ðə ɡrɑːs/",
+      "pronunciation_guide": "kíp of đờ gra-s"
+    },
+    {
+      "word": "throw rubbish",
+      "meaning": "vứt rác",
+      "phonetic": "/θrəʊ ˈrʌbɪʃ/",
+      "pronunciation_guide": "throu ra-bít-sh"
+    },
+    {
+      "word": "tidy",
+      "meaning": "dọn dẹp gọn gàng",
+      "phonetic": "/ˈtaɪdi/",
+      "pronunciation_guide": "tai-đi"
+    },
+    {
+      "word": "be polite",
+      "meaning": "lịch sự",
+      "phonetic": "/biː pəˈlaɪt/",
+      "pronunciation_guide": "bi pơ-lai-t"
+    },
+    {
+      "word": "do homework",
+      "meaning": "làm bài tập về nhà",
+      "phonetic": "/duː ˈhəʊmwɜːk/",
+      "pronunciation_guide": "đu hô-mờ-wợc"
+    },
+    {
+      "word": "eat in class",
+      "meaning": "ăn trong lớp",
+      "phonetic": "/iːt ɪn klɑːs/",
+      "pronunciation_guide": "ít in cla-s"
+    },
+    {
+      "word": "listen to parents",
+      "meaning": "nghe lời cha mẹ",
+      "phonetic": "/ˈlɪsn tuː ˈpeərənts/",
+      "pronunciation_guide": "li-sừn tu pe-rừn-ts"
+    },
+    {
+      "word": "feed the cat",
+      "meaning": "cho mèo ăn",
+      "phonetic": "/fiːd ðə kæt/",
+      "pronunciation_guide": "phít đờ kæt"
+    },
+    {
+      "word": "brush your teeth",
+      "meaning": "đánh răng",
+      "phonetic": "/brʌʃ jɔː tiːθ/",
+      "pronunciation_guide": "brớt-sh your tít"
+    },
+    {
+      "word": "help with housework",
+      "meaning": "giúp việc nhà",
+      "phonetic": "/help wɪð ˈhaʊswɜːk/",
+      "pronunciation_guide": "hép wit hao-swợc"
+    },
+    {
+      "word": "wear a uniform",
+      "meaning": "mặc đồng phục",
+      "phonetic": "/weər ə ˈjuːnɪfɔːm/",
+      "pronunciation_guide": "we-rờ ơ yu-ni-phom"
+    },
+    {
+      "word": "travel",
+      "meaning": "đi du lịch",
+      "phonetic": "/ˈtrævl/",
+      "pronunciation_guide": "tra-vồl"
+    },
+    {
+      "word": "hot",
+      "meaning": "nóng",
+      "phonetic": "/hɒt/",
+      "pronunciation_guide": "hot"
+    },
+    {
+      "word": "sandwich",
+      "meaning": "bánh sandwich",
+      "phonetic": "/ˈsænwɪtʃ/",
+      "pronunciation_guide": "san-wit-ch"
+    },
+    {
+      "word": "orange juice",
+      "meaning": "nước cam",
+      "phonetic": "/ˈɒrɪndʒ dʒuːs/",
+      "pronunciation_guide": "o-rìn-dj ju-s"
+    },
+    {
+      "word": "call",
+      "meaning": "gọi điện",
+      "phonetic": "/kɔːl/",
+      "pronunciation_guide": "kòl"
+    },
+    {
+      "word": "window",
+      "meaning": "cửa sổ",
+      "phonetic": "/ˈwɪndəʊ/",
+      "pronunciation_guide": "win-đâu"
+    },
+    {
+      "word": "tummy hurts",
+      "meaning": "đau bụng",
+      "phonetic": "/ˈtʌmi hɜːts/",
+      "pronunciation_guide": "tăm-mi hơ-ts"
+    },
+    {
+      "word": "manners",
+      "meaning": "cách cư xử",
+      "phonetic": "/ˈmænəz/",
+      "pronunciation_guide": "me-nờ-z"
+    },
+    {
+      "word": "delicious",
+      "meaning": "ngon",
+      "phonetic": "/dɪˈlɪʃəs/",
+      "pronunciation_guide": "đi-li-sờs"
+    },
+    {
+      "word": "dessert",
+      "meaning": "món tráng miệng",
+      "phonetic": "/dɪˈzɜːt/",
+      "pronunciation_guide": "đi-zớt"
+    },
+    {
+      "word": "ill",
+      "meaning": "ốm, bệnh",
+      "phonetic": "/ɪl/",
+      "pronunciation_guide": "il"
+    }
+  ],
+  "grammar": {
+    "structure": "1. Must / Mustn't (nghĩa vụ / cấm đoán)\n   - Dùng Must + động từ nguyên thể để nói về nghĩa vụ hoặc sự cần thiết.\n   - Dùng Mustn't + động từ nguyên thể để nói về điều cấm đoán (không được phép).\n2. Have to / Don't have to (sự cần thiết / không cần thiết)\n   - Thể khẳng định:\n     - I / You / We / They + have to + động từ nguyên thể\n     - He / She / It + has to + động từ nguyên thể\n   - Thể phủ định (không cần thiết):\n     - I / You / We / They + don't have to + động từ nguyên thể\n     - He / She / It + doesn't have to + động từ nguyên thể\n   - Thể nghi vấn (hỏi về nghĩa vụ):\n     - Do I / you / we / they + have to + động từ nguyên thể?\n     - Does he / she / it + have to + động từ nguyên thể?\n3. Shall (đề nghị / gợi ý)\n   - Dùng Shall I ...? để đề nghị làm gì đó cho người khác hoặc đưa ra gợi ý.\n4. May (xin phép)\n   - Dùng May I ...? để lịch sự xin phép làm gì đó.\n   - Trả lời: Yes, you may. / No, you may not.",
+    "examples": [
+      "You must do your homework every day.",
+      "You mustn't eat in class.",
+      "I have to wear a uniform at school.",
+      "You don't have to come to the party with me.",
+      "Does she have to go?",
+      "Shall I make you a cup of tea?",
+      "May I open the door?",
+      "Yes, you may.",
+      "No, you may not."
+    ]
+  },
+  "listening_passages": [
+    {
+      "id": 1,
+      "title": "A Fun Day at Green Park",
+      "emoji": "🌳",
+      "color": "from-emerald-400 to-teal-600",
+      "sentences": [
+        "Lily and Tom are going to Green Park today.",
+        "They love playing there.",
+        "Their mum gave them some rules for the park.",
+        "First, they must walk on the paths.",
+        "They mustn't walk on the grass.",
+        "It's important to protect the flowers.",
+        "They must throw their rubbish in the bin.",
+        "They mustn't swim in the pond.",
+        "\"You must be careful near the water,\" Mum said.",
+        "Lily has to feed the ducks, but she doesn't have to feed the cat.",
+        "\"And you may play on the swings,\" Mum added.",
+        "They are going to have a great time!"
+      ],
+      "questions": [
+        {
+          "id": 1,
+          "type": "mc",
+          "question": "Where are Lily and Tom going today?",
+          "correct": "Green Park",
+          "options": [
+            "The cinema",
+            "Green Park",
+            "The zoo",
+            "The library"
+          ]
+        },
+        {
+          "id": 2,
+          "type": "tf",
+          "question": "Lily and Tom mustn't walk on the paths.",
+          "correct": "false",
+          "options": []
+        },
+        {
+          "id": 3,
+          "type": "mc",
+          "question": "What must they do with their rubbish?",
+          "correct": "Throw it in the bin",
+          "options": [
+            "Throw it on the grass",
+            "Keep it in their bag",
+            "Throw it in the bin",
+            "Give it to the ducks"
+          ]
+        },
+        {
+          "id": 4,
+          "type": "tf",
+          "question": "They are allowed to swim in the pond.",
+          "correct": "false",
+          "options": []
+        },
+        {
+          "id": 5,
+          "type": "mc",
+          "question": "What did Mum say about being near the water?",
+          "correct": "They must be careful",
+          "options": [
+            "They must jump in",
+            "They mustn't play",
+            "They must be careful",
+            "They can swim"
+          ]
+        },
+        {
+          "id": 6,
+          "type": "tf",
+          "question": "Lily has to feed the cat.",
+          "correct": "false",
+          "options": []
+        },
+        {
+          "id": 7,
+          "type": "mc",
+          "question": "Who gave them the rules for the park?",
+          "correct": "Their mum",
+          "options": [
+            "Their dad",
+            "Their teacher",
+            "Their mum",
+            "A park ranger"
+          ]
+        },
+        {
+          "id": 8,
+          "type": "tf",
+          "question": "They are going to hate the park.",
+          "correct": "false",
+          "options": []
+        },
+        {
+          "id": 9,
+          "type": "mc",
+          "question": "What must they NOT do to the grass?",
+          "correct": "Walk on it",
+          "options": [
+            "Walk on it",
+            "Keep off it",
+            "Sit on it",
+            "Plant on it"
+          ]
+        },
+        {
+          "id": 10,
+          "type": "tf",
+          "question": "May they play on the swings?",
+          "correct": "true",
+          "options": []
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "Morning Chores",
+      "emoji": "⏰",
+      "color": "from-sky-400 to-blue-600",
+      "sentences": [
+        "It’s Saturday morning, and Jack has a lot to do.",
+        "He doesn’t have to go to school today, which is nice.",
+        "First, he must brush his teeth after breakfast.",
+        "Then, he has to tidy his room.",
+        "His mum says, \"You must not leave your toys on the floor.\"",
+        "Jack also has to help his dad wash the car.",
+        "His little sister, Mia, wants to play.",
+        "\"Shall I help you with your chores, Jack?\" Mia asked.",
+        "\"That's very kind, Mia,\" Jack replied.",
+        "\"But you don't have to help. You may play with your dolls.\"",
+        "Jack must finish his homework before lunch.",
+        "He is going to have a very busy morning!"
+      ],
+      "questions": [
+        {
+          "id": 1,
+          "type": "mc",
+          "question": "What day is it?",
+          "correct": "Saturday",
+          "options": [
+            "Friday",
+            "Saturday",
+            "Sunday",
+            "Monday"
+          ]
+        },
+        {
+          "id": 2,
+          "type": "tf",
+          "question": "Jack has to go to school today.",
+          "correct": "false",
+          "options": []
+        },
+        {
+          "id": 3,
+          "type": "mc",
+          "question": "What must Jack do first after breakfast?",
+          "correct": "Brush his teeth",
+          "options": [
+            "Tidy his room",
+            "Wash the car",
+            "Brush his teeth",
+            "Play with Mia"
+          ]
+        },
+        {
+          "id": 4,
+          "type": "tf",
+          "question": "Jack can leave his toys on the floor.",
+          "correct": "false",
+          "options": []
+        },
+        {
+          "id": 5,
+          "type": "mc",
+          "question": "Who does Jack have to help wash the car?",
+          "correct": "His dad",
+          "options": [
+            "His mum",
+            "His dad",
+            "His sister",
+            "His friend"
+          ]
+        },
+        {
+          "id": 6,
+          "type": "tf",
+          "question": "Mia has to help Jack with his chores.",
+          "correct": "false",
+          "options": []
+        },
+        {
+          "id": 7,
+          "type": "mc",
+          "question": "What does Mia want to play with?",
+          "correct": "Her dolls",
+          "options": [
+            "The car",
+            "Jack's toys",
+            "Her dolls",
+            "Her brother"
+          ]
+        },
+        {
+          "id": 8,
+          "type": "tf",
+          "question": "Jack must finish his homework after lunch.",
+          "correct": "false",
+          "options": []
+        },
+        {
+          "id": 9,
+          "type": "mc",
+          "question": "What did Mia offer to do?",
+          "correct": "Help with chores",
+          "options": [
+            "Play with Jack",
+            "Wash the car",
+            "Help with chores",
+            "Brush his teeth"
+          ]
+        },
+        {
+          "id": 10,
+          "type": "tf",
+          "question": "Jack is going to have a relaxed morning.",
+          "correct": "false",
+          "options": []
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "Cinema Night",
+      "emoji": "🎬",
+      "color": "from-pink-500 to-rose-600",
+      "sentences": [
+        "It's Friday evening, and Leo wants to go to the cinema.",
+        "His friend, Sam, called him.",
+        "\"Shall I buy the tickets, Leo?\" Sam asked.",
+        "\"Yes, please, Sam,\" Leo replied. \"You must buy them online.\"",
+        "Leo has to ask his mum for permission to go.",
+        "\"May I go to the cinema tonight, Mum?\" Leo asked politely.",
+        "\"You may go, but you must be home by 9 o'clock,\" she said.",
+        "\"And you mustn't eat too many sweets there!\"",
+        "Leo doesn't have to do his homework tonight.",
+        "He already finished it this afternoon.",
+        "He has to take his jacket because it might be cold outside later.",
+        "He is very excited for the movie!"
+      ],
+      "questions": [
+        {
+          "id": 1,
+          "type": "mc",
+          "question": "What day is it?",
+          "correct": "Friday",
+          "options": [
+            "Saturday",
+            "Sunday",
+            "Friday",
+            "Thursday"
+          ]
+        },
+        {
+          "id": 2,
+          "type": "tf",
+          "question": "Sam offered to buy the tickets for Leo.",
+          "correct": "true",
+          "options": []
+        },
+        {
+          "id": 3,
+          "type": "mc",
+          "question": "What must Sam do to buy the tickets?",
+          "correct": "Buy them online",
+          "options": [
+            "Buy them at the cinema",
+            "Buy them online",
+            "Ask Leo's mum",
+            "Not buy them"
+          ]
+        },
+        {
+          "id": 4,
+          "type": "tf",
+          "question": "Leo doesn't need to ask his mum for permission.",
+          "correct": "false",
+          "options": []
+        },
+        {
+          "id": 5,
+          "type": "mc",
+          "question": "What time must Leo be home?",
+          "correct": "9 o'clock",
+          "options": [
+            "8 o'clock",
+            "9 o'clock",
+            "10 o'clock",
+            "After the movie"
+          ]
+        },
+        {
+          "id": 6,
+          "type": "tf",
+          "question": "Leo's mum said he could eat many sweets.",
+          "correct": "false",
+          "options": []
+        },
+        {
+          "id": 7,
+          "type": "mc",
+          "question": "Does Leo have to do his homework tonight?",
+          "correct": "No, he doesn't",
+          "options": [
+            "Yes, he does",
+            "No, he doesn't",
+            "Only a little",
+            "He will do it tomorrow"
+          ]
+        },
+        {
+          "id": 8,
+          "type": "tf",
+          "question": "Leo must take his jacket because it might be hot.",
+          "correct": "false",
+          "options": []
+        },
+        {
+          "id": 9,
+          "type": "mc",
+          "question": "Why is Leo excited?",
+          "correct": "For the movie",
+          "options": [
+            "For his homework",
+            "For the movie",
+            "To eat sweets",
+            "To buy tickets"
+          ]
+        },
+        {
+          "id": 10,
+          "type": "tf",
+          "question": "Leo asked his mum politely.",
+          "correct": "true",
+          "options": []
+        }
+      ]
+    }
+  ],
+  "scramble_sentences": [
+    {
+      "id": 1,
+      "words": [
+        "You",
+        "must",
+        "listen",
+        "to",
+        "your",
+        "teacher",
+        "."
+      ],
+      "hint": "Bạn phải nghe lời giáo viên của mình."
+    },
+    {
+      "id": 2,
+      "words": [
+        "We",
+        "mustn't",
+        "talk",
+        "in",
+        "the",
+        "library",
+        "."
+      ],
+      "hint": "Chúng ta không được nói chuyện trong thư viện."
+    },
+    {
+      "id": 3,
+      "words": [
+        "She",
+        "has",
+        "to",
+        "wear",
+        "a",
+        "uniform",
+        "."
+      ],
+      "hint": "Cô ấy phải mặc đồng phục."
+    },
+    {
+      "id": 4,
+      "words": [
+        "I",
+        "don't",
+        "have",
+        "to",
+        "cook",
+        "tonight",
+        "."
+      ],
+      "hint": "Tôi không cần nấu ăn tối nay."
+    },
+    {
+      "id": 5,
+      "words": [
+        "Shall",
+        "I",
+        "help",
+        "you",
+        "with",
+        "your",
+        "bag",
+        "?"
+      ],
+      "hint": "Tôi giúp bạn xách túi nhé?"
+    },
+    {
+      "id": 6,
+      "words": [
+        "May",
+        "I",
+        "open",
+        "the",
+        "window",
+        ",",
+        "please",
+        "?"
+      ],
+      "hint": "Xin phép tôi mở cửa sổ nhé?"
+    },
+    {
+      "id": 7,
+      "words": [
+        "He",
+        "must",
+        "brush",
+        "his",
+        "teeth",
+        "every",
+        "morning",
+        "."
+      ],
+      "hint": "Anh ấy phải đánh răng mỗi sáng."
+    },
+    {
+      "id": 8,
+      "words": [
+        "They",
+        "mustn't",
+        "play",
+        "football",
+        "in",
+        "the",
+        "house",
+        "."
+      ],
+      "hint": "Họ không được chơi bóng đá trong nhà."
+    },
+    {
+      "id": 9,
+      "words": [
+        "Do",
+        "we",
+        "have",
+        "to",
+        "clean",
+        "the",
+        "room",
+        "?"
+      ],
+      "hint": "Chúng ta có phải dọn phòng không?"
+    },
+    {
+      "id": 10,
+      "words": [
+        "She",
+        "doesn't",
+        "have",
+        "to",
+        "work",
+        "on",
+        "Sundays",
+        "."
+      ],
+      "hint": "Cô ấy không cần làm việc vào Chủ Nhật."
+    },
+    {
+      "id": 11,
+      "words": [
+        "May",
+        "I",
+        "sit",
+        "here",
+        "?"
+      ],
+      "hint": "Tôi ngồi đây được không?"
+    },
+    {
+      "id": 12,
+      "words": [
+        "Shall",
+        "we",
+        "go",
+        "to",
+        "the",
+        "park",
+        "?"
+      ],
+      "hint": "Chúng ta đi công viên nhé?"
+    },
+    {
+      "id": 13,
+      "words": [
+        "You",
+        "must",
+        "be",
+        "quiet",
+        "in",
+        "the",
+        "hospital",
+        "."
+      ],
+      "hint": "Bạn phải giữ im lặng trong bệnh viện."
+    },
+    {
+      "id": 14,
+      "words": [
+        "He",
+        "mustn't",
+        "feed",
+        "the",
+        "wild",
+        "animals",
+        "."
+      ],
+      "hint": "Anh ấy không được cho động vật hoang dã ăn."
+    },
+    {
+      "id": 15,
+      "words": [
+        "I",
+        "have",
+        "to",
+        "finish",
+        "my",
+        "report",
+        "today",
+        "."
+      ],
+      "hint": "Tôi phải hoàn thành báo cáo của mình hôm nay."
+    }
+  ],
+  "qa_questions": [
+    {
+      "id": 1,
+      "situation": "Bạn đang ở thư viện và mọi người đang học bài.",
+      "question": "What must you do in the library?",
+      "answers": [
+        "I must be quiet.",
+        "I must talk loudly.",
+        "I must eat a snack.",
+        "I must run around."
+      ],
+      "correct": "I must be quiet.",
+      "explanation": "Trong thư viện, bạn phải giữ im lặng để không làm phiền người khác. \"Must be quiet\" thể hiện nghĩa vụ."
+    },
+    {
+      "id": 2,
+      "situation": "Bạn muốn hỏi mẹ xem bạn có được xem TV không.",
+      "question": "How do you ask your mum for permission to watch TV?",
+      "answers": [
+        "I must watch TV.",
+        "May I watch TV, Mum?",
+        "I have to watch TV.",
+        "Shall I watch TV?"
+      ],
+      "correct": "May I watch TV, Mum?",
+      "explanation": "\"May I...?\" dùng để xin phép một cách lịch sự."
+    },
+    {
+      "id": 3,
+      "situation": "Ở trường học của bạn, mọi người có thể mặc bất cứ thứ gì họ muốn.",
+      "question": "Do you have to wear a uniform at your school?",
+      "answers": [
+        "Yes, I have to.",
+        "No, I don't have to.",
+        "Yes, I must.",
+        "No, I mustn't."
+      ],
+      "correct": "No, I don't have to.",
+      "explanation": "\"Don't have to\" diễn tả sự không cần thiết, không bắt buộc."
+    },
+    {
+      "id": 4,
+      "situation": "Bạn thấy bạn của mình đang xách một cái túi nặng.",
+      "question": "You see your friend carrying a heavy bag. What do you say?",
+      "answers": [
+        "You must carry that.",
+        "Shall I help you?",
+        "You don't have to carry it.",
+        "May I carry your bag?"
+      ],
+      "correct": "Shall I help you?",
+      "explanation": "\"Shall I...?\" dùng để đề nghị giúp đỡ."
+    },
+    {
+      "id": 5,
+      "situation": "Bạn biết rằng bạn của bạn bị ốm và phải nghỉ học.",
+      "question": "Your friend is ill today. What must he do?",
+      "answers": [
+        "He must go to school.",
+        "He must play outside.",
+        "He must stay in bed.",
+        "He mustn't rest."
+      ],
+      "correct": "He must stay in bed.",
+      "explanation": "\"Must stay in bed\" thể hiện sự cần thiết, nghĩa vụ phải làm khi bị ốm."
+    },
+    {
+      "id": 6,
+      "situation": "Có một biển báo \"NO SWIMMING\" ở hồ.",
+      "question": "Can you swim in this lake?",
+      "answers": [
+        "Yes, I can.",
+        "No, I must swim.",
+        "No, I mustn't swim.",
+        "Yes, I may."
+      ],
+      "correct": "No, I mustn't swim.",
+      "explanation": "\"Mustn't swim\" thể hiện sự cấm đoán, không được phép."
+    },
+    {
+      "id": 7,
+      "situation": "Bạn cần hoàn thành bài tập về nhà trước khi đi ngủ.",
+      "question": "What do you have to do before you go to bed?",
+      "answers": [
+        "I don't have to do homework.",
+        "I have to do my homework.",
+        "I must play games.",
+        "I may go to sleep."
+      ],
+      "correct": "I have to do my homework.",
+      "explanation": "\"Have to do homework\" thể hiện nghĩa vụ cần hoàn thành."
+    },
+    {
+      "id": 8,
+      "situation": "Bạn muốn đề nghị đến nhà bạn của mình để chơi.",
+      "question": "You want to offer to come to your friend's house to play. What do you say?",
+      "answers": [
+        "I must come to your house.",
+        "Shall I come to your house?",
+        "I have to come to your house.",
+        "May I come to your house?"
+      ],
+      "correct": "Shall I come to your house?",
+      "explanation": "\"Shall I...?\" dùng để đưa ra lời đề nghị hoặc hỏi ý kiến."
+    },
+    {
+      "id": 9,
+      "situation": "Mẹ bạn bảo bạn phải ăn hết rau.",
+      "question": "Your mum says, \"You must eat all your vegetables!\" What does it mean?",
+      "answers": [
+        "You don't have to eat them.",
+        "You can eat them if you want.",
+        "It's an obligation to eat them.",
+        "You may not eat them."
+      ],
+      "correct": "It's an obligation to eat them.",
+      "explanation": "\"Must\" thể hiện một nghĩa vụ hoặc sự bắt buộc."
+    },
+    {
+      "id": 10,
+      "situation": "Bạn không cần phải thức dậy sớm vào cuối tuần.",
+      "question": "Do you have to get up early on weekends?",
+      "answers": [
+        "Yes, I have to.",
+        "No, I don't have to.",
+        "Yes, I must.",
+        "No, I mustn't."
+      ],
+      "correct": "No, I don't have to.",
+      "explanation": "\"Don't have to\" diễn tả sự không cần thiết."
+    },
+    {
+      "id": 11,
+      "situation": "Có một quy tắc là không được dùng điện thoại trong giờ học.",
+      "question": "What mustn't you do during class?",
+      "answers": [
+        "I must use my phone.",
+        "I must be quiet.",
+        "I mustn't use my phone.",
+        "I may use my phone."
+      ],
+      "correct": "I mustn't use my phone.",
+      "explanation": "\"Mustn't\" thể hiện một lệnh cấm."
+    },
+    {
+      "id": 12,
+      "situation": "Bạn muốn hỏi liệu bạn có thể sử dụng máy tính của bạn bè mình không.",
+      "question": "How do you ask to use your friend's computer?",
+      "answers": [
+        "I must use your computer.",
+        "Shall I use your computer?",
+        "May I use your computer?",
+        "I have to use your computer."
+      ],
+      "correct": "May I use your computer?",
+      "explanation": "\"May I...?\" được dùng để xin phép."
+    },
+    {
+      "id": 13,
+      "situation": "Bạn cần giúp đỡ bố mẹ làm việc nhà.",
+      "question": "What do you have to do to help your parents at home?",
+      "answers": [
+        "I don't have to help.",
+        "I have to help with housework.",
+        "I mustn't help.",
+        "I may help."
+      ],
+      "correct": "I have to help with housework.",
+      "explanation": "\"Have to help\" thể hiện nghĩa vụ cần làm."
+    },
+    {
+      "id": 14,
+      "situation": "Bạn và bạn bè của bạn đang lên kế hoạch cho một buổi tối xem phim.",
+      "question": "Shall I bring the popcorn for our movie night?",
+      "answers": [
+        "Yes, you must.",
+        "No, you don't have to.",
+        "Yes, please, that would be great!",
+        "No, you mustn't."
+      ],
+      "correct": "Yes, please, that would be great!",
+      "explanation": "\"Shall I...?\" là một lời đề nghị, \"Yes, please, that would be great!\" là một cách chấp nhận lịch sự."
+    },
+    {
+      "id": 15,
+      "situation": "Bạn đang vội và cần đi taxi.",
+      "question": "You are in a hurry. Shall I call a taxi for you?",
+      "answers": [
+        "No, you mustn't.",
+        "Yes, please!",
+        "No, you don't have to.",
+        "You must call a taxi."
+      ],
+      "correct": "Yes, please!",
+      "explanation": "\"Yes, please!\" là cách lịch sự để chấp nhận một lời đề nghị."
+    }
+  ]
+}

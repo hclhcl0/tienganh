@@ -1,0 +1,933 @@
+{
+  "unit_id": 6,
+  "unit_title": "Present Simple",
+  "emoji": "⏰",
+  "color": "from-emerald-400 to-teal-600",
+  "vocabulary": [
+    {
+      "word": "work",
+      "meaning": "làm việc",
+      "phonetic": "/wɜːk/",
+      "pronunciation_guide": "quơ-k"
+    },
+    {
+      "word": "feed",
+      "meaning": "cho ăn",
+      "phonetic": "/fiːd/",
+      "pronunciation_guide": "phi-đ"
+    },
+    {
+      "word": "water",
+      "meaning": "tưới nước",
+      "phonetic": "/ˈwɔːtər/",
+      "pronunciation_guide": "wo-tờ"
+    },
+    {
+      "word": "sing",
+      "meaning": "hát",
+      "phonetic": "/sɪŋ/",
+      "pronunciation_guide": "sing"
+    },
+    {
+      "word": "wash",
+      "meaning": "rửa, giặt",
+      "phonetic": "/wɒʃ/",
+      "pronunciation_guide": "wo-sh"
+    },
+    {
+      "word": "play",
+      "meaning": "chơi",
+      "phonetic": "/pleɪ/",
+      "pronunciation_guide": "plây"
+    },
+    {
+      "word": "like",
+      "meaning": "thích",
+      "phonetic": "/laɪk/",
+      "pronunciation_guide": "lai-k"
+    },
+    {
+      "word": "love",
+      "meaning": "yêu thích",
+      "phonetic": "/lʌv/",
+      "pronunciation_guide": "lớp"
+    },
+    {
+      "word": "hate",
+      "meaning": "ghét",
+      "phonetic": "/heɪt/",
+      "pronunciation_guide": "hêt"
+    },
+    {
+      "word": "wear",
+      "meaning": "mặc, đội",
+      "phonetic": "/weər/",
+      "pronunciation_guide": "we-ờ"
+    },
+    {
+      "word": "drink",
+      "meaning": "uống",
+      "phonetic": "/drɪŋk/",
+      "pronunciation_guide": "đrinh-k"
+    },
+    {
+      "word": "help",
+      "meaning": "giúp đỡ",
+      "phonetic": "/help/",
+      "pronunciation_guide": "help"
+    },
+    {
+      "word": "live",
+      "meaning": "sống",
+      "phonetic": "/lɪv/",
+      "pronunciation_guide": "liv"
+    },
+    {
+      "word": "watch",
+      "meaning": "xem",
+      "phonetic": "/wɒtʃ/",
+      "pronunciation_guide": "wo-tch"
+    },
+    {
+      "word": "always",
+      "meaning": "luôn luôn",
+      "phonetic": "/ˈɔːlweɪz/",
+      "pronunciation_guide": "o-uâyz"
+    },
+    {
+      "word": "usually",
+      "meaning": "thường xuyên",
+      "phonetic": "/ˈjuːʒuəli/",
+      "pronunciation_guide": "iu-zhu-ờ-li"
+    },
+    {
+      "word": "often",
+      "meaning": "thường",
+      "phonetic": "/ˈɒf(ə)n/",
+      "pronunciation_guide": "of-fần"
+    },
+    {
+      "word": "sometimes",
+      "meaning": "đôi khi",
+      "phonetic": "/ˈsʌmtaɪmz/",
+      "pronunciation_guide": "săm-tai-mz"
+    },
+    {
+      "word": "never",
+      "meaning": "không bao giờ",
+      "phonetic": "/ˈnevər/",
+      "pronunciation_guide": "ne-vờ"
+    },
+    {
+      "word": "get up",
+      "meaning": "thức dậy",
+      "phonetic": "/ɡet ʌp/",
+      "pronunciation_guide": "ghét ắp"
+    },
+    {
+      "word": "brush",
+      "meaning": "đánh răng",
+      "phonetic": "/brʌʃ/",
+      "pronunciation_guide": "brăsh"
+    },
+    {
+      "word": "read",
+      "meaning": "đọc",
+      "phonetic": "/riːd/",
+      "pronunciation_guide": "ri-đ"
+    },
+    {
+      "word": "cook",
+      "meaning": "nấu ăn",
+      "phonetic": "/kʊk/",
+      "pronunciation_guide": "cúc"
+    },
+    {
+      "word": "clean",
+      "meaning": "dọn dẹp",
+      "phonetic": "/kliːn/",
+      "pronunciation_guide": "klin"
+    }
+  ],
+  "grammar": {
+    "structure": "1. Cấu trúc khẳng định:\n   - S + V (dạng nguyên thể)\n   - S (he/she/it) + V-s/es\n2. Cấu trúc phủ định:\n   - S + do not (don't) + V\n   - S (he/she/it) + does not (doesn't) + V\n3. Cấu trúc nghi vấn:\n   - Do + S + V?\n   - Does + S (he/she/it) + V?\n4. Câu trả lời ngắn:\n   - Yes, I/we/you/they do. / No, I/we/you/they don't.\n   - Yes, he/she/it does. / No, he/she/it doesn't.\n5. Cách dùng:\n   - Diễn tả hành động lặp đi lặp lại, thói quen, hoặc hành động thường xuyên xảy ra (routines and repeated actions).\n   - Diễn tả sự thật hiển nhiên, chân lý, quy luật tự nhiên.\n   - Diễn tả hành động kéo dài (permanent actions).\n6. Trạng từ tần suất (Adverbs of frequency):\n   - always, usually, often, sometimes, rarely/seldom, never.\n   - Vị trí: Đứng trước động từ chính, sau động từ 'to be'.\n7. Các cụm từ chỉ thời gian:\n   - once a week, twice a week, every day, every morning, every year, on Mondays, at noon, in the evening, etc.",
+    "examples": [
+      "I work every day.",
+      "He works on Mondays.",
+      "She does not work on Sundays.",
+      "They don't like to cook.",
+      "Do you play football?",
+      "Does she sing well?",
+      "Yes, I do.",
+      "No, he doesn't.",
+      "She always comes early.",
+      "He is often late.",
+      "I get up at seven o'clock every morning.",
+      "The sun rises in the east."
+    ]
+  },
+  "listening_passages": [
+    {
+      "id": 1,
+      "title": "Max's Morning Routine",
+      "emoji": "☀️",
+      "color": "from-amber-400 to-orange-500",
+      "sentences": [
+        "Max always wakes up at 7:00 AM.",
+        "He usually brushes his teeth and washes his face.",
+        "Then, he goes to the kitchen.",
+        "His mum often cooks a big breakfast.",
+        "Max loves to eat eggs and toast.",
+        "He always drinks a glass of milk.",
+        "After breakfast, he helps his mum clean the table.",
+        "Sometimes, he waters the plants in the garden.",
+        "He never watches TV in the morning.",
+        "He usually gets dressed for school.",
+        "Max always leaves the house at 8:00 AM.",
+        "He usually walks to school with his friends.",
+        "They often talk and laugh on the way."
+      ],
+      "questions": [
+        {
+          "id": 1,
+          "type": "mc",
+          "question": "What time does Max usually wake up?",
+          "correct": "At 7:00 AM.",
+          "options": [
+            "At 6:00 AM.",
+            "At 7:00 AM.",
+            "At 8:00 AM.",
+            "At 9:00 AM."
+          ]
+        },
+        {
+          "id": 2,
+          "type": "tf",
+          "question": "Does Max always brush his teeth?",
+          "correct": "true",
+          "options": []
+        },
+        {
+          "id": 3,
+          "type": "mc",
+          "question": "What does Max's mum often cook for breakfast?",
+          "correct": "A big breakfast.",
+          "options": [
+            "A small breakfast.",
+            "A big breakfast.",
+            "Lunch.",
+            "Dinner."
+          ]
+        },
+        {
+          "id": 4,
+          "type": "tf",
+          "question": "Does Max hate eggs and toast?",
+          "correct": "false",
+          "options": []
+        },
+        {
+          "id": 5,
+          "type": "mc",
+          "question": "What does Max drink every morning?",
+          "correct": "A glass of milk.",
+          "options": [
+            "Tea.",
+            "Coffee.",
+            "A glass of milk.",
+            "Juice."
+          ]
+        },
+        {
+          "id": 6,
+          "type": "tf",
+          "question": "Does Max sometimes help his dad clean the table?",
+          "correct": "false",
+          "options": []
+        },
+        {
+          "id": 7,
+          "type": "mc",
+          "question": "Where does Max sometimes water the plants?",
+          "correct": "In the garden.",
+          "options": [
+            "In his room.",
+            "In the kitchen.",
+            "In the garden.",
+            "At school."
+          ]
+        },
+        {
+          "id": 8,
+          "type": "tf",
+          "question": "Does Max often watch TV in the morning?",
+          "correct": "false",
+          "options": []
+        },
+        {
+          "id": 9,
+          "type": "mc",
+          "question": "What time does Max usually leave the house?",
+          "correct": "At 8:00 AM.",
+          "options": [
+            "At 7:00 AM.",
+            "At 7:30 AM.",
+            "At 8:00 AM.",
+            "At 8:30 AM."
+          ]
+        },
+        {
+          "id": 10,
+          "type": "tf",
+          "question": "Do Max and his friends usually take a bus to school?",
+          "correct": "false",
+          "options": []
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "Weekend Fun with the Greens",
+      "emoji": "👨‍👩‍👧‍👦",
+      "color": "from-emerald-400 to-teal-600",
+      "sentences": [
+        "The Green family loves weekends.",
+        "On Saturdays, they often visit the park.",
+        "Mr. Green usually plays football with his son, Tom.",
+        "Mrs. Green sometimes reads a book under a big tree.",
+        "Their daughter, Lily, always plays with her doll.",
+        "They usually have a picnic lunch in the park.",
+        "Sometimes, they eat ice cream.",
+        "In the evening, they often watch a movie together at home.",
+        "On Sundays, they usually go to the beach.",
+        "Tom loves to swim in the sea.",
+        "Lily always collects seashells.",
+        "Mrs. Green never cooks on Sundays; they usually eat at a restaurant.",
+        "Mr. Green often takes photos of the family.",
+        "They always have a great time."
+      ],
+      "questions": [
+        {
+          "id": 1,
+          "type": "mc",
+          "question": "What does the Green family love?",
+          "correct": "Weekends.",
+          "options": [
+            "Weekdays.",
+            "Weekends.",
+            "Holidays.",
+            "School."
+          ]
+        },
+        {
+          "id": 2,
+          "type": "tf",
+          "question": "Do they visit the park on Sundays?",
+          "correct": "false",
+          "options": []
+        },
+        {
+          "id": 3,
+          "type": "mc",
+          "question": "Who usually plays football with Tom?",
+          "correct": "Mr. Green.",
+          "options": [
+            "Mrs. Green.",
+            "Lily.",
+            "Mr. Green.",
+            "Their friends."
+          ]
+        },
+        {
+          "id": 4,
+          "type": "tf",
+          "question": "Does Mrs. Green always read a book in the park?",
+          "correct": "false",
+          "options": []
+        },
+        {
+          "id": 5,
+          "type": "mc",
+          "question": "What does Lily always play with?",
+          "correct": "Her doll.",
+          "options": [
+            "A ball.",
+            "Her doll.",
+            "A kite.",
+            "A car."
+          ]
+        },
+        {
+          "id": 6,
+          "type": "tf",
+          "question": "Do they often eat ice cream for their picnic lunch?",
+          "correct": "false",
+          "options": []
+        },
+        {
+          "id": 7,
+          "type": "mc",
+          "question": "What do they often do in the evening on Saturdays?",
+          "correct": "Watch a movie.",
+          "options": [
+            "Play games.",
+            "Go to a restaurant.",
+            "Watch a movie.",
+            "Read books."
+          ]
+        },
+        {
+          "id": 8,
+          "type": "tf",
+          "question": "Does Mrs. Green usually cook on Sundays?",
+          "correct": "false",
+          "options": []
+        },
+        {
+          "id": 9,
+          "type": "mc",
+          "question": "What does Mr. Green often do?",
+          "correct": "Take photos.",
+          "options": [
+            "Read.",
+            "Swim.",
+            "Take photos.",
+            "Sleep."
+          ]
+        },
+        {
+          "id": 10,
+          "type": "tf",
+          "question": "Do they sometimes have a bad time?",
+          "correct": "false",
+          "options": []
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "Lily, the Little Artist",
+      "emoji": "🎨",
+      "color": "from-pink-500 to-rose-600",
+      "sentences": [
+        "Lily is a very creative girl.",
+        "She often draws beautiful pictures.",
+        "She has a special art notebook.",
+        "Every day after school, she usually sits at her desk and draws.",
+        "She loves to draw animals and flowers.",
+        "Her favourite animal to draw is a cat.",
+        "She often uses many colours.",
+        "Sometimes, her brother, Tom, watches her draw.",
+        "He usually says her drawings are great.",
+        "Lily rarely watches TV because she likes drawing more.",
+        "She never plays video games.",
+        "She wants to be a famous artist one day.",
+        "Her parents always encourage her."
+      ],
+      "questions": [
+        {
+          "id": 1,
+          "type": "mc",
+          "question": "What kind of girl is Lily?",
+          "correct": "Creative.",
+          "options": [
+            "Lazy.",
+            "Creative.",
+            "Boring.",
+            "Quiet."
+          ]
+        },
+        {
+          "id": 2,
+          "type": "tf",
+          "question": "Does Lily sometimes draw beautiful pictures?",
+          "correct": "true",
+          "options": []
+        },
+        {
+          "id": 3,
+          "type": "mc",
+          "question": "What does Lily usually do every day after school?",
+          "correct": "Sits at her desk and draws.",
+          "options": [
+            "Watches TV.",
+            "Plays video games.",
+            "Sits at her desk and draws.",
+            "Reads books."
+          ]
+        },
+        {
+          "id": 4,
+          "type": "tf",
+          "question": "Does Lily's favourite animal to draw a dog?",
+          "correct": "false",
+          "options": []
+        },
+        {
+          "id": 5,
+          "type": "mc",
+          "question": "Who sometimes watches Lily draw?",
+          "correct": "Her brother, Tom.",
+          "options": [
+            "Her mum.",
+            "Her dad.",
+            "Her brother, Tom.",
+            "Her sister."
+          ]
+        },
+        {
+          "id": 6,
+          "type": "tf",
+          "question": "Does Tom usually say her drawings are bad?",
+          "correct": "false",
+          "options": []
+        },
+        {
+          "id": 7,
+          "type": "mc",
+          "question": "What does Lily rarely do?",
+          "correct": "Watches TV.",
+          "options": [
+            "Draws.",
+            "Reads.",
+            "Watches TV.",
+            "Sings."
+          ]
+        },
+        {
+          "id": 8,
+          "type": "tf",
+          "question": "Does Lily often play video games?",
+          "correct": "false",
+          "options": []
+        },
+        {
+          "id": 9,
+          "type": "mc",
+          "question": "What does Lily want to be one day?",
+          "correct": "A famous artist.",
+          "options": [
+            "A doctor.",
+            "A teacher.",
+            "A famous artist.",
+            "A singer."
+          ]
+        },
+        {
+          "id": 10,
+          "type": "tf",
+          "question": "Do Lily's parents never encourage her?",
+          "correct": "false",
+          "options": []
+        }
+      ]
+    }
+  ],
+  "scramble_sentences": [
+    {
+      "id": 1,
+      "words": [
+        "My",
+        "cat",
+        "always",
+        "sleeps",
+        "on",
+        "the",
+        "sofa",
+        "."
+      ],
+      "hint": "Con mèo của tôi luôn luôn ngủ trên ghế sofa."
+    },
+    {
+      "id": 2,
+      "words": [
+        "She",
+        "usually",
+        "drinks",
+        "milk",
+        "in",
+        "the",
+        "morning",
+        "."
+      ],
+      "hint": "Cô ấy thường uống sữa vào buổi sáng."
+    },
+    {
+      "id": 3,
+      "words": [
+        "He",
+        "often",
+        "plays",
+        "football",
+        "with",
+        "his",
+        "friends",
+        "."
+      ],
+      "hint": "Cậu ấy thường chơi bóng đá với bạn bè."
+    },
+    {
+      "id": 4,
+      "words": [
+        "We",
+        "sometimes",
+        "visit",
+        "our",
+        "grandparents",
+        "on",
+        "Sundays",
+        "."
+      ],
+      "hint": "Chúng tôi đôi khi thăm ông bà vào Chủ Nhật."
+    },
+    {
+      "id": 5,
+      "words": [
+        "They",
+        "never",
+        "eat",
+        "fast",
+        "food",
+        "."
+      ],
+      "hint": "Họ không bao giờ ăn đồ ăn nhanh."
+    },
+    {
+      "id": 6,
+      "words": [
+        "Does",
+        "she",
+        "live",
+        "in",
+        "a",
+        "big",
+        "house",
+        "?"
+      ],
+      "hint": "Cô ấy có sống trong một ngôi nhà lớn không?"
+    },
+    {
+      "id": 7,
+      "words": [
+        "I",
+        "do",
+        "not",
+        "like",
+        "to",
+        "cook",
+        "dinner",
+        "."
+      ],
+      "hint": "Tôi không thích nấu bữa tối."
+    },
+    {
+      "id": 8,
+      "words": [
+        "He",
+        "washes",
+        "his",
+        "car",
+        "every",
+        "Saturday",
+        "."
+      ],
+      "hint": "Anh ấy rửa xe vào mỗi thứ Bảy."
+    },
+    {
+      "id": 9,
+      "words": [
+        "The",
+        "sun",
+        "always",
+        "shines",
+        "brightly",
+        "in",
+        "summer",
+        "."
+      ],
+      "hint": "Mặt trời luôn chiếu sáng rực rỡ vào mùa hè."
+    },
+    {
+      "id": 10,
+      "words": [
+        "She",
+        "helps",
+        "her",
+        "mum",
+        "clean",
+        "the",
+        "house",
+        "."
+      ],
+      "hint": "Cô ấy giúp mẹ dọn dẹp nhà cửa."
+    },
+    {
+      "id": 11,
+      "words": [
+        "Do",
+        "you",
+        "read",
+        "books",
+        "every",
+        "night",
+        "?"
+      ],
+      "hint": "Bạn có đọc sách mỗi tối không?"
+    },
+    {
+      "id": 12,
+      "words": [
+        "My",
+        "brother",
+        "often",
+        "watches",
+        "TV",
+        "in",
+        "the",
+        "evening",
+        "."
+      ],
+      "hint": "Anh trai tôi thường xem TV vào buổi tối."
+    },
+    {
+      "id": 13,
+      "words": [
+        "They",
+        "do",
+        "not",
+        "go",
+        "to",
+        "bed",
+        "late",
+        "."
+      ],
+      "hint": "Họ không đi ngủ muộn."
+    },
+    {
+      "id": 14,
+      "words": [
+        "Does",
+        "it",
+        "rain",
+        "a",
+        "lot",
+        "in",
+        "winter",
+        "here",
+        "?"
+      ],
+      "hint": "Ở đây có mưa nhiều vào mùa đông không?"
+    },
+    {
+      "id": 15,
+      "words": [
+        "My",
+        "dog",
+        "usually",
+        "plays",
+        "in",
+        "the",
+        "garden",
+        "."
+      ],
+      "hint": "Con chó của tôi thường chơi trong vườn."
+    }
+  ],
+  "qa_questions": [
+    {
+      "id": 1,
+      "situation": "Bạn muốn hỏi bạn mình về sở thích ăn uống của họ.",
+      "question": "Do you like to eat vegetables?",
+      "answers": [
+        "Yes, I do.",
+        "No, I don't.",
+        "Yes, I am.",
+        "No, I am not."
+      ],
+      "correct": "Yes, I do.",
+      "explanation": "Hỏi về sở thích dùng \"Do you like...\", trả lời \"Yes, I do.\" hoặc \"No, I don't.\" là phù hợp nhất."
+    },
+    {
+      "id": 2,
+      "situation": "Bạn thấy bạn mình trông rất buồn và muốn hỏi tại sao.",
+      "question": "Why do you often cry?",
+      "answers": [
+        "Because I'm sad.",
+        "Because I'm happy.",
+        "I always cry.",
+        "I never cry."
+      ],
+      "correct": "Because I'm sad.",
+      "explanation": "Hỏi \"Why\" (tại sao) thì trả lời bằng \"Because\" (bởi vì) để giải thích lý do."
+    },
+    {
+      "id": 3,
+      "situation": "Bạn muốn biết liệu bố của bạn có thường làm việc vào cuối tuần không.",
+      "question": "Does your dad work on weekends?",
+      "answers": [
+        "Yes, he does.",
+        "No, he doesn't.",
+        "Yes, he is.",
+        "No, he isn't."
+      ],
+      "correct": "Yes, he does.",
+      "explanation": "Hỏi về thói quen của người thứ ba số ít dùng \"Does he...\", trả lời \"Yes, he does.\" hoặc \"No, he doesn't.\"."
+    },
+    {
+      "id": 4,
+      "situation": "Bạn muốn biết liệu gia đình bạn có luôn ăn tối cùng nhau không.",
+      "question": "Does your family always eat dinner together?",
+      "answers": [
+        "Yes, we do.",
+        "No, we don't.",
+        "Yes, we are.",
+        "No, we are not."
+      ],
+      "correct": "Yes, we do.",
+      "explanation": "\"Family\" là danh từ số ít tập hợp, nhưng khi hỏi về hành động chung của các thành viên, thường dùng động từ số nhiều và đại từ \"we\" trong câu trả lời."
+    },
+    {
+      "id": 5,
+      "situation": "Bạn muốn biết liệu giáo viên của bạn có thường cho bài tập về nhà vào các ngày trong tuần không.",
+      "question": "Does our teacher often give homework on weekdays?",
+      "answers": [
+        "Yes, she does.",
+        "No, she doesn't.",
+        "Yes, she is.",
+        "No, she isn't."
+      ],
+      "correct": "Yes, she does.",
+      "explanation": "Hỏi về thói quen của người thứ ba số ít dùng \"Does she...\", trả lời \"Yes, she does.\" hoặc \"No, she doesn't.\"."
+    },
+    {
+      "id": 6,
+      "situation": "Bạn muốn hỏi liệu mẹ của bạn có thích nghe nhạc không.",
+      "question": "Does your mum love listening to music?",
+      "answers": [
+        "Yes, she does.",
+        "No, she doesn't.",
+        "Yes, she loves.",
+        "No, she loves not."
+      ],
+      "correct": "Yes, she does.",
+      "explanation": "Khi hỏi với \"Does...love V-ing?\", câu trả lời ngắn gọn là \"Yes, she does.\" hoặc \"No, she doesn't.\"."
+    },
+    {
+      "id": 7,
+      "situation": "Bạn muốn hỏi bạn mình có thường đi ngủ sớm không.",
+      "question": "Do you usually go to bed early?",
+      "answers": [
+        "Yes, I do.",
+        "No, I don't.",
+        "I sometimes do.",
+        "I never do."
+      ],
+      "correct": "Yes, I do.",
+      "explanation": "Hỏi về thói quen dùng \"Do you usually...\", câu trả lời ngắn gọn là \"Yes, I do.\" hoặc \"No, I don't.\"."
+    },
+    {
+      "id": 8,
+      "situation": "Bạn muốn nói rằng bạn không bao giờ xem TV vào buổi sáng.",
+      "question": "What do you do in the morning?",
+      "answers": [
+        "I never watch TV.",
+        "I often watch TV.",
+        "I usually watch TV.",
+        "I sometimes watch TV."
+      ],
+      "correct": "I never watch TV.",
+      "explanation": "Câu trả lời đúng sử dụng trạng từ tần suất \"never\" để diễn tả hành động không bao giờ xảy ra vào buổi sáng."
+    },
+    {
+      "id": 9,
+      "situation": "Bạn muốn hỏi liệu bạn bè của bạn có thích chơi thể thao không.",
+      "question": "Do your friends like playing sports?",
+      "answers": [
+        "Yes, they do.",
+        "No, they don't.",
+        "Yes, they are.",
+        "No, they are not."
+      ],
+      "correct": "Yes, they do.",
+      "explanation": "Hỏi về sở thích của chủ ngữ số nhiều dùng \"Do your friends...\", trả lời \"Yes, they do.\" hoặc \"No, they don't.\"."
+    },
+    {
+      "id": 10,
+      "situation": "Bạn muốn biết liệu ở khu vực của bạn có tuyết rơi vào mùa đông không.",
+      "question": "Does it snow in winter here?",
+      "answers": [
+        "Yes, it does.",
+        "No, it doesn't.",
+        "Yes, it is.",
+        "No, it is not."
+      ],
+      "correct": "Yes, it does.",
+      "explanation": "Hỏi về hiện tượng tự nhiên, dùng \"Does it...\", trả lời \"Yes, it does.\" hoặc \"No, it doesn't.\"."
+    },
+    {
+      "id": 11,
+      "situation": "Bạn muốn hỏi liệu bạn có luôn giúp đỡ bố mẹ mình không.",
+      "question": "Do you always help your parents?",
+      "answers": [
+        "Yes, I always do.",
+        "No, I never do.",
+        "I sometimes help.",
+        "I often help."
+      ],
+      "correct": "Yes, I always do.",
+      "explanation": "Câu trả lời khẳng định về thói quen \"always\" thì dùng \"Yes, I always do.\"."
+    },
+    {
+      "id": 12,
+      "situation": "Bạn muốn hỏi liệu bạn của bạn có thích đọc sách không.",
+      "question": "Does your friend like reading books?",
+      "answers": [
+        "Yes, he does.",
+        "No, he doesn't.",
+        "Yes, he likes.",
+        "No, he likes not."
+      ],
+      "correct": "Yes, he does.",
+      "explanation": "Hỏi về sở thích của người thứ ba số ít dùng \"Does he like...\", trả lời \"Yes, he does.\" hoặc \"No, he doesn't.\"."
+    },
+    {
+      "id": 13,
+      "situation": "Bạn muốn hỏi liệu họ có thường xuyên đi bơi không.",
+      "question": "Do they often go swimming?",
+      "answers": [
+        "Yes, they do.",
+        "No, they don't.",
+        "Yes, they are.",
+        "No, they are not."
+      ],
+      "correct": "Yes, they do.",
+      "explanation": "Hỏi về thói quen của chủ ngữ số nhiều dùng \"Do they often...\", trả lời \"Yes, they do.\" hoặc \"No, they don't.\"."
+    },
+    {
+      "id": 14,
+      "situation": "Bạn muốn hỏi liệu cô ấy có biết nói tiếng Anh không.",
+      "question": "Does she speak English?",
+      "answers": [
+        "Yes, she does.",
+        "No, she doesn't.",
+        "Yes, she speaks.",
+        "No, she speaks not."
+      ],
+      "correct": "Yes, she does.",
+      "explanation": "Hỏi về khả năng/thói quen của người thứ ba số ít dùng \"Does she speak...\", trả lời \"Yes, she does.\" hoặc \"No, she doesn't.\"."
+    },
+    {
+      "id": 15,
+      "situation": "Bạn muốn hỏi liệu anh ấy có thường xuyên chơi piano không.",
+      "question": "Does he usually play the piano?",
+      "answers": [
+        "Yes, he does.",
+        "No, he doesn't.",
+        "He sometimes plays.",
+        "He never plays."
+      ],
+      "correct": "Yes, he does.",
+      "explanation": "Hỏi về thói quen của người thứ ba số ít dùng \"Does he usually...\", trả lời \"Yes, he does.\" hoặc \"No, he doesn't.\"."
+    }
+  ]
+}

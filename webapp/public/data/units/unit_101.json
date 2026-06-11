@@ -1,0 +1,762 @@
+{
+  "unit_id": 101,
+  "unit_title": "Progress Test 1 (Units 1-4)",
+  "type": "revision",
+  "emoji": "🏁",
+  "color": "from-orange-400 to-yellow-500",
+  "vocabulary": [
+    {
+      "word": "sister",
+      "meaning": "chị/em gái",
+      "phonetic": "/ˈsɪstər/",
+      "pronunciation_guide": "sít-tờ"
+    },
+    {
+      "word": "tennis",
+      "meaning": "quần vợt",
+      "phonetic": "/ˈtɛnɪs/",
+      "pronunciation_guide": "ten-nít"
+    },
+    {
+      "word": "computer",
+      "meaning": "máy tính",
+      "phonetic": "/kəmˈpjuːtər/",
+      "pronunciation_guide": "cơm-pyu-tờ"
+    },
+    {
+      "word": "child",
+      "meaning": "đứa trẻ",
+      "phonetic": "/tʃaɪld/",
+      "pronunciation_guide": "chaild"
+    },
+    {
+      "word": "baby",
+      "meaning": "em bé",
+      "phonetic": "/ˈbeɪbi/",
+      "pronunciation_guide": "bây-bi"
+    },
+    {
+      "word": "foot",
+      "meaning": "bàn chân (số nhiều: feet)",
+      "phonetic": "/fʊt/",
+      "pronunciation_guide": "phút"
+    },
+    {
+      "word": "fox",
+      "meaning": "cáo",
+      "phonetic": "/fɒks/",
+      "pronunciation_guide": "phok"
+    },
+    {
+      "word": "bike",
+      "meaning": "xe đạp",
+      "phonetic": "/baɪk/",
+      "pronunciation_guide": "baɪk"
+    },
+    {
+      "word": "alligator",
+      "meaning": "cá sấu",
+      "phonetic": "/ˈælɪɡeɪtər/",
+      "pronunciation_guide": "a-li-gây-tờ"
+    },
+    {
+      "word": "tooth",
+      "meaning": "răng (số nhiều: teeth)",
+      "phonetic": "/tuːθ/",
+      "pronunciation_guide": "tu-th"
+    },
+    {
+      "word": "meat",
+      "meaning": "thịt",
+      "phonetic": "/miːt/",
+      "pronunciation_guide": "mít"
+    },
+    {
+      "word": "apple",
+      "meaning": "quả táo",
+      "phonetic": "/ˈæpl/",
+      "pronunciation_guide": "ap-pồ"
+    },
+    {
+      "word": "burger",
+      "meaning": "bánh mì kẹp thịt",
+      "phonetic": "/ˈbɜːrɡər/",
+      "pronunciation_guide": "bơ-gờ"
+    },
+    {
+      "word": "butter",
+      "meaning": "bơ",
+      "phonetic": "/ˈbʌtər/",
+      "pronunciation_guide": "bắt-tờ"
+    },
+    {
+      "word": "fish",
+      "meaning": "cá",
+      "phonetic": "/fɪʃ/",
+      "pronunciation_guide": "phít"
+    },
+    {
+      "word": "book",
+      "meaning": "sách",
+      "phonetic": "/bʊk/",
+      "pronunciation_guide": "búc"
+    },
+    {
+      "word": "house",
+      "meaning": "ngôi nhà",
+      "phonetic": "/haʊs/",
+      "pronunciation_guide": "hau-s"
+    },
+    {
+      "word": "cat",
+      "meaning": "mèo",
+      "phonetic": "/kæt/",
+      "pronunciation_guide": "kát"
+    },
+    {
+      "word": "car",
+      "meaning": "xe ô tô",
+      "phonetic": "/kɑːr/",
+      "pronunciation_guide": "ca"
+    },
+    {
+      "word": "table",
+      "meaning": "cái bàn",
+      "phonetic": "/ˈteɪbl/",
+      "pronunciation_guide": "tây-bồ"
+    }
+  ],
+  "grammar": {
+    "structure": "Tổng hợp các cấu trúc ngữ pháp cơ bản từ Unit 1 đến Unit 4 bao gồm: Đại từ nhân xưng (chủ ngữ, tân ngữ), động từ \"to be\" (hiện tại đơn), động từ \"have got\"/\"has got\", động từ \"can\" (khả năng), danh từ số ít/số nhiều, đại từ chỉ định (this/these, that/those), tính từ sở hữu và đại từ sở hữu, sở hữu cách 's, cấu trúc \"There is/There are\" với \"some/any\", danh từ đếm được/không đếm được, và cách hỏi số lượng \"How much/How many\".",
+    "examples": [
+      "She is a teacher.",
+      "I have got a new computer.",
+      "Can you play tennis?",
+      "Those are my bikes.",
+      "This is Mark's car.",
+      "There are some apples in the fridge."
+    ]
+  },
+  "quiz_questions": [
+    {
+      "id": 1,
+      "question": "Mary and I ___ sisters.",
+      "options": [
+        "are",
+        "am",
+        "is",
+        "be"
+      ],
+      "correct": "are",
+      "explanation": "Chủ ngữ số nhiều (Mary and I) đi với động từ \"to be\" dạng \"are\"."
+    },
+    {
+      "id": 2,
+      "question": "___ you play tennis?",
+      "options": [
+        "Can",
+        "Have",
+        "Are",
+        "Do"
+      ],
+      "correct": "Can",
+      "explanation": "\"Can\" dùng để hỏi về khả năng."
+    },
+    {
+      "id": 3,
+      "question": "I ___ got a new computer.",
+      "options": [
+        "can’t",
+        "am not",
+        "haven’t",
+        "don't"
+      ],
+      "correct": "haven’t",
+      "explanation": "Cấu trúc \"have got\" khi phủ định là \"haven't got\"."
+    },
+    {
+      "id": 4,
+      "question": "They’ve got three ___.",
+      "options": [
+        "child",
+        "children",
+        "childs",
+        "kid"
+      ],
+      "correct": "children",
+      "explanation": "\"Child\" là danh từ số ít, \"children\" là số nhiều bất quy tắc."
+    },
+    {
+      "id": 5,
+      "question": "Look at the baby’s ___. They’re so big.",
+      "options": [
+        "foots",
+        "foot",
+        "feet",
+        "feets"
+      ],
+      "correct": "feet",
+      "explanation": "\"Foot\" là danh từ số ít, \"feet\" là số nhiều bất quy tắc."
+    },
+    {
+      "id": 6,
+      "question": "This is my ___.",
+      "options": [
+        "car",
+        "bike",
+        "doll",
+        "ball"
+      ],
+      "correct": "bike",
+      "explanation": "Dựa vào hình ảnh minh họa trong sách (xe đạp).",
+      "image": "bike"
+    },
+    {
+      "id": 7,
+      "question": "These are ___.",
+      "options": [
+        "bikes",
+        "cars",
+        "buses",
+        "lorries"
+      ],
+      "correct": "buses",
+      "explanation": "Dựa vào hình ảnh minh họa và đáp án sách (xe buýt).",
+      "image": "bus"
+    },
+    {
+      "id": 8,
+      "question": "This book is ___.",
+      "options": [
+        "my",
+        "mine",
+        "her",
+        "hers"
+      ],
+      "correct": "mine",
+      "explanation": "\"Mine\" là đại từ sở hữu, đứng độc lập không cần danh từ theo sau."
+    },
+    {
+      "id": 9,
+      "question": "Mr Smith is ___ teacher.",
+      "options": [
+        "their",
+        "theirs",
+        "our",
+        "ours"
+      ],
+      "correct": "theirs",
+      "explanation": "\"Theirs\" là đại từ sở hữu, đứng độc lập không cần danh từ theo sau."
+    },
+    {
+      "id": 10,
+      "question": "My ___ cat is black and white.",
+      "options": [
+        "I",
+        "Mine",
+        "Me",
+        "Her"
+      ],
+      "correct": "Mine",
+      "explanation": "\"Mine\" là đại từ sở hữu, có thể dùng thay thế cho \"My cat\" để tránh lặp và phù hợp ngữ cảnh."
+    },
+    {
+      "id": 11,
+      "question": "This is Mark’s ___. It’s very fast.",
+      "options": [
+        "bike",
+        "car",
+        "dog",
+        "ball"
+      ],
+      "correct": "car",
+      "explanation": "Dựa vào ngữ cảnh và hình ảnh minh họa trong sách (xe hơi).",
+      "image": "car"
+    },
+    {
+      "id": 12,
+      "question": "The black skirt is ___.",
+      "options": [
+        "her",
+        "hers",
+        "its",
+        "ours"
+      ],
+      "correct": "hers",
+      "explanation": "\"Hers\" là đại từ sở hữu, đứng độc lập không cần danh từ theo sau."
+    },
+    {
+      "id": 13,
+      "question": "Is there a ___ next to the bed?",
+      "options": [
+        "chair",
+        "table",
+        "book",
+        "lamp"
+      ],
+      "correct": "table",
+      "explanation": "Dựa vào hình ảnh minh họa trong sách.",
+      "image": "table"
+    },
+    {
+      "id": 14,
+      "question": "Are there any ___ on the floor?",
+      "options": [
+        "toys",
+        "clothes",
+        "books",
+        "flowers"
+      ],
+      "correct": "books",
+      "explanation": "Dựa vào hình ảnh minh họa trong sách.",
+      "image": "books"
+    },
+    {
+      "id": 15,
+      "question": "How many ___ have you got?",
+      "options": [
+        "tree",
+        "trees",
+        "tree’s",
+        "trees’"
+      ],
+      "correct": "trees",
+      "explanation": "Để hỏi về số lượng danh từ đếm được số nhiều, ta dùng \"How many\"."
+    },
+    {
+      "id": 16,
+      "question": "There isn't ___ juice in the bottle.",
+      "options": [
+        "a",
+        "an",
+        "some",
+        "any"
+      ],
+      "correct": "any",
+      "explanation": "\"Any\" dùng trong câu phủ định với danh từ không đếm được."
+    },
+    {
+      "id": 17,
+      "question": "There are ___ apples on the table.",
+      "options": [
+        "a",
+        "an",
+        "some",
+        "any"
+      ],
+      "correct": "some",
+      "explanation": "\"Some\" dùng trong câu khẳng định với danh từ đếm được số nhiều."
+    },
+    {
+      "id": 18,
+      "question": "Can I have ___ water, please?",
+      "options": [
+        "a",
+        "an",
+        "some",
+        "any"
+      ],
+      "correct": "some",
+      "explanation": "\"Some\" dùng trong câu hỏi yêu cầu lịch sự với danh từ không đếm được."
+    },
+    {
+      "id": 19,
+      "question": "___ milk is there in the carton?",
+      "options": [
+        "How many",
+        "How much",
+        "What",
+        "Where"
+      ],
+      "correct": "How much",
+      "explanation": "\"Milk\" là danh từ không đếm được nên dùng \"How much\" để hỏi số lượng."
+    },
+    {
+      "id": 20,
+      "question": "___ books has he got?",
+      "options": [
+        "How many",
+        "How much",
+        "What",
+        "Where"
+      ],
+      "correct": "How many",
+      "explanation": "\"Books\" là danh từ đếm được số nhiều nên dùng \"How many\" để hỏi số lượng."
+    }
+  ],
+  "scramble_sentences": [
+    {
+      "id": 1,
+      "words": [
+        "I",
+        "am",
+        "eight",
+        "years",
+        "old."
+      ],
+      "hint": "Tôi tám tuổi."
+    },
+    {
+      "id": 2,
+      "words": [
+        "Are",
+        "you",
+        "from",
+        "England",
+        "?"
+      ],
+      "hint": "Bạn đến từ nước Anh phải không?"
+    },
+    {
+      "id": 3,
+      "words": [
+        "They",
+        "aren't",
+        "sisters",
+        "."
+      ],
+      "hint": "Họ không phải là chị em gái."
+    },
+    {
+      "id": 4,
+      "words": [
+        "He",
+        "is",
+        "a",
+        "student",
+        "."
+      ],
+      "hint": "Anh ấy là một học sinh."
+    },
+    {
+      "id": 5,
+      "words": [
+        "Are",
+        "they",
+        "in",
+        "the",
+        "garden",
+        "?"
+      ],
+      "hint": "Họ có đang ở trong vườn không?"
+    },
+    {
+      "id": 6,
+      "words": [
+        "She",
+        "isn't",
+        "in",
+        "my",
+        "class",
+        "."
+      ],
+      "hint": "Cô ấy không ở trong lớp của tôi."
+    },
+    {
+      "id": 7,
+      "words": [
+        "I",
+        "have",
+        "got",
+        "three",
+        "hats",
+        "."
+      ],
+      "hint": "Tôi có ba cái mũ."
+    },
+    {
+      "id": 8,
+      "words": [
+        "We",
+        "have",
+        "got",
+        "a",
+        "big",
+        "house",
+        "."
+      ],
+      "hint": "Chúng tôi có một ngôi nhà lớn."
+    },
+    {
+      "id": 9,
+      "words": [
+        "She's",
+        "got",
+        "a",
+        "pink",
+        "coat",
+        "."
+      ],
+      "hint": "Cô ấy có một chiếc áo khoác màu hồng."
+    },
+    {
+      "id": 10,
+      "words": [
+        "He's",
+        "got",
+        "an",
+        "old",
+        "watch",
+        "."
+      ],
+      "hint": "Anh ấy có một chiếc đồng hồ cũ."
+    },
+    {
+      "id": 11,
+      "words": [
+        "I've",
+        "got",
+        "a",
+        "new",
+        "toothbrush",
+        "."
+      ],
+      "hint": "Tôi có một chiếc bàn chải đánh răng mới."
+    },
+    {
+      "id": 12,
+      "words": [
+        "I",
+        "can",
+        "ride",
+        "a",
+        "bike",
+        "."
+      ],
+      "hint": "Tôi có thể đi xe đạp."
+    },
+    {
+      "id": 13,
+      "words": [
+        "My",
+        "brother",
+        "can",
+        "drive",
+        "a",
+        "car",
+        "."
+      ],
+      "hint": "Anh trai tôi có thể lái ô tô."
+    },
+    {
+      "id": 14,
+      "words": [
+        "Can",
+        "you",
+        "stamp",
+        "your",
+        "feet",
+        "?"
+      ],
+      "hint": "Bạn có thể dậm chân không?"
+    },
+    {
+      "id": 15,
+      "words": [
+        "These",
+        "are",
+        "my",
+        "pets",
+        "."
+      ],
+      "hint": "Đây là những thú cưng của tôi."
+    }
+  ],
+  "qa_questions": [
+    {
+      "id": 1,
+      "situation": "Bạn muốn hỏi bạn mình có phải là người Anh không.",
+      "question": "Are you from England?",
+      "answers": [
+        "Yes, I am.",
+        "No, I'm not.",
+        "I am.",
+        "You are."
+      ],
+      "correct": "Yes, I am.",
+      "explanation": "Dùng cấu trúc \"Are you...?\" để hỏi và \"Yes, I am.\" là câu trả lời khẳng định đúng."
+    },
+    {
+      "id": 2,
+      "situation": "Bạn thấy bạn mình có một chiếc xe đạp mới và muốn hỏi bạn ấy có xe đạp không.",
+      "question": "Have you got a bike?",
+      "answers": [
+        "Yes, I have.",
+        "No, I haven't.",
+        "I have.",
+        "I got."
+      ],
+      "correct": "Yes, I have.",
+      "explanation": "Dùng cấu trúc \"Have you got...?\" để hỏi sở hữu và \"Yes, I have.\" là câu trả lời khẳng định đúng."
+    },
+    {
+      "id": 3,
+      "situation": "Bạn muốn hỏi bạn mình có thể bơi không.",
+      "question": "Can you swim?",
+      "answers": [
+        "Yes, I can.",
+        "No, I can't.",
+        "I can.",
+        "You can."
+      ],
+      "correct": "Yes, I can.",
+      "explanation": "Dùng cấu trúc \"Can you...?\" để hỏi khả năng và \"Yes, I can.\" là câu trả lời khẳng định đúng."
+    },
+    {
+      "id": 4,
+      "situation": "Bạn muốn hỏi đây có phải là chiếc ô tô của Mark không.",
+      "question": "Is this Mark's car?",
+      "answers": [
+        "Yes, it is.",
+        "No, it isn't.",
+        "It is.",
+        "It's Mark's."
+      ],
+      "correct": "Yes, it is.",
+      "explanation": "Dùng sở hữu cách 's và động từ \"to be\" để hỏi. \"Yes, it is.\" là câu trả lời đúng."
+    },
+    {
+      "id": 5,
+      "situation": "Bạn nhìn thấy một con mèo và muốn hỏi đó là một con mèo cái phải không.",
+      "question": "Is it a cat?",
+      "answers": [
+        "Yes, it is.",
+        "No, it isn't.",
+        "It's a cat.",
+        "It cat."
+      ],
+      "correct": "Yes, it is.",
+      "explanation": "Dùng \"Is it...?\" để hỏi về vật số ít và \"Yes, it is.\" là câu trả lời đúng."
+    },
+    {
+      "id": 6,
+      "situation": "Bạn muốn biết đây là những quyển sách của ai.",
+      "question": "Whose books are these?",
+      "answers": [
+        "They're mine.",
+        "It's mine.",
+        "They are my.",
+        "My books."
+      ],
+      "correct": "They're mine.",
+      "explanation": "Dùng \"Whose\" để hỏi sở hữu và \"They're mine\" là đại từ sở hữu đúng."
+    },
+    {
+      "id": 7,
+      "situation": "Bạn muốn hỏi bạn mình có đói không.",
+      "question": "Are you hungry?",
+      "answers": [
+        "Yes, I am.",
+        "No, I'm not.",
+        "I am hungry.",
+        "You hungry?"
+      ],
+      "correct": "Yes, I am.",
+      "explanation": "Hỏi với động từ \"to be\"."
+    },
+    {
+      "id": 8,
+      "situation": "Bạn nhìn thấy nhiều quả táo trên bàn và muốn hỏi có bao nhiêu quả táo.",
+      "question": "How many apples are there?",
+      "answers": [
+        "There are some.",
+        "A lot.",
+        "Many apples.",
+        "Five apples."
+      ],
+      "correct": "A lot.",
+      "explanation": "Dùng \"How many\" cho danh từ đếm được số nhiều. \"A lot\" là cách trả lời chung chung về số lượng lớn."
+    },
+    {
+      "id": 9,
+      "situation": "Bạn muốn hỏi có bao nhiêu sữa trong tủ lạnh.",
+      "question": "How much milk is there?",
+      "answers": [
+        "A lot.",
+        "Some milk.",
+        "Not much.",
+        "A bottle of milk."
+      ],
+      "correct": "Not much.",
+      "explanation": "Dùng \"How much\" cho danh từ không đếm được. \"Not much\" là cách trả lời chung chung về số lượng ít."
+    },
+    {
+      "id": 10,
+      "situation": "Bạn muốn hỏi bạn mình có một anh trai không.",
+      "question": "Have you got a brother?",
+      "answers": [
+        "Yes, I have.",
+        "No, I haven't.",
+        "I have.",
+        "Got a brother."
+      ],
+      "correct": "Yes, I have.",
+      "explanation": "Hỏi về sở hữu với cấu trúc \"have got\"."
+    },
+    {
+      "id": 11,
+      "situation": "Bạn muốn hỏi đây là ai.",
+      "question": "Who is this?",
+      "answers": [
+        "It's my friend.",
+        "He is.",
+        "My friend.",
+        "This is friend."
+      ],
+      "correct": "It's my friend.",
+      "explanation": "Dùng \"Who\" để hỏi về người."
+    },
+    {
+      "id": 12,
+      "situation": "Bạn muốn hỏi có một con mèo dưới bàn không.",
+      "question": "Is there a cat under the table?",
+      "answers": [
+        "Yes, there is.",
+        "No, there isn't.",
+        "There is cat.",
+        "Under the table."
+      ],
+      "correct": "Yes, there is.",
+      "explanation": "Hỏi với cấu trúc \"There is/are\"."
+    },
+    {
+      "id": 13,
+      "situation": "Bạn muốn nói rằng bạn không có bất kỳ cái kẹo nào.",
+      "question": "Do you have any sweets?",
+      "answers": [
+        "No, I don't have any.",
+        "I don't have.",
+        "No sweets.",
+        "Not any."
+      ],
+      "correct": "No, I don't have any.",
+      "explanation": "Dùng \"any\" trong câu phủ định."
+    },
+    {
+      "id": 14,
+      "situation": "Bạn muốn hỏi bạn mình có thể nhảy múa không.",
+      "question": "Can you dance?",
+      "answers": [
+        "Yes, I can.",
+        "No, I can't.",
+        "I can dance.",
+        "You dance?"
+      ],
+      "correct": "Yes, I can.",
+      "explanation": "Hỏi về khả năng với động từ khiếm khuyết \"can\"."
+    },
+    {
+      "id": 15,
+      "situation": "Bạn muốn hỏi có phải cái mũ đó là của cô ấy không.",
+      "question": "Is that hat hers?",
+      "answers": [
+        "Yes, it is.",
+        "No, it isn't.",
+        "It's her hat.",
+        "Her hat."
+      ],
+      "correct": "Yes, it is.",
+      "explanation": "Hỏi với đại từ sở hữu \"hers\"."
+    }
+  ]
+}

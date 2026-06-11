@@ -1,0 +1,924 @@
+{
+  "unit_id": 16,
+  "unit_title": "Past Simple (Regular Verbs)",
+  "emoji": "⏳",
+  "color": "from-sky-400 to-blue-600",
+  "vocabulary": [
+    {
+      "word": "walk",
+      "meaning": "đi bộ",
+      "phonetic": "/wɔːk/",
+      "pronunciation_guide": "wo-k"
+    },
+    {
+      "word": "study",
+      "meaning": "học bài",
+      "phonetic": "/ˈstʌdi/",
+      "pronunciation_guide": "stă-đi"
+    },
+    {
+      "word": "love",
+      "meaning": "yêu",
+      "phonetic": "/lʌv/",
+      "pronunciation_guide": "lơ-v"
+    },
+    {
+      "word": "stop",
+      "meaning": "dừng lại",
+      "phonetic": "/stɒp/",
+      "pronunciation_guide": "stop"
+    },
+    {
+      "word": "travel",
+      "meaning": "đi du lịch",
+      "phonetic": "/ˈtrævl/",
+      "pronunciation_guide": "træ-vồl"
+    },
+    {
+      "word": "play",
+      "meaning": "chơi",
+      "phonetic": "/pleɪ/",
+      "pronunciation_guide": "pley"
+    },
+    {
+      "word": "watch",
+      "meaning": "xem",
+      "phonetic": "/wɒtʃ/",
+      "pronunciation_guide": "wò-ch"
+    },
+    {
+      "word": "clean",
+      "meaning": "dọn dẹp",
+      "phonetic": "/kliːn/",
+      "pronunciation_guide": "klii-n"
+    },
+    {
+      "word": "return",
+      "meaning": "trở về",
+      "phonetic": "/rɪˈtɜːn/",
+      "pronunciation_guide": "rì-tơn"
+    },
+    {
+      "word": "shop",
+      "meaning": "mua sắm",
+      "phonetic": "/ʃɒp/",
+      "pronunciation_guide": "shòp"
+    },
+    {
+      "word": "look",
+      "meaning": "nhìn",
+      "phonetic": "/lʊk/",
+      "pronunciation_guide": "lùk"
+    },
+    {
+      "word": "tidy",
+      "meaning": "dọn dẹp gọn gàng",
+      "phonetic": "/ˈtaɪdi/",
+      "pronunciation_guide": "tai-đi"
+    },
+    {
+      "word": "smile",
+      "meaning": "cười",
+      "phonetic": "/smaɪl/",
+      "pronunciation_guide": "smai-l"
+    },
+    {
+      "word": "cry",
+      "meaning": "khóc",
+      "phonetic": "/kraɪ/",
+      "pronunciation_guide": "krai"
+    },
+    {
+      "word": "water",
+      "meaning": "tưới (cây)",
+      "phonetic": "/ˈwɔːtər/",
+      "pronunciation_guide": "wo-tơ"
+    },
+    {
+      "word": "cook",
+      "meaning": "nấu ăn",
+      "phonetic": "/kʊk/",
+      "pronunciation_guide": "kùk"
+    },
+    {
+      "word": "wash",
+      "meaning": "rửa",
+      "phonetic": "/wɒʃ/",
+      "pronunciation_guide": "wosh"
+    },
+    {
+      "word": "help",
+      "meaning": "giúp đỡ",
+      "phonetic": "/help/",
+      "pronunciation_guide": "help"
+    },
+    {
+      "word": "call",
+      "meaning": "gọi điện",
+      "phonetic": "/kɔːl/",
+      "pronunciation_guide": "ko-l"
+    },
+    {
+      "word": "stay",
+      "meaning": "ở lại",
+      "phonetic": "/steɪ/",
+      "pronunciation_guide": "stey"
+    },
+    {
+      "word": "enjoy",
+      "meaning": "thích thú, tận hưởng",
+      "phonetic": "/ɪnˈdʒɔɪ/",
+      "pronunciation_guide": "in-joi"
+    },
+    {
+      "word": "explain",
+      "meaning": "giải thích",
+      "phonetic": "/ɪkˈspleɪn/",
+      "pronunciation_guide": "ik-spleyn"
+    },
+    {
+      "word": "organize",
+      "meaning": "sắp xếp",
+      "phonetic": "/ˈɔːrɡənaɪz/",
+      "pronunciation_guide": "o-gơ-nai-z"
+    }
+  ],
+  "grammar": {
+    "structure": "Thì quá khứ đơn (Past Simple) của động từ có quy tắc (Regular Verbs) được dùng để diễn tả hành động đã xảy ra và kết thúc tại một thời điểm xác định trong quá khứ. Công thức:\n\n1.  **Thể khẳng định (Affirmative):**\n    Chủ ngữ (I, You, He, She, It, We, They) + Động từ (V-ed)\n\n2.  **Thể phủ định (Negative):**\n    Chủ ngữ (I, You, He, She, It, We, They) + did not (didn't) + Động từ (nguyên mẫu)\n\n3.  **Thể nghi vấn (Interrogative):**\n    Did + Chủ ngữ (I, You, He, She, It, We, They) + Động từ (nguyên mẫu)?\n    *   Trả lời Yes: Yes, Chủ ngữ + did.\n    *   Trả lời No: No, Chủ ngữ + didn't.\n\n**Quy tắc thêm -ed vào động từ:**\n*   Hầu hết các động từ: thêm -ed (ví dụ: play → played, walk → walked).\n*   Động từ kết thúc bằng -e: chỉ thêm -d (ví dụ: love → loved, smile → smiled).\n*   Động từ kết thúc bằng một phụ âm + y: đổi y thành i rồi thêm -ed (ví dụ: study → studied, cry → cried).\n*   Động từ một âm tiết, kết thúc bằng một nguyên âm + một phụ âm (trừ w, x, y): gấp đôi phụ âm cuối rồi thêm -ed (ví dụ: stop → stopped, shop → shopped).\n*   Động từ hai âm tiết, kết thúc bằng một nguyên âm + một phụ âm, và trọng âm rơi vào âm tiết cuối: gấp đôi phụ âm cuối rồi thêm -ed (ví dụ: travel → travelled).",
+    "examples": [
+      "I walked.",
+      "You walked.",
+      "He walked.",
+      "She walked.",
+      "It walked.",
+      "We walked.",
+      "You walked.",
+      "They walked.",
+      "I did not walk. / I didn't walk.",
+      "You did not walk. / You didn't walk.",
+      "He did not walk. / He didn't walk.",
+      "She did not walk. / She didn't walk.",
+      "It did not walk. / It didn't walk.",
+      "We did not walk. / We didn't walk.",
+      "You did not walk. / You didn't walk.",
+      "They did not walk. / They didn't walk.",
+      "Did I walk?",
+      "Did you walk?",
+      "Did he walk?",
+      "Did she walk?",
+      "Did it walk?",
+      "Did we walk?",
+      "Did you walk?",
+      "Did they walk?"
+    ]
+  },
+  "listening_passages": [
+    {
+      "id": 1,
+      "title": "A Day at the Park",
+      "emoji": "🌳",
+      "color": "from-emerald-400 to-teal-600",
+      "sentences": [
+        "Last Saturday, my friends and I visited the big park.",
+        "We played football for two hours.",
+        "Tom kicked the ball high.",
+        "Lisa laughed loudly when she fell.",
+        "We walked around the lake and looked at the ducks.",
+        "Then, we talked about our summer plans.",
+        "We listened to music on my phone.",
+        "We even cooked some hot dogs on a small grill.",
+        "Everyone loved the food.",
+        "It was a perfect day.",
+        "We smiled all day.",
+        "We really enjoyed our time together.",
+        "We returned home late in the evening.",
+        "Our parents were happy to see us so happy."
+      ],
+      "questions": [
+        {
+          "id": 1,
+          "type": "mc",
+          "question": "What did the friends do for two hours at the park?",
+          "correct": "Played football",
+          "options": [
+            "Played basketball",
+            "Played football",
+            "Rode bikes",
+            "Ate ice cream"
+          ]
+        },
+        {
+          "id": 2,
+          "type": "tf",
+          "question": "Lisa cried loudly when she fell.",
+          "correct": "false",
+          "options": []
+        },
+        {
+          "id": 3,
+          "type": "mc",
+          "question": "Where did they look at ducks?",
+          "correct": "Around the lake",
+          "options": [
+            "In the pond",
+            "In the river",
+            "Around the lake",
+            "In the sky"
+          ]
+        },
+        {
+          "id": 4,
+          "type": "tf",
+          "question": "They talked about their homework.",
+          "correct": "false",
+          "options": []
+        },
+        {
+          "id": 5,
+          "type": "mc",
+          "question": "What did they listen to?",
+          "correct": "Music on a phone",
+          "options": [
+            "The birds",
+            "A story",
+            "Music on a phone",
+            "Their parents"
+          ]
+        },
+        {
+          "id": 6,
+          "type": "tf",
+          "question": "They cooked pizzas at the park.",
+          "correct": "false",
+          "options": []
+        },
+        {
+          "id": 7,
+          "type": "mc",
+          "question": "How did everyone feel about the food?",
+          "correct": "They loved it",
+          "options": [
+            "They hated it",
+            "They didn't like it",
+            "They loved it",
+            "They ignored it"
+          ]
+        },
+        {
+          "id": 8,
+          "type": "tf",
+          "question": "They were sad all day.",
+          "correct": "false",
+          "options": []
+        },
+        {
+          "id": 9,
+          "type": "mc",
+          "question": "When did they return home?",
+          "correct": "Late in the evening",
+          "options": [
+            "Early morning",
+            "Late afternoon",
+            "Early evening",
+            "Late in the evening"
+          ]
+        },
+        {
+          "id": 10,
+          "type": "tf",
+          "question": "Their parents were angry.",
+          "correct": "false",
+          "options": []
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "A Rainy Day at Home",
+      "emoji": "🌧️",
+      "color": "from-pink-500 to-rose-600",
+      "sentences": [
+        "Yesterday was a rainy day, so we stayed at home.",
+        "My brother, Leo, cleaned his room.",
+        "He tidied his bed and organized his books.",
+        "I helped my mum in the kitchen.",
+        "We washed all the dishes after breakfast.",
+        "Then, my mum cooked a delicious pasta for lunch.",
+        "I watched a funny film on TV in the afternoon.",
+        "Later, Leo played computer games with our cousin.",
+        "We all laughed a lot.",
+        "In the evening, my dad called us for dinner.",
+        "We enjoyed a quiet evening at home.",
+        "It wasn't a boring day at all.",
+        "We even studied for our English test."
+      ],
+      "questions": [
+        {
+          "id": 1,
+          "type": "tf",
+          "question": "It was a sunny day yesterday.",
+          "correct": "false",
+          "options": []
+        },
+        {
+          "id": 2,
+          "type": "mc",
+          "question": "What did Leo do in his room?",
+          "correct": "Cleaned it",
+          "options": [
+            "Painted pictures",
+            "Cleaned it",
+            "Slept all day",
+            "Read books"
+          ]
+        },
+        {
+          "id": 3,
+          "type": "tf",
+          "question": "The sister helped her dad in the kitchen.",
+          "correct": "false",
+          "options": []
+        },
+        {
+          "id": 4,
+          "type": "mc",
+          "question": "What did they wash after breakfast?",
+          "correct": "All the dishes",
+          "options": [
+            "Their clothes",
+            "The car",
+            "All the dishes",
+            "The floor"
+          ]
+        },
+        {
+          "id": 5,
+          "type": "tf",
+          "question": "The mum cooked pizza for lunch.",
+          "correct": "false",
+          "options": []
+        },
+        {
+          "id": 6,
+          "type": "mc",
+          "question": "What did the speaker watch in the afternoon?",
+          "correct": "A funny film",
+          "options": [
+            "A cartoon",
+            "A news report",
+            "A funny film",
+            "A sports game"
+          ]
+        },
+        {
+          "id": 7,
+          "type": "tf",
+          "question": "Leo played board games with his friend.",
+          "correct": "false",
+          "options": []
+        },
+        {
+          "id": 8,
+          "type": "mc",
+          "question": "When did their dad call them for dinner?",
+          "correct": "In the evening",
+          "options": [
+            "In the morning",
+            "At noon",
+            "In the evening",
+            "Late at night"
+          ]
+        },
+        {
+          "id": 9,
+          "type": "tf",
+          "question": "It was a very boring day.",
+          "correct": "false",
+          "options": []
+        },
+        {
+          "id": 10,
+          "type": "mc",
+          "question": "What did they study for?",
+          "correct": "An English test",
+          "options": [
+            "A history test",
+            "An English test",
+            "A maths test",
+            "A science test"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "A School Trip",
+      "emoji": "🚌",
+      "color": "from-amber-400 to-orange-500",
+      "sentences": [
+        "Last Tuesday, our class travelled by bus to the city.",
+        "We visited a big history museum.",
+        "We looked at many old paintings and statues.",
+        "Our teacher explained about the Tudors.",
+        "We watched a short film about their life.",
+        "It was very interesting!",
+        "After the museum, we stopped at a beautiful park.",
+        "We played many games there.",
+        "Some students enjoyed a picnic on the grass.",
+        "We laughed and talked a lot.",
+        "Our teacher called us when it was time to go.",
+        "We returned to school feeling a little tired but very happy.",
+        "Everyone loved the trip."
+      ],
+      "questions": [
+        {
+          "id": 1,
+          "type": "mc",
+          "question": "How did the class travel to the city?",
+          "correct": "By bus",
+          "options": [
+            "By train",
+            "By car",
+            "By bus",
+            "By bike"
+          ]
+        },
+        {
+          "id": 2,
+          "type": "tf",
+          "question": "They visited a science museum.",
+          "correct": "false",
+          "options": []
+        },
+        {
+          "id": 3,
+          "type": "mc",
+          "question": "What did they look at in the museum?",
+          "correct": "Old paintings and statues",
+          "options": [
+            "Animals and plants",
+            "Cars and bikes",
+            "Old paintings and statues",
+            "Food and drinks"
+          ]
+        },
+        {
+          "id": 4,
+          "type": "tf",
+          "question": "The teacher talked about modern art.",
+          "correct": "false",
+          "options": []
+        },
+        {
+          "id": 5,
+          "type": "mc",
+          "question": "How did they feel about the film?",
+          "correct": "Interesting",
+          "options": [
+            "Boring",
+            "Sad",
+            "Interesting",
+            "Confusing"
+          ]
+        },
+        {
+          "id": 6,
+          "type": "tf",
+          "question": "After the museum, they went straight home.",
+          "correct": "false",
+          "options": []
+        },
+        {
+          "id": 7,
+          "type": "mc",
+          "question": "What did some students enjoy at the park?",
+          "correct": "A picnic",
+          "options": [
+            "A concert",
+            "A picnic",
+            "A football match",
+            "A swimming session"
+          ]
+        },
+        {
+          "id": 8,
+          "type": "tf",
+          "question": "They were quiet at the park.",
+          "correct": "false",
+          "options": []
+        },
+        {
+          "id": 9,
+          "type": "mc",
+          "question": "Who called them when it was time to leave?",
+          "correct": "Their teacher",
+          "options": [
+            "Their parents",
+            "The bus driver",
+            "The museum guide",
+            "Their teacher"
+          ]
+        },
+        {
+          "id": 10,
+          "type": "tf",
+          "question": "Everyone hated the trip.",
+          "correct": "false",
+          "options": []
+        }
+      ]
+    }
+  ],
+  "scramble_sentences": [
+    {
+      "id": 1,
+      "words": [
+        "She",
+        "walked",
+        "to",
+        "school",
+        "yesterday",
+        "."
+      ],
+      "hint": "Cô ấy đã đi bộ đến trường hôm qua."
+    },
+    {
+      "id": 2,
+      "words": [
+        "He",
+        "played",
+        "football",
+        "last",
+        "weekend",
+        "."
+      ],
+      "hint": "Anh ấy đã chơi bóng đá cuối tuần trước."
+    },
+    {
+      "id": 3,
+      "words": [
+        "They",
+        "watched",
+        "a",
+        "film",
+        "on",
+        "TV",
+        "."
+      ],
+      "hint": "Họ đã xem một bộ phim trên TV."
+    },
+    {
+      "id": 4,
+      "words": [
+        "I",
+        "cleaned",
+        "my",
+        "room",
+        "this",
+        "morning",
+        "."
+      ],
+      "hint": "Tôi đã dọn phòng của mình sáng nay."
+    },
+    {
+      "id": 5,
+      "words": [
+        "We",
+        "cooked",
+        "dinner",
+        "for",
+        "our",
+        "family",
+        "."
+      ],
+      "hint": "Chúng tôi đã nấu bữa tối cho gia đình."
+    },
+    {
+      "id": 6,
+      "words": [
+        "My",
+        "sister",
+        "studied",
+        "for",
+        "her",
+        "test",
+        "."
+      ],
+      "hint": "Chị gái tôi đã học bài cho bài kiểm tra của mình."
+    },
+    {
+      "id": 7,
+      "words": [
+        "He",
+        "listened",
+        "to",
+        "music",
+        "last",
+        "night",
+        "."
+      ],
+      "hint": "Anh ấy đã nghe nhạc tối qua."
+    },
+    {
+      "id": 8,
+      "words": [
+        "She",
+        "talked",
+        "to",
+        "her",
+        "friend",
+        "on",
+        "the",
+        "phone",
+        "."
+      ],
+      "hint": "Cô ấy đã nói chuyện với bạn qua điện thoại."
+    },
+    {
+      "id": 9,
+      "words": [
+        "We",
+        "visited",
+        "our",
+        "grandparents",
+        "last",
+        "Sunday",
+        "."
+      ],
+      "hint": "Chúng tôi đã thăm ông bà vào Chủ Nhật tuần trước."
+    },
+    {
+      "id": 10,
+      "words": [
+        "The",
+        "dog",
+        "barked",
+        "at",
+        "the",
+        "cat",
+        "."
+      ],
+      "hint": "Con chó đã sủa con mèo."
+    },
+    {
+      "id": 11,
+      "words": [
+        "They",
+        "laughed",
+        "at",
+        "the",
+        "funny",
+        "joke",
+        "."
+      ],
+      "hint": "Họ đã cười với câu chuyện cười vui nhộn."
+    },
+    {
+      "id": 12,
+      "words": [
+        "I",
+        "helped",
+        "my",
+        "mum",
+        "in",
+        "the",
+        "kitchen",
+        "."
+      ],
+      "hint": "Tôi đã giúp mẹ tôi trong bếp."
+    },
+    {
+      "id": 13,
+      "words": [
+        "She",
+        "smiled",
+        "at",
+        "everyone",
+        "."
+      ],
+      "hint": "Cô ấy đã mỉm cười với mọi người."
+    },
+    {
+      "id": 14,
+      "words": [
+        "He",
+        "painted",
+        "a",
+        "beautiful",
+        "picture",
+        "."
+      ],
+      "hint": "Anh ấy đã vẽ một bức tranh đẹp."
+    },
+    {
+      "id": 15,
+      "words": [
+        "We",
+        "travelled",
+        "by",
+        "train",
+        "last",
+        "month",
+        "."
+      ],
+      "hint": "Chúng tôi đã đi du lịch bằng tàu hỏa tháng trước."
+    }
+  ],
+  "qa_questions": [
+    {
+      "id": 1,
+      "situation": "Bạn muốn hỏi bạn mình về ngày hôm qua của họ.",
+      "question": "What did you do yesterday?",
+      "answers": [
+        "I played games.",
+        "I play games.",
+        "I am playing games.",
+        "I will play games."
+      ],
+      "correct": "I played games.",
+      "explanation": "Dùng thì quá khứ đơn \"did\" trong câu hỏi nên đáp án cũng phải là quá khứ đơn \"played\"."
+    },
+    {
+      "id": 2,
+      "situation": "Mẹ bạn đang hỏi bạn đã dọn phòng chưa.",
+      "question": "Did you clean your room?",
+      "answers": [
+        "Yes, I clean.",
+        "Yes, I did.",
+        "Yes, I cleaned.",
+        "Yes, I do."
+      ],
+      "correct": "Yes, I did.",
+      "explanation": "Dùng \"did\" để trả lời ngắn gọn cho câu hỏi Yes/No với thì quá khứ đơn."
+    },
+    {
+      "id": 3,
+      "situation": "Bạn muốn biết bạn mình đã xem bộ phim đó chưa.",
+      "question": "Did you watch the new film?",
+      "answers": [
+        "No, I don't watch.",
+        "No, I didn't watch.",
+        "No, I didn't.",
+        "No, I not watch."
+      ],
+      "correct": "No, I didn't.",
+      "explanation": "Dùng \"didn't\" để trả lời ngắn gọn phủ định cho câu hỏi Yes/No với thì quá khứ đơn."
+    },
+    {
+      "id": 4,
+      "situation": "Bạn kể rằng bạn đã thăm ông bà vào cuối tuần trước.",
+      "question": "Who did you visit last weekend?",
+      "answers": [
+        "I visit my grandparents.",
+        "I visited my grandparents.",
+        "I am visiting my grandparents.",
+        "I will visit my grandparents."
+      ],
+      "correct": "I visited my grandparents.",
+      "explanation": "Câu hỏi dùng thì quá khứ đơn \"did\", cần trả lời bằng thì quá khứ đơn \"visited\"."
+    },
+    {
+      "id": 5,
+      "situation": "Bạn hỏi bạn mình đã nấu món gì cho bữa tối.",
+      "question": "What did you cook for dinner?",
+      "answers": [
+        "I cook pasta.",
+        "I cooked pasta.",
+        "I am cooking pasta.",
+        "I will cook pasta."
+      ],
+      "correct": "I cooked pasta.",
+      "explanation": "Câu hỏi dùng thì quá khứ đơn \"did\", cần trả lời bằng thì quá khứ đơn \"cooked\"."
+    },
+    {
+      "id": 6,
+      "situation": "Bạn muốn hỏi bạn mình về việc học bài cho bài kiểm tra.",
+      "question": "Did you study for the test?",
+      "answers": [
+        "Yes, I study.",
+        "Yes, I am studying.",
+        "Yes, I did.",
+        "Yes, I will study."
+      ],
+      "correct": "Yes, I did.",
+      "explanation": "Dùng \"did\" để trả lời ngắn gọn khẳng định cho câu hỏi Yes/No với thì quá khứ đơn."
+    },
+    {
+      "id": 7,
+      "situation": "Bạn thấy một bức tranh đẹp và hỏi ai đã vẽ nó.",
+      "question": "Who painted this beautiful picture?",
+      "answers": [
+        "My sister paint it.",
+        "My sister painted it.",
+        "My sister is painting it.",
+        "My sister will paint it."
+      ],
+      "correct": "My sister painted it.",
+      "explanation": "Câu hỏi ở thì quá khứ đơn, cần trả lời bằng thì quá khứ đơn \"painted\"."
+    },
+    {
+      "id": 8,
+      "situation": "Bạn muốn biết bạn mình đã đi đâu vào kỳ nghỉ hè năm ngoái.",
+      "question": "Where did you travel last summer?",
+      "answers": [
+        "I travel to Spain.",
+        "I am travelling to Spain.",
+        "I travelled to Spain.",
+        "I will travel to Spain."
+      ],
+      "correct": "I travelled to Spain.",
+      "explanation": "Câu hỏi dùng thì quá khứ đơn \"did\", cần trả lời bằng thì quá khứ đơn \"travelled\"."
+    },
+    {
+      "id": 9,
+      "situation": "Bạn hỏi bạn mình đã nói chuyện với ai ở bữa tiệc.",
+      "question": "Who did you talk to at the party?",
+      "answers": [
+        "I talk to Mary.",
+        "I talked to Mary.",
+        "I am talking to Mary.",
+        "I will talk to Mary."
+      ],
+      "correct": "I talked to Mary.",
+      "explanation": "Câu hỏi dùng thì quá khứ đơn \"did\", cần trả lời bằng thì quá khứ đơn \"talked\"."
+    },
+    {
+      "id": 10,
+      "situation": "Bạn hỏi bạn mình có vui không sau khi xem bộ phim.",
+      "question": "Did you enjoy the film?",
+      "answers": [
+        "Yes, I enjoy.",
+        "Yes, I enjoyed.",
+        "Yes, I am enjoying.",
+        "Yes, I do."
+      ],
+      "correct": "Yes, I enjoyed.",
+      "explanation": "Câu hỏi dùng thì quá khứ đơn \"did\", cần trả lời bằng thì quá khứ đơn \"enjoyed\"."
+    },
+    {
+      "id": 11,
+      "situation": "Bạn hỏi bạn mình đã làm gì khi trời mưa hôm qua.",
+      "question": "What did you do when it rained yesterday?",
+      "answers": [
+        "I played indoors.",
+        "I play indoors.",
+        "I am playing indoors.",
+        "I will play indoors."
+      ],
+      "correct": "I played indoors.",
+      "explanation": "Câu hỏi dùng thì quá khứ đơn \"did\", cần trả lời bằng thì quá khứ đơn \"played\"."
+    },
+    {
+      "id": 12,
+      "situation": "Bạn hỏi bạn mình đã giúp đỡ ai đó chưa.",
+      "question": "Did you help your friend?",
+      "answers": [
+        "No, I don't help.",
+        "No, I didn't help.",
+        "No, I didn't.",
+        "No, I not help."
+      ],
+      "correct": "No, I didn't.",
+      "explanation": "Dùng \"didn't\" để trả lời ngắn gọn phủ định cho câu hỏi Yes/No với thì quá khứ đơn."
+    },
+    {
+      "id": 13,
+      "situation": "Bạn hỏi bạn mình đã sắp xếp lại tủ quần áo của họ chưa.",
+      "question": "Did you tidy your wardrobe?",
+      "answers": [
+        "Yes, I tidied.",
+        "Yes, I did.",
+        "Yes, I tidy.",
+        "Yes, I am tidying."
+      ],
+      "correct": "Yes, I did.",
+      "explanation": "Dùng \"did\" để trả lời ngắn gọn khẳng định cho câu hỏi Yes/No với thì quá khứ đơn."
+    },
+    {
+      "id": 14,
+      "situation": "Bạn hỏi bạn mình có mua sắm nhiều không.",
+      "question": "Did you shop a lot?",
+      "answers": [
+        "No, I don't shop.",
+        "No, I didn't.",
+        "No, I didn't shop.",
+        "No, I not shop."
+      ],
+      "correct": "No, I didn't.",
+      "explanation": "Dùng \"didn't\" để trả lời ngắn gọn phủ định cho câu hỏi Yes/No với thì quá khứ đơn."
+    },
+    {
+      "id": 15,
+      "situation": "Bạn muốn biết bạn mình đã gọi điện cho mẹ chưa.",
+      "question": "Did you call your mum?",
+      "answers": [
+        "Yes, I call.",
+        "Yes, I am calling.",
+        "Yes, I called.",
+        "Yes, I did."
+      ],
+      "correct": "Yes, I did.",
+      "explanation": "Dùng \"did\" để trả lời ngắn gọn khẳng định cho câu hỏi Yes/No với thì quá khứ đơn."
+    }
+  ]
+}

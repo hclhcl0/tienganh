@@ -1,0 +1,764 @@
+{
+  "unit_id": 103,
+  "unit_title": "Progress Test 3 (Units 9-12)",
+  "type": "revision",
+  "emoji": "🏁",
+  "color": "from-purple-500 to-indigo-600",
+  "vocabulary": [
+    {
+      "word": "morning",
+      "meaning": "buổi sáng",
+      "phonetic": "/ˈmɔːrnɪŋ/",
+      "pronunciation_guide": "moóc-ning"
+    },
+    {
+      "word": "afternoon",
+      "meaning": "buổi chiều",
+      "phonetic": "/ˌæftərˈnuːn/",
+      "pronunciation_guide": "af-tờ-nun"
+    },
+    {
+      "word": "evening",
+      "meaning": "buổi tối",
+      "phonetic": "/ˈiːvnɪŋ/",
+      "pronunciation_guide": "ív-ning"
+    },
+    {
+      "word": "night",
+      "meaning": "đêm",
+      "phonetic": "/naɪt/",
+      "pronunciation_guide": "nai-t"
+    },
+    {
+      "word": "o'clock",
+      "meaning": "giờ (dùng với số)",
+      "phonetic": "/əˈklɒk/",
+      "pronunciation_guide": "ơ-klóc"
+    },
+    {
+      "word": "summer",
+      "meaning": "mùa hè",
+      "phonetic": "/ˈsʌmər/",
+      "pronunciation_guide": "săm-mờ"
+    },
+    {
+      "word": "winter",
+      "meaning": "mùa đông",
+      "phonetic": "/ˈwɪntər/",
+      "pronunciation_guide": "uin-tờ"
+    },
+    {
+      "word": "weekend",
+      "meaning": "cuối tuần",
+      "phonetic": "/ˌwiːkˈɛnd/",
+      "pronunciation_guide": "uík-en-d"
+    },
+    {
+      "word": "much",
+      "meaning": "nhiều (không đếm được)",
+      "phonetic": "/mʌtʃ/",
+      "pronunciation_guide": "mă-ch"
+    },
+    {
+      "word": "many",
+      "meaning": "nhiều (đếm được)",
+      "phonetic": "/ˈmɛni/",
+      "pronunciation_guide": "men-ni"
+    },
+    {
+      "word": "bread",
+      "meaning": "bánh mì",
+      "phonetic": "/brɛd/",
+      "pronunciation_guide": "bred"
+    },
+    {
+      "word": "milk",
+      "meaning": "sữa",
+      "phonetic": "/mɪlk/",
+      "pronunciation_guide": "mil-k"
+    },
+    {
+      "word": "cheese",
+      "meaning": "phô mai",
+      "phonetic": "/tʃiːz/",
+      "pronunciation_guide": "chi-z"
+    },
+    {
+      "word": "apples",
+      "meaning": "quả táo",
+      "phonetic": "/ˈæpəlz/",
+      "pronunciation_guide": "ap-pờl-z"
+    },
+    {
+      "word": "oranges",
+      "meaning": "quả cam",
+      "phonetic": "/ˈɒrɪndʒɪz/",
+      "pronunciation_guide": "o-rìn-jìz"
+    },
+    {
+      "word": "juice",
+      "meaning": "nước ép",
+      "phonetic": "/dʒuːs/",
+      "pronunciation_guide": "ju-s"
+    },
+    {
+      "word": "butter",
+      "meaning": "bơ",
+      "phonetic": "/ˈbʌtər/",
+      "pronunciation_guide": "băt-tờ"
+    },
+    {
+      "word": "biscuits",
+      "meaning": "bánh quy",
+      "phonetic": "/ˈbɪskɪts/",
+      "pronunciation_guide": "bís-kìt-s"
+    },
+    {
+      "word": "potatoes",
+      "meaning": "khoai tây",
+      "phonetic": "/pəˈteɪtoʊz/",
+      "pronunciation_guide": "pờ-tây-tâu-z"
+    },
+    {
+      "word": "love",
+      "meaning": "yêu, rất thích",
+      "phonetic": "/lʌv/",
+      "pronunciation_guide": "lăv"
+    },
+    {
+      "word": "hate",
+      "meaning": "ghét",
+      "phonetic": "/heɪt/",
+      "pronunciation_guide": "hây-t"
+    },
+    {
+      "word": "want",
+      "meaning": "muốn",
+      "phonetic": "/wɒnt/",
+      "pronunciation_guide": "won-t"
+    },
+    {
+      "word": "swim",
+      "meaning": "bơi",
+      "phonetic": "/swɪm/",
+      "pronunciation_guide": "suìm"
+    },
+    {
+      "word": "play",
+      "meaning": "chơi",
+      "phonetic": "/pleɪ/",
+      "pronunciation_guide": "plây"
+    },
+    {
+      "word": "read",
+      "meaning": "đọc",
+      "phonetic": "/riːd/",
+      "pronunciation_guide": "rì-d"
+    }
+  ],
+  "grammar": {
+    "structure": "Tổng hợp ngữ pháp ôn tập từ Units 9-12 bao gồm:\n- **Giới từ chỉ thời gian (Prepositions of Time - in, on, at)**: `in` dùng cho buổi (morning, afternoon, evening), tháng, mùa, năm; `on` dùng cho ngày trong tuần, ngày cụ thể; `at` dùng cho giờ cụ thể, noon, night, midnight, weekend.\n- **Từ hạn định số lượng (Quantifiers - How much/How many, some/any)**: `How much` dùng cho danh từ không đếm được (uncountable nouns); `How many` dùng cho danh từ đếm được số nhiều (plural countable nouns). `Some` dùng trong câu khẳng định, `any` dùng trong câu phủ định và nghi vấn.\n- **Tương lai gần (Be going to)**: Diễn tả kế hoạch, dự định trong tương lai, hoặc dự đoán dựa trên bằng chứng hiện tại (vd: Look at the grey clouds. It is going to rain tonight.).\n- **Động từ chỉ sở thích/mong muốn (Verbs of Preference & Want)**: Các động từ `like`, `love`, `hate` theo sau bởi V-ing. Động từ `want` theo sau bởi to-V.",
+    "examples": [
+      "I go to school at 8 o'clock in the morning.",
+      "My birthday is on March 25th.",
+      "How much milk do you want?",
+      "How many apples are there?",
+      "I am going to visit my friends tomorrow.",
+      "She loves swimming in the sea.",
+      "He wants to buy a new computer."
+    ]
+  },
+  "quiz_questions": [
+    {
+      "id": 1,
+      "question": "It sometimes snows ___ winter.",
+      "options": [
+        "in",
+        "at",
+        "on",
+        "for"
+      ],
+      "correct": "in",
+      "explanation": "Sử dụng 'in' với các mùa trong năm."
+    },
+    {
+      "id": 2,
+      "question": "I have an English lesson ___ Monday morning.",
+      "options": [
+        "in",
+        "at",
+        "on",
+        "by"
+      ],
+      "correct": "on",
+      "explanation": "Sử dụng 'on' với các ngày trong tuần và buổi của ngày cụ thể."
+    },
+    {
+      "id": 3,
+      "question": "The boys eat lunch ___ noon.",
+      "options": [
+        "in",
+        "at",
+        "on",
+        "for"
+      ],
+      "correct": "at",
+      "explanation": "Sử dụng 'at' với 'noon' (trưa)."
+    },
+    {
+      "id": 4,
+      "question": "My favourite programme is ___ half past seven.",
+      "options": [
+        "in",
+        "at",
+        "on",
+        "to"
+      ],
+      "correct": "at",
+      "explanation": "Sử dụng 'at' với thời gian cụ thể."
+    },
+    {
+      "id": 5,
+      "question": "I often watch TV ___ the evening.",
+      "options": [
+        "in",
+        "at",
+        "on",
+        "for"
+      ],
+      "correct": "in",
+      "explanation": "Sử dụng 'in' với 'the evening'."
+    },
+    {
+      "id": 6,
+      "question": "We go to bed ___ 8 o’clock.",
+      "options": [
+        "in",
+        "at",
+        "on",
+        "to"
+      ],
+      "correct": "at",
+      "explanation": "Sử dụng 'at' với thời gian cụ thể."
+    },
+    {
+      "id": 7,
+      "question": "Ben’s birthday is ___ April 4th.",
+      "options": [
+        "in",
+        "at",
+        "on",
+        "by"
+      ],
+      "correct": "on",
+      "explanation": "Sử dụng 'on' với ngày cụ thể trong tháng."
+    },
+    {
+      "id": 8,
+      "question": "We usually go to the beach ___ summer.",
+      "options": [
+        "in",
+        "at",
+        "on",
+        "for"
+      ],
+      "correct": "in",
+      "explanation": "Sử dụng 'in' với các mùa trong năm."
+    },
+    {
+      "id": 9,
+      "question": "How ___ ice cream is there?",
+      "options": [
+        "many",
+        "much",
+        "some",
+        "any"
+      ],
+      "correct": "much",
+      "explanation": "'Ice cream' là danh từ không đếm được, dùng 'How much'."
+    },
+    {
+      "id": 10,
+      "question": "She wants a ___ of cake.",
+      "options": [
+        "slice",
+        "jar",
+        "loaf",
+        "box"
+      ],
+      "correct": "loaf",
+      "explanation": "'Loaf' là đơn vị dùng cho bánh mì hoặc bánh kem lớn."
+    },
+    {
+      "id": 11,
+      "question": "Are there ___ tomatoes?",
+      "options": [
+        "some",
+        "any",
+        "much",
+        "many"
+      ],
+      "correct": "some",
+      "explanation": "Đây là câu hỏi tu từ hoặc mời, dùng 'some'. Nếu là câu hỏi thông thường sẽ dùng 'any'."
+    },
+    {
+      "id": 12,
+      "question": "There is ___ knife next to the plate.",
+      "options": [
+        "a",
+        "an",
+        "some",
+        "any"
+      ],
+      "correct": "an",
+      "explanation": "'Knife' là danh từ đếm được số ít bắt đầu bằng phụ âm, nhưng khi phát âm là /naɪf/ nên dùng 'an'."
+    },
+    {
+      "id": 13,
+      "question": "Mat is in the bedroom. He ___ his homework.",
+      "options": [
+        "does",
+        "is doing",
+        "doing",
+        "do"
+      ],
+      "correct": "is doing",
+      "explanation": "Hành động đang diễn ra tại thời điểm nói, dùng thì hiện tại tiếp diễn."
+    },
+    {
+      "id": 14,
+      "question": "He ___ some orange juice.",
+      "options": [
+        "drinks",
+        "is drinking",
+        "drink",
+        "drank"
+      ],
+      "correct": "is drinking",
+      "explanation": "Hành động đang diễn ra, dùng thì hiện tại tiếp diễn."
+    },
+    {
+      "id": 15,
+      "question": "Mat ___ playing computer games.",
+      "options": [
+        "like",
+        "likes",
+        "don't like",
+        "doesn't like"
+      ],
+      "correct": "doesn't like",
+      "explanation": "Diễn tả sở thích không thích, dùng 'doesn't like' vì Mat là ngôi thứ ba số ít."
+    },
+    {
+      "id": 16,
+      "question": "He ___ a lot of comics.",
+      "options": [
+        "read",
+        "reads",
+        "is reading",
+        "reading"
+      ],
+      "correct": "reads",
+      "explanation": "Diễn tả thói quen, sự thật hiển nhiên, dùng thì hiện tại đơn."
+    },
+    {
+      "id": 17,
+      "question": "He ___ to the shops every Friday.",
+      "options": [
+        "go",
+        "goes",
+        "is going",
+        "went"
+      ],
+      "correct": "goes",
+      "explanation": "Diễn tả thói quen lặp lại mỗi thứ Sáu, dùng thì hiện tại đơn."
+    }
+  ],
+  "scramble_sentences": [
+    {
+      "id": 1,
+      "words": [
+        "I",
+        "go",
+        "to",
+        "school",
+        "at",
+        "8",
+        "o'clock"
+      ],
+      "hint": "Tôi đi học lúc 8 giờ."
+    },
+    {
+      "id": 2,
+      "words": [
+        "How",
+        "much",
+        "bread",
+        "do",
+        "you",
+        "want",
+        "?"
+      ],
+      "hint": "Bạn muốn bao nhiêu bánh mì?"
+    },
+    {
+      "id": 3,
+      "words": [
+        "They",
+        "are",
+        "going",
+        "to",
+        "visit",
+        "their",
+        "grandparents"
+      ],
+      "hint": "Họ sẽ đi thăm ông bà của họ."
+    },
+    {
+      "id": 4,
+      "words": [
+        "She",
+        "likes",
+        "swimming",
+        "in",
+        "the",
+        "sea"
+      ],
+      "hint": "Cô ấy thích bơi lội ở biển."
+    },
+    {
+      "id": 5,
+      "words": [
+        "I",
+        "want",
+        "to",
+        "buy",
+        "a",
+        "new",
+        "computer"
+      ],
+      "hint": "Tôi muốn mua một chiếc máy tính mới."
+    },
+    {
+      "id": 6,
+      "words": [
+        "His",
+        "birthday",
+        "is",
+        "on",
+        "May",
+        "10th"
+      ],
+      "hint": "Sinh nhật của anh ấy là vào ngày 10 tháng 5."
+    },
+    {
+      "id": 7,
+      "words": [
+        "How",
+        "much",
+        "milk",
+        "is",
+        "there",
+        "?"
+      ],
+      "hint": "Có bao nhiêu sữa?"
+    },
+    {
+      "id": 8,
+      "words": [
+        "We",
+        "are",
+        "going",
+        "to",
+        "play",
+        "football",
+        "tomorrow"
+      ],
+      "hint": "Chúng tôi sẽ chơi bóng đá vào ngày mai."
+    },
+    {
+      "id": 9,
+      "words": [
+        "I",
+        "love",
+        "reading",
+        "new",
+        "books"
+      ],
+      "hint": "Tôi thích đọc sách mới."
+    },
+    {
+      "id": 10,
+      "words": [
+        "I",
+        "don't",
+        "like",
+        "to",
+        "get",
+        "up",
+        "early"
+      ],
+      "hint": "Tôi không thích dậy sớm."
+    },
+    {
+      "id": 11,
+      "words": [
+        "They",
+        "usually",
+        "sleep",
+        "at",
+        "night"
+      ],
+      "hint": "Họ thường ngủ vào buổi tối."
+    },
+    {
+      "id": 12,
+      "words": [
+        "How",
+        "many",
+        "pencils",
+        "have",
+        "you",
+        "got",
+        "?"
+      ],
+      "hint": "Bạn có bao nhiêu bút chì?"
+    },
+    {
+      "id": 13,
+      "words": [
+        "Is",
+        "it",
+        "going",
+        "to",
+        "rain",
+        "today",
+        "?"
+      ],
+      "hint": "Hôm nay trời sẽ mưa chứ?"
+    },
+    {
+      "id": 14,
+      "words": [
+        "Does",
+        "he",
+        "hate",
+        "playing",
+        "computer",
+        "games",
+        "?"
+      ],
+      "hint": "Anh ấy có ghét chơi trò chơi điện tử không?"
+    },
+    {
+      "id": 15,
+      "words": [
+        "I",
+        "want",
+        "to",
+        "learn",
+        "a",
+        "new",
+        "language"
+      ],
+      "hint": "Tôi muốn học một ngôn ngữ mới."
+    }
+  ],
+  "qa_questions": [
+    {
+      "id": 1,
+      "situation": "Bạn muốn hỏi bạn mình về kế hoạch cuối tuần.",
+      "question": "What are you going to do this weekend?",
+      "answers": [
+        "I'm going to visit my grandparents.",
+        "I visited my grandparents.",
+        "I visit my grandparents.",
+        "I will visit my grandparents."
+      ],
+      "correct": "I'm going to visit my grandparents.",
+      "explanation": "Sử dụng 'be going to' để hỏi về kế hoạch hoặc dự định."
+    },
+    {
+      "id": 2,
+      "situation": "Bạn đang đói và muốn hỏi còn bao nhiêu bánh quy.",
+      "question": "How many biscuits are there?",
+      "answers": [
+        "There is much.",
+        "There are a lot.",
+        "There is a lot.",
+        "There are much."
+      ],
+      "correct": "There are a lot.",
+      "explanation": "'Biscuits' là danh từ đếm được số nhiều, dùng 'How many' và 'a lot' để trả lời."
+    },
+    {
+      "id": 3,
+      "situation": "Bạn muốn biết liệu bạn mình có thích bơi lội không.",
+      "question": "Do you like swimming?",
+      "answers": [
+        "Yes, I like swim.",
+        "Yes, I love it!",
+        "No, I don't like.",
+        "Yes, I like to swim."
+      ],
+      "correct": "Yes, I love it!",
+      "explanation": "Diễn tả sở thích với 'like/love + V-ing'."
+    },
+    {
+      "id": 4,
+      "situation": "Bạn muốn biết bạn mình sẽ làm gì vào buổi tối nay.",
+      "question": "What are you going to do this evening?",
+      "answers": [
+        "I'm going to watch a film.",
+        "I watch a film.",
+        "I watched a film.",
+        "I will watch a film."
+      ],
+      "correct": "I'm going to watch a film.",
+      "explanation": "Sử dụng 'be going to' để hỏi về kế hoạch cho buổi tối."
+    },
+    {
+      "id": 5,
+      "situation": "Bạn thấy một chai sữa trống và muốn biết còn bao nhiêu sữa.",
+      "question": "How much milk is there?",
+      "answers": [
+        "There is much.",
+        "There isn't many.",
+        "There isn't much left.",
+        "There are a lot."
+      ],
+      "correct": "There isn't much left.",
+      "explanation": "'Milk' là danh từ không đếm được, dùng 'How much' và 'not much'."
+    },
+    {
+      "id": 6,
+      "situation": "Bạn muốn hỏi bạn mình ghét làm việc nhà không.",
+      "question": "Do you hate doing housework?",
+      "answers": [
+        "Yes, I hate it!",
+        "Yes, I hate do it.",
+        "No, I don't hate.",
+        "Yes, I hate do housework."
+      ],
+      "correct": "Yes, I hate it!",
+      "explanation": "Diễn tả sự không thích với 'hate + V-ing'."
+    },
+    {
+      "id": 7,
+      "situation": "Bạn thấy trời nhiều mây và muốn hỏi liệu trời có mưa không.",
+      "question": "Is it going to rain?",
+      "answers": [
+        "Yes, it rains.",
+        "No, it won't.",
+        "Yes, I think so.",
+        "No, I don't think."
+      ],
+      "correct": "Yes, I think so.",
+      "explanation": "Dự đoán dựa trên bằng chứng, dùng 'be going to'."
+    },
+    {
+      "id": 8,
+      "situation": "Bạn muốn biết bạn mình muốn ăn gì cho bữa tối.",
+      "question": "What do you want to eat for dinner?",
+      "answers": [
+        "I want eat pasta.",
+        "I want to eat pasta.",
+        "I want eating pasta.",
+        "I wanting to eat pasta."
+      ],
+      "correct": "I want to eat pasta.",
+      "explanation": "Diễn tả mong muốn với 'want to + V'."
+    },
+    {
+      "id": 9,
+      "situation": "Bạn muốn hỏi bạn mình có thích đọc sách không.",
+      "question": "Do you like reading books?",
+      "answers": [
+        "Yes, I like read.",
+        "No, I prefer watching TV.",
+        "Yes, I like reading.",
+        "No, I don't like reading."
+      ],
+      "correct": "No, I prefer watching TV.",
+      "explanation": "Hỏi về sở thích với 'like + V-ing'."
+    },
+    {
+      "id": 10,
+      "situation": "Bạn đang lên kế hoạch đi dã ngoại vào Chủ Nhật và muốn hỏi liệu bạn mình có muốn đi cùng không.",
+      "question": "Are you going to come to the picnic on Sunday?",
+      "answers": [
+        "Yes, I'd love to!",
+        "No, I'm not going to.",
+        "Yes, I come.",
+        "No, I don't come."
+      ],
+      "correct": "Yes, I'd love to!",
+      "explanation": "Hỏi về kế hoạch và cách chấp nhận lời mời."
+    },
+    {
+      "id": 11,
+      "situation": "Bạn muốn hỏi còn bao nhiêu đường trong hộp.",
+      "question": "How much sugar is there?",
+      "answers": [
+        "There are a lot.",
+        "There's not much left.",
+        "There isn't many.",
+        "There is many left."
+      ],
+      "correct": "There's not much left.",
+      "explanation": "'Sugar' là danh từ không đếm được, dùng 'How much'."
+    },
+    {
+      "id": 12,
+      "situation": "Bạn muốn hỏi bạn mình có thích chơi thể thao không.",
+      "question": "Do you love playing sports?",
+      "answers": [
+        "Yes, I play football every day.",
+        "No, I love not playing.",
+        "Yes, I love play sports.",
+        "No, I don't love play sports."
+      ],
+      "correct": "Yes, I play football every day.",
+      "explanation": "Diễn tả sở thích mạnh với 'love + V-ing'."
+    },
+    {
+      "id": 13,
+      "situation": "Bạn muốn biết bạn mình có dự định dọn dẹp phòng vào cuối tuần không.",
+      "question": "Are you going to clean your room this weekend?",
+      "answers": [
+        "Yes, I do.",
+        "No, I don't want to.",
+        "Yes, I'm cleaning.",
+        "No, I'm not cleaning."
+      ],
+      "correct": "No, I don't want to.",
+      "explanation": "Hỏi về dự định trong tương lai gần với 'be going to'."
+    },
+    {
+      "id": 14,
+      "situation": "Bạn muốn hỏi bạn mình có muốn đi xem phim vào tối nay không.",
+      "question": "Do you want to go to the cinema tonight?",
+      "answers": [
+        "Yes, that sounds great!",
+        "No, I don't want go.",
+        "Yes, I want to go.",
+        "No, I don't wanting to go."
+      ],
+      "correct": "Yes, that sounds great!",
+      "explanation": "Hỏi về mong muốn với 'want to + V'."
+    },
+    {
+      "id": 15,
+      "situation": "Bạn muốn hỏi sinh nhật của bạn mình là khi nào.",
+      "question": "When is your birthday?",
+      "answers": [
+        "It's in December.",
+        "It's on December.",
+        "It's at December.",
+        "It's for December."
+      ],
+      "correct": "It's in December.",
+      "explanation": "Sử dụng 'in' với tháng."
+    }
+  ]
+}

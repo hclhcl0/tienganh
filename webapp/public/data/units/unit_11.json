@@ -1,0 +1,977 @@
+{
+  "unit_id": 11,
+  "unit_title": "'Be going to'",
+  "emoji": "🗺️",
+  "color": "from-violet-400 to-purple-600",
+  "vocabulary": [
+    {
+      "word": "radio",
+      "meaning": "Đài radio",
+      "phonetic": "/ˈreɪdiəʊ/",
+      "pronunciation_guide": "ra-đi-ô"
+    },
+    {
+      "word": "fall",
+      "meaning": "Ngã, rơi",
+      "phonetic": "/fɔːl/",
+      "pronunciation_guide": "pho-ôl"
+    },
+    {
+      "word": "basketball",
+      "meaning": "Bóng rổ",
+      "phonetic": "/ˈbɑːskɪtbɔːl/",
+      "pronunciation_guide": "bá-skit-bóol"
+    },
+    {
+      "word": "cake",
+      "meaning": "Bánh ngọt",
+      "phonetic": "/keɪk/",
+      "pronunciation_guide": "kây-k"
+    },
+    {
+      "word": "rain",
+      "meaning": "Mưa (động từ hoặc danh từ)",
+      "phonetic": "/reɪn/",
+      "pronunciation_guide": "rây-n"
+    },
+    {
+      "word": "tennis",
+      "meaning": "Quần vợt",
+      "phonetic": "/ˈtenɪs/",
+      "pronunciation_guide": "te-nít"
+    },
+    {
+      "word": "climb",
+      "meaning": "Trèo, leo",
+      "phonetic": "/klaɪm/",
+      "pronunciation_guide": "klaym"
+    },
+    {
+      "word": "tree",
+      "meaning": "Cây",
+      "phonetic": "/triː/",
+      "pronunciation_guide": "tri"
+    },
+    {
+      "word": "wash",
+      "meaning": "Rửa",
+      "phonetic": "/wɒʃ/",
+      "pronunciation_guide": "wósh"
+    },
+    {
+      "word": "dishes",
+      "meaning": "Bát đĩa",
+      "phonetic": "/ˈdɪʃɪz/",
+      "pronunciation_guide": "dí-shiz"
+    },
+    {
+      "word": "post",
+      "meaning": "Gửi (thư)",
+      "phonetic": "/pəʊst/",
+      "pronunciation_guide": "pô-st"
+    },
+    {
+      "word": "letter",
+      "meaning": "Lá thư",
+      "phonetic": "/ˈletə(r)/",
+      "pronunciation_guide": "le-tờ"
+    },
+    {
+      "word": "sleep",
+      "meaning": "Ngủ",
+      "phonetic": "/sliːp/",
+      "pronunciation_guide": "sliip"
+    },
+    {
+      "word": "homework",
+      "meaning": "Bài tập về nhà",
+      "phonetic": "/ˈhəʊmwɜːk/",
+      "pronunciation_guide": "hô-m-wờk"
+    },
+    {
+      "word": "spend",
+      "meaning": "Dành, tiêu (thời gian, tiền)",
+      "phonetic": "/spend/",
+      "pronunciation_guide": "spen-đ"
+    },
+    {
+      "word": "visit",
+      "meaning": "Thăm",
+      "phonetic": "/ˈvɪzɪt/",
+      "pronunciation_guide": "ví-zịt"
+    },
+    {
+      "word": "stay",
+      "meaning": "Ở lại",
+      "phonetic": "/steɪ/",
+      "pronunciation_guide": "stây"
+    },
+    {
+      "word": "travel",
+      "meaning": "Đi du lịch",
+      "phonetic": "/ˈtrævl/",
+      "pronunciation_guide": "trá-vồ"
+    },
+    {
+      "word": "buy",
+      "meaning": "Mua",
+      "phonetic": "/baɪ/",
+      "pronunciation_guide": "bay"
+    },
+    {
+      "word": "see",
+      "meaning": "Nhìn, xem",
+      "phonetic": "/siː/",
+      "pronunciation_guide": "sii"
+    },
+    {
+      "word": "autograph",
+      "meaning": "Chữ ký",
+      "phonetic": "/ˈɔːtəɡrɑːf/",
+      "pronunciation_guide": "óo-tơ-gráaf"
+    },
+    {
+      "word": "teacher",
+      "meaning": "Giáo viên",
+      "phonetic": "/ˈtiːtʃə(r)/",
+      "pronunciation_guide": "tii-chờ"
+    },
+    {
+      "word": "doctor",
+      "meaning": "Bác sĩ",
+      "phonetic": "/ˈdɒktə(r)/",
+      "pronunciation_guide": "đók-tờ"
+    },
+    {
+      "word": "singer",
+      "meaning": "Ca sĩ",
+      "phonetic": "/ˈsɪŋə(r)/",
+      "pronunciation_guide": "sín-gờ"
+    },
+    {
+      "word": "football player",
+      "meaning": "Cầu thủ bóng đá",
+      "phonetic": "/ˈfʊtbɔːl ˈpleɪə(r)/",
+      "pronunciation_guide": "fút-bóol plây-ờ"
+    },
+    {
+      "word": "meet",
+      "meaning": "Gặp gỡ",
+      "phonetic": "/miːt/",
+      "pronunciation_guide": "miit"
+    },
+    {
+      "word": "grandma",
+      "meaning": "Bà",
+      "phonetic": "/ˈɡrænmɑː/",
+      "pronunciation_guide": "gren-ma"
+    },
+    {
+      "word": "theatre",
+      "meaning": "Nhà hát",
+      "phonetic": "/ˈθiːətə(r)/",
+      "pronunciation_guide": "thii-ơ-tờ"
+    },
+    {
+      "word": "dinner",
+      "meaning": "Bữa tối",
+      "phonetic": "/ˈdɪnə(r)/",
+      "pronunciation_guide": "đin-nờ"
+    },
+    {
+      "word": "friends",
+      "meaning": "Bạn bè",
+      "phonetic": "/frendz/",
+      "pronunciation_guide": "fren-dz"
+    }
+  ],
+  "grammar": {
+    "structure": "1. Cấu trúc của 'Be going to' (dùng để diễn tả kế hoạch, ý định hoặc dự đoán có bằng chứng):\n   - Khẳng định: Chủ ngữ (S) + am/is/are + going to + động từ nguyên thể (V-inf)\n     Ví dụ: I am going to play football. (Tôi sẽ chơi bóng đá.)\n   - Phủ định: Chủ ngữ (S) + am/is/are + not + going to + động từ nguyên thể (V-inf)\n     Ví dụ: She is not going to visit her grandma. (Cô ấy sẽ không thăm bà của mình.)\n   - Nghi vấn: Am/Is/Are + Chủ ngữ (S) + going to + động từ nguyên thể (V-inf)?\n     Ví dụ: Are you going to buy new shoes? (Bạn sẽ mua giày mới chứ?)\n   - Câu trả lời ngắn:\n     Yes, I am. / No, I'm not.\n     Yes, you are. / No, you aren't.\n     Yes, he/she/it is. / No, he/she/it isn't.\n     Yes, we/you/they are. / No, we/you/they aren't.\n\n2. Cách dùng:\n   - Để nói về các kế hoạch hoặc ý định đã được quyết định trong tương lai.\n     Ví dụ: We are going to travel to France next summer. (Chúng tôi sẽ đi du lịch Pháp vào mùa hè tới.)\n   - Khi có bằng chứng rõ ràng cho thấy điều gì đó sắp xảy ra trong tương lai.\n     Ví dụ: Look at the grey clouds. It is going to rain tonight. (Nhìn những đám mây đen kìa. Trời sẽ mưa tối nay.)",
+    "examples": [
+      "I am going to buy a small Japanese radio.",
+      "We are going to travel to France next summer.",
+      "Look at the grey clouds. It is going to rain tonight.",
+      "John isn't going to play tennis.",
+      "Are you going to visit the Statue of Liberty?",
+      "He is going to be a doctor.",
+      "They are going to play football this afternoon."
+    ]
+  },
+  "listening_passages": [
+    {
+      "id": 1,
+      "title": "My Weekend Plans",
+      "emoji": "🏞️",
+      "color": "from-emerald-400 to-teal-600",
+      "sentences": [
+        "Hello everyone! I’m so excited about my plans for the weekend.",
+        "On Saturday morning, I am going to visit my grandma.",
+        "She lives near the park.",
+        "After that, my sister and I are going to play tennis together.",
+        "We both love sports!",
+        "In the afternoon, we are going to make a big chocolate cake.",
+        "It’s for my mum’s birthday party on Sunday.",
+        "On Sunday morning, my dad is going to wash his car.",
+        "He always washes it on Sundays.",
+        "Then, we are all going to go to the park for a picnic.",
+        "We are going to eat the cake there!",
+        "In the evening, we are going to watch a movie at home.",
+        "It’s going to be a very fun weekend!"
+      ],
+      "questions": [
+        {
+          "id": 1,
+          "type": "mc",
+          "question": "What is the speaker going to do on Saturday morning?",
+          "correct": "Visit grandma",
+          "options": [
+            "Go to the cinema",
+            "Visit grandma",
+            "Play basketball",
+            "Clean the house"
+          ]
+        },
+        {
+          "id": 2,
+          "type": "tf",
+          "question": "Are the speaker and her sister going to play tennis?",
+          "correct": "true",
+          "options": []
+        },
+        {
+          "id": 3,
+          "type": "mc",
+          "question": "What are they going to make on Saturday afternoon?",
+          "correct": "A chocolate cake",
+          "options": [
+            "A sandwich",
+            "A pizza",
+            "A chocolate cake",
+            "Some cookies"
+          ]
+        },
+        {
+          "id": 4,
+          "type": "mc",
+          "question": "Who is the cake for?",
+          "correct": "Her mum",
+          "options": [
+            "Her dad",
+            "Her sister",
+            "Her mum",
+            "Her grandma"
+          ]
+        },
+        {
+          "id": 5,
+          "type": "tf",
+          "question": "Is her dad going to wash his car on Saturday?",
+          "correct": "false",
+          "options": []
+        },
+        {
+          "id": 6,
+          "type": "mc",
+          "question": "Where are they going for a picnic on Sunday?",
+          "correct": "In the park",
+          "options": [
+            "At home",
+            "At the beach",
+            "In the park",
+            "At the museum"
+          ]
+        },
+        {
+          "id": 7,
+          "type": "tf",
+          "question": "Are they going to watch a movie at the theatre on Sunday evening?",
+          "correct": "false",
+          "options": []
+        },
+        {
+          "id": 8,
+          "type": "tf",
+          "question": "The speaker loves sports.",
+          "correct": "true",
+          "options": []
+        },
+        {
+          "id": 9,
+          "type": "tf",
+          "question": "The family is going to eat the cake at home.",
+          "correct": "false",
+          "options": []
+        },
+        {
+          "id": 10,
+          "type": "tf",
+          "question": "Is it going to be a fun weekend?",
+          "correct": "true",
+          "options": []
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "Alex's Exciting Week",
+      "emoji": "🥳",
+      "color": "from-sky-400 to-blue-600",
+      "sentences": [
+        "Alex has a busy week ahead!",
+        "On Monday, he is going to meet his friend, Ben.",
+        "They are going to buy new shoes together.",
+        "On Tuesday, Alex is going to visit the museum.",
+        "He loves old things!",
+        "Later that day, he is going to help his dad clean the house.",
+        "On Wednesday, Alex is going to play football with his team.",
+        "They are going to practice at the local park.",
+        "On Thursday, he is going to have dinner with his family at a new restaurant.",
+        "On Friday, Alex is going to go to a concert with his sister.",
+        "They are both going to listen to their favorite singer.",
+        "On Saturday, Alex is going to relax at home.",
+        "He is not going to do much!"
+      ],
+      "questions": [
+        {
+          "id": 1,
+          "type": "mc",
+          "question": "Who is Alex going to meet on Monday?",
+          "correct": "His friend Ben",
+          "options": [
+            "His sister",
+            "His grandma",
+            "His friend Ben",
+            "His teacher"
+          ]
+        },
+        {
+          "id": 2,
+          "type": "tf",
+          "question": "Are they going to buy new books?",
+          "correct": "false",
+          "options": []
+        },
+        {
+          "id": 3,
+          "type": "mc",
+          "question": "What is Alex going to do on Tuesday?",
+          "correct": "Visit the museum",
+          "options": [
+            "Visit the zoo",
+            "Visit the museum",
+            "Go swimming",
+            "Play tennis"
+          ]
+        },
+        {
+          "id": 4,
+          "type": "tf",
+          "question": "Is Alex going to play basketball on Wednesday?",
+          "correct": "false",
+          "options": []
+        },
+        {
+          "id": 5,
+          "type": "mc",
+          "question": "Where are they going to practice football?",
+          "correct": "At the local park",
+          "options": [
+            "At school",
+            "At the local park",
+            "At home",
+            "At the stadium"
+          ]
+        },
+        {
+          "id": 6,
+          "type": "tf",
+          "question": "Is Alex going to have dinner at home on Thursday?",
+          "correct": "false",
+          "options": []
+        },
+        {
+          "id": 7,
+          "type": "mc",
+          "question": "Who is Alex going to go to a concert with on Friday?",
+          "correct": "His sister",
+          "options": [
+            "His dad",
+            "His mum",
+            "His sister",
+            "His friends"
+          ]
+        },
+        {
+          "id": 8,
+          "type": "tf",
+          "question": "Are Alex and his sister going to sing at the concert?",
+          "correct": "false",
+          "options": []
+        },
+        {
+          "id": 9,
+          "type": "mc",
+          "question": "What is Alex going to do on Saturday?",
+          "correct": "Relax at home",
+          "options": [
+            "Relax at home",
+            "Play sports",
+            "Visit friends",
+            "Go shopping"
+          ]
+        },
+        {
+          "id": 10,
+          "type": "tf",
+          "question": "Alex has a busy week.",
+          "correct": "true",
+          "options": []
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "What to Do on a Rainy Day?",
+      "emoji": "🌧️",
+      "color": "from-pink-500 to-rose-600",
+      "sentences": [
+        "Oh no, look at the grey clouds! It is going to rain today.",
+        "My brother and I are going to stay at home this afternoon.",
+        "We are not going to play outside.",
+        "First, I am going to read my new book.",
+        "It’s a very interesting story.",
+        "My brother is going to do his homework.",
+        "He has a lot of math problems.",
+        "Later, we are going to watch TV together.",
+        "We are going to see a funny cartoon.",
+        "Then, my mum is going to make some delicious popcorn for us.",
+        "We are going to eat it while watching the show.",
+        "In the evening, we are going to play board games with our parents.",
+        "It’s going to be a fun rainy day inside!"
+      ],
+      "questions": [
+        {
+          "id": 1,
+          "type": "mc",
+          "question": "What is the weather going to be like today?",
+          "correct": "Cloudy and rainy",
+          "options": [
+            "Sunny",
+            "Cloudy and rainy",
+            "Windy",
+            "Snowy"
+          ]
+        },
+        {
+          "id": 2,
+          "type": "tf",
+          "question": "Are the children going to play outside this afternoon?",
+          "correct": "false",
+          "options": []
+        },
+        {
+          "id": 3,
+          "type": "mc",
+          "question": "What is the speaker going to do first?",
+          "correct": "Read a book",
+          "options": [
+            "Watch TV",
+            "Do homework",
+            "Read a book",
+            "Play board games"
+          ]
+        },
+        {
+          "id": 4,
+          "type": "mc",
+          "question": "What kind of problems does her brother have for homework?",
+          "correct": "Math problems",
+          "options": [
+            "English problems",
+            "Science problems",
+            "History problems",
+            "Math problems"
+          ]
+        },
+        {
+          "id": 5,
+          "type": "tf",
+          "question": "Are they going to watch a scary movie?",
+          "correct": "false",
+          "options": []
+        },
+        {
+          "id": 6,
+          "type": "mc",
+          "question": "Who is going to make popcorn?",
+          "correct": "Their mum",
+          "options": [
+            "Their dad",
+            "Their mum",
+            "Their grandma",
+            "The speaker"
+          ]
+        },
+        {
+          "id": 7,
+          "type": "tf",
+          "question": "Are they going to eat the popcorn at a cinema?",
+          "correct": "false",
+          "options": []
+        },
+        {
+          "id": 8,
+          "type": "mc",
+          "question": "What are they going to do with their parents in the evening?",
+          "correct": "Play board games",
+          "options": [
+            "Watch TV",
+            "Play board games",
+            "Read books",
+            "Listen to music"
+          ]
+        },
+        {
+          "id": 9,
+          "type": "tf",
+          "question": "They are going to have a fun rainy day inside.",
+          "correct": "true",
+          "options": []
+        },
+        {
+          "id": 10,
+          "type": "tf",
+          "question": "The brother has a lot of homework.",
+          "correct": "true",
+          "options": []
+        }
+      ]
+    }
+  ],
+  "scramble_sentences": [
+    {
+      "id": 1,
+      "words": [
+        "She",
+        "is",
+        "going",
+        "to",
+        "visit",
+        "her",
+        "aunt",
+        "tomorrow",
+        "."
+      ],
+      "hint": "Cô ấy sẽ đi thăm dì của mình vào ngày mai."
+    },
+    {
+      "id": 2,
+      "words": [
+        "We",
+        "are",
+        "going",
+        "to",
+        "have",
+        "a",
+        "picnic",
+        "next",
+        "weekend",
+        "."
+      ],
+      "hint": "Chúng tôi sẽ đi dã ngoại vào cuối tuần tới."
+    },
+    {
+      "id": 3,
+      "words": [
+        "He",
+        "is",
+        "not",
+        "going",
+        "to",
+        "play",
+        "football",
+        "tonight",
+        "."
+      ],
+      "hint": "Anh ấy sẽ không chơi bóng đá tối nay."
+    },
+    {
+      "id": 4,
+      "words": [
+        "Are",
+        "you",
+        "going",
+        "to",
+        "buy",
+        "new",
+        "shoes",
+        "?"
+      ],
+      "hint": "Bạn sẽ mua giày mới chứ?"
+    },
+    {
+      "id": 5,
+      "words": [
+        "I",
+        "am",
+        "going",
+        "to",
+        "clean",
+        "my",
+        "room",
+        "on",
+        "Saturday",
+        "."
+      ],
+      "hint": "Tôi sẽ dọn phòng vào thứ Bảy."
+    },
+    {
+      "id": 6,
+      "words": [
+        "They",
+        "are",
+        "not",
+        "going",
+        "to",
+        "travel",
+        "to",
+        "Spain",
+        "."
+      ],
+      "hint": "Họ sẽ không đi du lịch đến Tây Ban Nha."
+    },
+    {
+      "id": 7,
+      "words": [
+        "Is",
+        "she",
+        "going",
+        "to",
+        "sing",
+        "in",
+        "a",
+        "concert",
+        "?"
+      ],
+      "hint": "Cô ấy sẽ hát trong buổi hòa nhạc chứ?"
+    },
+    {
+      "id": 8,
+      "words": [
+        "My",
+        "dad",
+        "is",
+        "going",
+        "to",
+        "wash",
+        "his",
+        "car",
+        "this",
+        "afternoon",
+        "."
+      ],
+      "hint": "Bố tôi sẽ rửa xe của ông ấy chiều nay."
+    },
+    {
+      "id": 9,
+      "words": [
+        "It",
+        "is",
+        "going",
+        "to",
+        "rain",
+        "tomorrow",
+        "morning",
+        "."
+      ],
+      "hint": "Trời sẽ mưa vào sáng mai."
+    },
+    {
+      "id": 10,
+      "words": [
+        "What",
+        "are",
+        "you",
+        "going",
+        "to",
+        "do",
+        "this",
+        "evening",
+        "?"
+      ],
+      "hint": "Bạn sẽ làm gì vào tối nay?"
+    },
+    {
+      "id": 11,
+      "words": [
+        "We",
+        "are",
+        "going",
+        "to",
+        "watch",
+        "a",
+        "movie",
+        "at",
+        "home",
+        "."
+      ],
+      "hint": "Chúng tôi sẽ xem phim ở nhà."
+    },
+    {
+      "id": 12,
+      "words": [
+        "He",
+        "is",
+        "going",
+        "to",
+        "eat",
+        "ice",
+        "cream",
+        "."
+      ],
+      "hint": "Anh ấy sẽ ăn kem."
+    },
+    {
+      "id": 13,
+      "words": [
+        "My",
+        "mum",
+        "is",
+        "going",
+        "to",
+        "make",
+        "a",
+        "cake",
+        "."
+      ],
+      "hint": "Mẹ tôi sẽ làm bánh."
+    },
+    {
+      "id": 14,
+      "words": [
+        "Are",
+        "they",
+        "going",
+        "to",
+        "visit",
+        "the",
+        "museum",
+        "?"
+      ],
+      "hint": "Họ sẽ thăm bảo tàng chứ?"
+    },
+    {
+      "id": 15,
+      "words": [
+        "I",
+        "am",
+        "not",
+        "going",
+        "to",
+        "sleep",
+        "late",
+        "on",
+        "Sunday",
+        "."
+      ],
+      "hint": "Tôi sẽ không ngủ nướng vào Chủ nhật."
+    }
+  ],
+  "qa_questions": [
+    {
+      "id": 1,
+      "situation": "Bạn muốn hỏi bạn mình về kế hoạch buổi tối.",
+      "question": "What are you going to do tonight?",
+      "answers": [
+        "I play video games.",
+        "I am going to read a book.",
+        "I will go to the park.",
+        "I went to the cinema."
+      ],
+      "correct": "I am going to read a book.",
+      "explanation": "Câu hỏi về kế hoạch tương lai (\"going to\"), nên đáp án cũng phải dùng \"going to\"."
+    },
+    {
+      "id": 2,
+      "situation": "Bạn nhìn thấy những đám mây đen và nghĩ trời sắp mưa.",
+      "question": "Look at those clouds! What is going to happen?",
+      "answers": [
+        "It is raining.",
+        "It rains a lot.",
+        "It is going to rain.",
+        "It will be sunny."
+      ],
+      "correct": "It is going to rain.",
+      "explanation": "Dùng \"be going to\" khi có bằng chứng rõ ràng về một điều sắp xảy ra trong tương lai."
+    },
+    {
+      "id": 3,
+      "situation": "Bạn muốn hỏi mẹ mình có đi siêu thị vào ngày mai không.",
+      "question": "Mum, are you going to go shopping tomorrow?",
+      "answers": [
+        "Yes, I do.",
+        "No, I didn't.",
+        "Yes, I am.",
+        "No, I won't."
+      ],
+      "correct": "Yes, I am.",
+      "explanation": "Câu hỏi \"Are you going to...\", đáp án ngắn gọn là \"Yes, I am\" hoặc \"No, I'm not\"."
+    },
+    {
+      "id": 4,
+      "situation": "Em trai bạn có vẻ sẽ làm bài tập về nhà sau bữa tối.",
+      "question": "What is your brother going to do after dinner?",
+      "answers": [
+        "He plays football.",
+        "He is going to do his homework.",
+        "He did his homework.",
+        "He wants to play."
+      ],
+      "correct": "He is going to do his homework.",
+      "explanation": "Dùng \"be going to\" để diễn tả ý định, kế hoạch."
+    },
+    {
+      "id": 5,
+      "situation": "Bạn và bạn bè của mình có kế hoạch xem phim vào cuối tuần này.",
+      "question": "We are going to watch a movie this weekend. Are you going to join us?",
+      "answers": [
+        "Yes, I watch movies.",
+        "No, I don't.",
+        "Yes, I am.",
+        "No, I will not."
+      ],
+      "correct": "Yes, I am.",
+      "explanation": "Câu hỏi \"Are you going to...\", đáp án ngắn gọn là \"Yes, I am\"."
+    },
+    {
+      "id": 6,
+      "situation": "Bạn thấy một người đang chuẩn bị chơi bóng rổ.",
+      "question": "Look! He is going to play __________.",
+      "answers": [
+        "tennis",
+        "football",
+        "basketball",
+        "golf"
+      ],
+      "correct": "basketball",
+      "explanation": "Dùng \"be going to + verb\" để diễn tả hành động sắp xảy ra."
+    },
+    {
+      "id": 7,
+      "situation": "Bạn muốn hỏi bạn mình về kế hoạch dọn dẹp nhà cửa.",
+      "question": "Are you going to clean the house today?",
+      "answers": [
+        "I cleaned it yesterday.",
+        "Yes, I am. It's very dirty.",
+        "No, I clean it tomorrow.",
+        "I will clean it soon."
+      ],
+      "correct": "Yes, I am. It's very dirty.",
+      "explanation": "Dùng \"be going to\" để hỏi và trả lời về kế hoạch."
+    },
+    {
+      "id": 8,
+      "situation": "Bạn nhìn thấy em gái đang chuẩn bị mua một chiếc váy mới.",
+      "question": "My sister is going to buy a new __________.",
+      "answers": [
+        "shoes",
+        "hat",
+        "dress",
+        "bag"
+      ],
+      "correct": "dress",
+      "explanation": "Dùng \"be going to + verb\" để diễn tả hành động sắp xảy ra."
+    },
+    {
+      "id": 9,
+      "situation": "Bạn hỏi bạn mình có đi du lịch vào mùa hè tới không.",
+      "question": "Are you going to travel next summer?",
+      "answers": [
+        "Yes, I traveled last year.",
+        "No, I'm not. I'm staying home.",
+        "I go to the beach.",
+        "I will travel."
+      ],
+      "correct": "No, I'm not. I'm staying home.",
+      "explanation": "Dùng \"be going to\" để hỏi và trả lời về kế hoạch tương lai."
+    },
+    {
+      "id": 10,
+      "situation": "Bạn muốn hỏi bạn mình có định thăm ông bà vào cuối tuần này không.",
+      "question": "Are you going to visit your grandparents this weekend?",
+      "answers": [
+        "Yes, I visited them.",
+        "No, I don't visit.",
+        "Yes, I am. I miss them.",
+        "I will visit."
+      ],
+      "correct": "Yes, I am. I miss them.",
+      "explanation": "Dùng \"be going to\" để hỏi và trả lời về kế hoạch."
+    },
+    {
+      "id": 11,
+      "situation": "Bạn thấy mẹ đang chuẩn bị nguyên liệu để làm bánh.",
+      "question": "My mum is going to make a __________.",
+      "answers": [
+        "sandwich",
+        "pizza",
+        "cake",
+        "salad"
+      ],
+      "correct": "cake",
+      "explanation": "Dùng \"be going to + verb\" để diễn tả hành động sắp xảy ra (có bằng chứng)."
+    },
+    {
+      "id": 12,
+      "situation": "Bạn hỏi bạn mình có đi xem hòa nhạc tối nay không.",
+      "question": "Are you going to go to the concert tonight?",
+      "answers": [
+        "I went last night.",
+        "Yes, I am. I love music.",
+        "No, I don't go.",
+        "I will go."
+      ],
+      "correct": "Yes, I am. I love music.",
+      "explanation": "Dùng \"be going to\" để hỏi và trả lời về kế hoạch."
+    },
+    {
+      "id": 13,
+      "situation": "Bạn thấy một người đang cầm một chiếc radio nhỏ.",
+      "question": "He is going to buy a small Japanese __________.",
+      "answers": [
+        "TV",
+        "phone",
+        "radio",
+        "computer"
+      ],
+      "correct": "radio",
+      "explanation": "Dùng \"be going to + verb\" để diễn tả hành động sắp xảy ra."
+    },
+    {
+      "id": 14,
+      "situation": "Bạn hỏi em mình có muốn chơi tennis vào chiều nay không.",
+      "question": "Are you going to play tennis this afternoon?",
+      "answers": [
+        "Yes, I play every day.",
+        "No, I'm not. I'm busy.",
+        "I played yesterday.",
+        "Yes, I will play."
+      ],
+      "correct": "No, I'm not. I'm busy.",
+      "explanation": "Dùng \"be going to\" để hỏi và trả lời về kế hoạch."
+    },
+    {
+      "id": 15,
+      "situation": "Bạn thấy một đứa trẻ đang leo lên cây.",
+      "question": "Look! The child is going to __________ the tree.",
+      "answers": [
+        "fall",
+        "sit on",
+        "climb",
+        "cut"
+      ],
+      "correct": "climb",
+      "explanation": "Dùng \"be going to + verb\" để diễn tả hành động sắp xảy ra (có bằng chứng)."
+    }
+  ]
+}

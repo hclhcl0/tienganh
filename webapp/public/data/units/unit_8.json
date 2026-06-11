@@ -1,0 +1,938 @@
+{
+  "unit_id": 8,
+  "unit_title": "Prepositions of Place",
+  "emoji": "📍",
+  "color": "from-emerald-400 to-teal-600",
+  "vocabulary": [
+    {
+      "word": "in",
+      "meaning": "trong (chỉ vị trí bên trong một vật, khu vực)",
+      "phonetic": "/ɪn/",
+      "pronunciation_guide": "đọc như 'in'"
+    },
+    {
+      "word": "on",
+      "meaning": "trên (chỉ vị trí trên bề mặt một vật)",
+      "phonetic": "/ɒn/",
+      "pronunciation_guide": "đọc như 'on'"
+    },
+    {
+      "word": "under",
+      "meaning": "dưới (chỉ vị trí thấp hơn một vật)",
+      "phonetic": "/ˈʌndər/",
+      "pronunciation_guide": "đọc như 'ăn-đờ'"
+    },
+    {
+      "word": "next to",
+      "meaning": "bên cạnh (chỉ vị trí sát bên một vật khác)",
+      "phonetic": "/ˈnɛkst tuː/",
+      "pronunciation_guide": "đọc như 'nếch-tu'"
+    },
+    {
+      "word": "behind",
+      "meaning": "đằng sau (chỉ vị trí ở mặt sau một vật)",
+      "phonetic": "/bɪˈhaɪnd/",
+      "pronunciation_guide": "đọc như 'bi-hai-đ'"
+    },
+    {
+      "word": "opposite",
+      "meaning": "đối diện (chỉ vị trí ở mặt đối diện)",
+      "phonetic": "/ˈɒpəzɪt/",
+      "pronunciation_guide": "đọc như 'ốp-pơ-zịt'"
+    },
+    {
+      "word": "between",
+      "meaning": "ở giữa (chỉ vị trí giữa hai vật hoặc người)",
+      "phonetic": "/bɪˈtwiːn/",
+      "pronunciation_guide": "đọc như 'bi-twiin'"
+    },
+    {
+      "word": "above",
+      "meaning": "phía trên (chỉ vị trí cao hơn, không chạm bề mặt)",
+      "phonetic": "/əˈbʌv/",
+      "pronunciation_guide": "đọc như 'ơ-bóv'"
+    },
+    {
+      "word": "in front of",
+      "meaning": "phía trước (chỉ vị trí ở mặt trước)",
+      "phonetic": "/ɪn frʌnt ɒv/",
+      "pronunciation_guide": "đọc như 'in frỏn-tof'"
+    },
+    {
+      "word": "box",
+      "meaning": "cái hộp",
+      "phonetic": "/bɒks/",
+      "pronunciation_guide": "đọc như 'bóc-s'"
+    },
+    {
+      "word": "rabbit",
+      "meaning": "con thỏ",
+      "phonetic": "/ˈræbɪt/",
+      "pronunciation_guide": "đọc như 'ræ-bịt'"
+    },
+    {
+      "word": "TV",
+      "meaning": "ti vi (truyền hình)",
+      "phonetic": "/ˌtiː ˈviː/",
+      "pronunciation_guide": "đọc như 'ti-vi'"
+    },
+    {
+      "word": "sofa",
+      "meaning": "ghế sô pha",
+      "phonetic": "/ˈsəʊfə/",
+      "pronunciation_guide": "đọc như 'sâu-phơ'"
+    },
+    {
+      "word": "table",
+      "meaning": "cái bàn",
+      "phonetic": "/ˈteɪbəl/",
+      "pronunciation_guide": "đọc như 'thây-bồ'"
+    },
+    {
+      "word": "cat",
+      "meaning": "con mèo",
+      "phonetic": "/kæt/",
+      "pronunciation_guide": "đọc như 'kæt'"
+    },
+    {
+      "word": "dog",
+      "meaning": "con chó",
+      "phonetic": "/dɒɡ/",
+      "pronunciation_guide": "đọc như 'đog'"
+    },
+    {
+      "word": "room",
+      "meaning": "căn phòng",
+      "phonetic": "/ruːm/",
+      "pronunciation_guide": "đọc như 'ruum'"
+    },
+    {
+      "word": "bed",
+      "meaning": "cái giường",
+      "phonetic": "/bɛd/",
+      "pronunciation_guide": "đọc như 'be-đ'"
+    },
+    {
+      "word": "desk",
+      "meaning": "bàn học",
+      "phonetic": "/dɛsk/",
+      "pronunciation_guide": "đọc như 'đesk'"
+    },
+    {
+      "word": "chair",
+      "meaning": "cái ghế",
+      "phonetic": "/tʃeər/",
+      "pronunciation_guide": "đọc như 'chæ-r'"
+    },
+    {
+      "word": "books",
+      "meaning": "sách",
+      "phonetic": "/bʊks/",
+      "pronunciation_guide": "đọc như 'buk-s'"
+    },
+    {
+      "word": "picture",
+      "meaning": "bức tranh",
+      "phonetic": "/ˈpɪktʃər/",
+      "pronunciation_guide": "đọc như 'píc-chờ'"
+    },
+    {
+      "word": "window",
+      "meaning": "cửa sổ",
+      "phonetic": "/ˈwɪndəʊ/",
+      "pronunciation_guide": "đọc như 'win-đâu'"
+    },
+    {
+      "word": "shelf",
+      "meaning": "cái kệ",
+      "phonetic": "/ʃɛlf/",
+      "pronunciation_guide": "đọc như 'self'"
+    },
+    {
+      "word": "garden",
+      "meaning": "khu vườn",
+      "phonetic": "/ˈɡɑːrdən/",
+      "pronunciation_guide": "đọc như 'gaar-đờn'"
+    },
+    {
+      "word": "park",
+      "meaning": "công viên",
+      "phonetic": "/pɑːrk/",
+      "pronunciation_guide": "đọc như 'paark'"
+    }
+  ],
+  "grammar": {
+    "structure": "1. Sử dụng giới từ chỉ nơi chốn (Prepositions of Place) để nói vị trí của người, con vật hoặc đồ vật.\n   *   Cấu trúc 1: S + động từ 'to be' (am/is/are) + [Preposition of Place] + Noun.\n   *   Cấu trúc 2: There is/are + Noun + [Preposition of Place] + Noun.\n2. Các giới từ nơi chốn thường gặp: in (trong), on (trên), under (dưới), next to (bên cạnh), behind (đằng sau), opposite (đối diện), between (ở giữa), above (phía trên), in front of (phía trước).",
+    "examples": [
+      "The rabbit is in the box.",
+      "My books are on the shelf.",
+      "There is a ball under the chair.",
+      "The dog is next to the sofa.",
+      "The car is behind the house.",
+      "The bank is opposite the library.",
+      "The boy is between his parents.",
+      "A picture is above the bed."
+    ]
+  },
+  "listening_passages": [
+    {
+      "id": 1,
+      "title": "My Cozy Room",
+      "emoji": "🏡",
+      "color": "from-sky-400 to-blue-600",
+      "sentences": [
+        "Welcome to my room!",
+        "It's my favorite place in the house.",
+        "My bed is next to the window, and a small desk is in front of the window.",
+        "On the desk, there is my computer and a lamp.",
+        "My school bag is under the desk.",
+        "There are many books on the shelf, which is above my bed.",
+        "My favorite teddy bear is on my bed, sleeping peacefully.",
+        "A big toy box is between the desk and the wardrobe.",
+        "All my toys are in the box.",
+        "There is a colorful rug on the floor, right in the middle of the room.",
+        "My clothes are inside the wardrobe, behind the door.",
+        "I love spending time in my cozy room.",
+        "It's a perfect place for reading and playing.",
+        "My room is always tidy and clean.",
+        "It's my own little world!"
+      ],
+      "questions": [
+        {
+          "id": 1,
+          "type": "mc",
+          "question": "What is next to the window?",
+          "correct": "The bed",
+          "options": [
+            "The desk",
+            "The bed",
+            "The wardrobe",
+            "The toy box"
+          ]
+        },
+        {
+          "id": 2,
+          "type": "tf",
+          "question": "The computer is under the desk.",
+          "correct": "false",
+          "options": []
+        },
+        {
+          "id": 3,
+          "type": "mc",
+          "question": "Where are the books?",
+          "correct": "On the shelf",
+          "options": [
+            "On the bed",
+            "Under the desk",
+            "On the shelf",
+            "In the toy box"
+          ]
+        },
+        {
+          "id": 4,
+          "type": "tf",
+          "question": "The teddy bear is under the bed.",
+          "correct": "false",
+          "options": []
+        },
+        {
+          "id": 5,
+          "type": "mc",
+          "question": "Where is the toy box?",
+          "correct": "Between the desk and the wardrobe",
+          "options": [
+            "Under the bed",
+            "Next to the door",
+            "Between the desk and the wardrobe",
+            "Above the shelf"
+          ]
+        },
+        {
+          "id": 6,
+          "type": "tf",
+          "question": "The rug is on the wall.",
+          "correct": "false",
+          "options": []
+        },
+        {
+          "id": 7,
+          "type": "mc",
+          "question": "What is inside the wardrobe?",
+          "correct": "Clothes",
+          "options": [
+            "Books",
+            "Toys",
+            "Clothes",
+            "A lamp"
+          ]
+        },
+        {
+          "id": 8,
+          "type": "tf",
+          "question": "The room is always messy.",
+          "correct": "false",
+          "options": []
+        },
+        {
+          "id": 9,
+          "type": "mc",
+          "question": "What is in front of the window?",
+          "correct": "A small desk",
+          "options": [
+            "The bed",
+            "A computer",
+            "A small desk",
+            "A lamp"
+          ]
+        },
+        {
+          "id": 10,
+          "type": "tf",
+          "question": "The picture is above the bed.",
+          "correct": "false",
+          "options": []
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "Animals' Hiding Spots",
+      "emoji": "🐾",
+      "color": "from-amber-400 to-orange-500",
+      "sentences": [
+        "In our big garden, many animals love to hide.",
+        "Look! A small brown rabbit is in the bush.",
+        "Its house is under the big tree.",
+        "Two playful cats are on the roof of the shed.",
+        "One cat is black, and the other is white.",
+        "A lazy dog is sleeping on the soft sofa on the porch, next to the front door.",
+        "Can you see the little bird?",
+        "It is in its nest, high above the fence.",
+        "There is also a curious mouse behind the flower pot.",
+        "The red bird's feeder is between two tall sunflowers.",
+        "At night, a wise owl sits on a branch, above the dog's kennel.",
+        "All the animals feel safe and happy here.",
+        "The garden is a wonderful place for them.",
+        "They love to play hide-and-seek.",
+        "It's a small animal paradise."
+      ],
+      "questions": [
+        {
+          "id": 1,
+          "type": "mc",
+          "question": "Where is the small brown rabbit?",
+          "correct": "In the bush",
+          "options": [
+            "On the roof",
+            "In the bush",
+            "Under the tree",
+            "Next to the fence"
+          ]
+        },
+        {
+          "id": 2,
+          "type": "tf",
+          "question": "The rabbit's house is in the bush.",
+          "correct": "false",
+          "options": []
+        },
+        {
+          "id": 3,
+          "type": "mc",
+          "question": "How many cats are on the roof?",
+          "correct": "Two",
+          "options": [
+            "One",
+            "Two",
+            "Three",
+            "Four"
+          ]
+        },
+        {
+          "id": 4,
+          "type": "tf",
+          "question": "The dog is sleeping under the sofa.",
+          "correct": "false",
+          "options": []
+        },
+        {
+          "id": 5,
+          "type": "mc",
+          "question": "Where is the lazy dog sleeping?",
+          "correct": "On the sofa, next to the front door",
+          "options": [
+            "In the kennel",
+            "On the roof",
+            "On the sofa, next to the front door",
+            "Behind the flower pot"
+          ]
+        },
+        {
+          "id": 6,
+          "type": "tf",
+          "question": "The bird is in its nest, under the fence.",
+          "correct": "false",
+          "options": []
+        },
+        {
+          "id": 7,
+          "type": "mc",
+          "question": "Where is the curious mouse?",
+          "correct": "Behind the flower pot",
+          "options": [
+            "In the bush",
+            "On the shed",
+            "Behind the flower pot",
+            "Next to the dog"
+          ]
+        },
+        {
+          "id": 8,
+          "type": "tf",
+          "question": "The red bird's feeder is between two small flowers.",
+          "correct": "false",
+          "options": []
+        },
+        {
+          "id": 9,
+          "type": "mc",
+          "question": "What sits on a branch above the dog's kennel at night?",
+          "correct": "A wise owl",
+          "options": [
+            "A playful cat",
+            "A small bird",
+            "A wise owl",
+            "A brown rabbit"
+          ]
+        },
+        {
+          "id": 10,
+          "type": "tf",
+          "question": "The animals feel sad in the garden.",
+          "correct": "false",
+          "options": []
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "A Day in Our Town",
+      "emoji": "🏘️",
+      "color": "from-pink-500 to-rose-600",
+      "sentences": [
+        "Our town is small but very lively.",
+        "There is a big supermarket on Main Street.",
+        "Next to the supermarket, there is a busy bank.",
+        "A colorful cafe is opposite the bank, serving delicious coffee.",
+        "The town's library is in front of the park.",
+        "Many children play in the park, on the swings and slides.",
+        "There is a tall clock tower between the library and the old church.",
+        "A small bus stop is right in front of the cafe.",
+        "You can see a post office behind the supermarket.",
+        "My school is on Elm Street, not far from the library.",
+        "There are many tall trees along the streets.",
+        "A red car is parked next to the bus stop.",
+        "Two bikes are leaning against the wall of the cafe.",
+        "It's a friendly and convenient town.",
+        "I love living here very much."
+      ],
+      "questions": [
+        {
+          "id": 1,
+          "type": "mc",
+          "question": "Where is the big supermarket?",
+          "correct": "On Main Street",
+          "options": [
+            "On Elm Street",
+            "Next to the bank",
+            "On Main Street",
+            "Behind the post office"
+          ]
+        },
+        {
+          "id": 2,
+          "type": "tf",
+          "question": "The bank is opposite the supermarket.",
+          "correct": "false",
+          "options": []
+        },
+        {
+          "id": 3,
+          "type": "mc",
+          "question": "What is opposite the bank?",
+          "correct": "A colorful cafe",
+          "options": [
+            "The library",
+            "A colorful cafe",
+            "The park",
+            "The post office"
+          ]
+        },
+        {
+          "id": 4,
+          "type": "tf",
+          "question": "The library is behind the park.",
+          "correct": "false",
+          "options": []
+        },
+        {
+          "id": 5,
+          "type": "mc",
+          "question": "What can children do in the park?",
+          "correct": "Play on the swings and slides",
+          "options": [
+            "Read books",
+            "Drink coffee",
+            "Play on the swings and slides",
+            "Go to the post office"
+          ]
+        },
+        {
+          "id": 6,
+          "type": "tf",
+          "question": "The clock tower is next to the library.",
+          "correct": "false",
+          "options": []
+        },
+        {
+          "id": 7,
+          "type": "mc",
+          "question": "Where is the bus stop?",
+          "correct": "In front of the cafe",
+          "options": [
+            "Behind the supermarket",
+            "Next to the library",
+            "In front of the cafe",
+            "On Main Street"
+          ]
+        },
+        {
+          "id": 8,
+          "type": "tf",
+          "question": "The post office is in front of the supermarket.",
+          "correct": "false",
+          "options": []
+        },
+        {
+          "id": 9,
+          "type": "mc",
+          "question": "Where is the red car parked?",
+          "correct": "Next to the bus stop",
+          "options": [
+            "On Elm Street",
+            "Next to the bus stop",
+            "Behind the cafe",
+            "In the park"
+          ]
+        },
+        {
+          "id": 10,
+          "type": "tf",
+          "question": "Two bikes are standing next to the supermarket.",
+          "correct": "false",
+          "options": []
+        }
+      ]
+    }
+  ],
+  "scramble_sentences": [
+    {
+      "id": 1,
+      "words": [
+        "The",
+        "cat",
+        "is",
+        "on",
+        "the",
+        "mat",
+        "."
+      ],
+      "hint": "Con mèo đang ở trên tấm thảm."
+    },
+    {
+      "id": 2,
+      "words": [
+        "My",
+        "book",
+        "is",
+        "under",
+        "the",
+        "bed",
+        "."
+      ],
+      "hint": "Cuốn sách của tôi đang ở dưới giường."
+    },
+    {
+      "id": 3,
+      "words": [
+        "The",
+        "ball",
+        "is",
+        "next",
+        "to",
+        "the",
+        "box",
+        "."
+      ],
+      "hint": "Quả bóng đang ở bên cạnh cái hộp."
+    },
+    {
+      "id": 4,
+      "words": [
+        "There",
+        "is",
+        "a",
+        "lamp",
+        "on",
+        "the",
+        "desk",
+        "."
+      ],
+      "hint": "Có một cái đèn ở trên bàn học."
+    },
+    {
+      "id": 5,
+      "words": [
+        "Two",
+        "birds",
+        "are",
+        "in",
+        "the",
+        "tree",
+        "."
+      ],
+      "hint": "Hai con chim đang ở trên cây."
+    },
+    {
+      "id": 6,
+      "words": [
+        "The",
+        "car",
+        "is",
+        "behind",
+        "the",
+        "house",
+        "."
+      ],
+      "hint": "Chiếc xe hơi đang ở đằng sau ngôi nhà."
+    },
+    {
+      "id": 7,
+      "words": [
+        "A",
+        "dog",
+        "is",
+        "in",
+        "front",
+        "of",
+        "the",
+        "door",
+        "."
+      ],
+      "hint": "Một con chó đang ở phía trước cửa."
+    },
+    {
+      "id": 8,
+      "words": [
+        "The",
+        "boy",
+        "is",
+        "between",
+        "his",
+        "parents",
+        "."
+      ],
+      "hint": "Cậu bé đang ở giữa bố mẹ mình."
+    },
+    {
+      "id": 9,
+      "words": [
+        "A",
+        "picture",
+        "is",
+        "above",
+        "the",
+        "sofa",
+        "."
+      ],
+      "hint": "Một bức tranh đang ở phía trên ghế sô pha."
+    },
+    {
+      "id": 10,
+      "words": [
+        "The",
+        "flowers",
+        "are",
+        "in",
+        "the",
+        "vase",
+        "."
+      ],
+      "hint": "Những bông hoa đang ở trong lọ hoa."
+    },
+    {
+      "id": 11,
+      "words": [
+        "My",
+        "school",
+        "bag",
+        "is",
+        "under",
+        "the",
+        "chair",
+        "."
+      ],
+      "hint": "Cặp sách của tôi đang ở dưới ghế."
+    },
+    {
+      "id": 12,
+      "words": [
+        "There",
+        "are",
+        "three",
+        "apples",
+        "on",
+        "the",
+        "table",
+        "."
+      ],
+      "hint": "Có ba quả táo ở trên bàn."
+    },
+    {
+      "id": 13,
+      "words": [
+        "Is",
+        "the",
+        "book",
+        "on",
+        "the",
+        "shelf",
+        "?"
+      ],
+      "hint": "Cuốn sách có ở trên kệ không?"
+    },
+    {
+      "id": 14,
+      "words": [
+        "Where",
+        "is",
+        "the",
+        "remote",
+        "control",
+        "?"
+      ],
+      "hint": "Cái điều khiển từ xa ở đâu?"
+    },
+    {
+      "id": 15,
+      "words": [
+        "The",
+        "girl",
+        "is",
+        "opposite",
+        "the",
+        "boy",
+        "."
+      ],
+      "hint": "Cô bé đang đứng đối diện cậu bé."
+    }
+  ],
+  "qa_questions": [
+    {
+      "id": 1,
+      "situation": "Bạn muốn biết vị trí của cuốn sách bạn đang tìm.",
+      "question": "Where is my book?",
+      "answers": [
+        "It's on the table.",
+        "It's a blue book.",
+        "It is reading.",
+        "It is happy."
+      ],
+      "correct": "It's on the table.",
+      "explanation": "Câu hỏi về vị trí nên đáp án phải là vị trí."
+    },
+    {
+      "id": 2,
+      "situation": "Bạn thấy một quả bóng dưới ghế. Bạn muốn cho bạn mình biết.",
+      "question": "Look! Where is the ball?",
+      "answers": [
+        "It's under the chair.",
+        "It's a big ball.",
+        "It's jumping.",
+        "It likes to play."
+      ],
+      "correct": "It's under the chair.",
+      "explanation": "Bạn muốn cho bạn mình biết quả bóng đang ở dưới ghế."
+    },
+    {
+      "id": 3,
+      "situation": "Bạn không tìm thấy điện thoại của mình và hỏi mẹ.",
+      "question": "Mom, where is my phone?",
+      "answers": [
+        "It's in your bag.",
+        "It's black.",
+        "It's new.",
+        "It's ringing loudly."
+      ],
+      "correct": "It's in your bag.",
+      "explanation": "Câu hỏi về vị trí nên đáp án phải là vị trí."
+    },
+    {
+      "id": 4,
+      "situation": "Bạn muốn biết liệu có máy tính trên bàn không.",
+      "question": "Is there a computer on the desk?",
+      "answers": [
+        "Yes, there is.",
+        "No, it is old.",
+        "Yes, it is big.",
+        "No, I don't have one."
+      ],
+      "correct": "Yes, there is.",
+      "explanation": "Hỏi về sự tồn tại và vị trí của vật, dùng 'There is/are'."
+    },
+    {
+      "id": 5,
+      "situation": "Bạn muốn mô tả vị trí của một bức tranh trên tường.",
+      "question": "Where is the picture?",
+      "answers": [
+        "It's on the wall.",
+        "It's beautiful.",
+        "It's a gift.",
+        "It is hanging."
+      ],
+      "correct": "It's on the wall.",
+      "explanation": "Bức tranh thường ở trên tường (on the wall)."
+    },
+    {
+      "id": 6,
+      "situation": "Bạn muốn biết nhà vệ sinh ở đâu trong một cửa hàng lớn.",
+      "question": "Excuse me, where is the toilet?",
+      "answers": [
+        "It's next to the cafe.",
+        "It's clean.",
+        "It's busy.",
+        "It's new."
+      ],
+      "correct": "It's next to the cafe.",
+      "explanation": "Hỏi về vị trí, dùng giới từ chỉ nơi chốn."
+    },
+    {
+      "id": 7,
+      "situation": "Bạn nhìn thấy một con mèo ngồi giữa hai chiếc ghế.",
+      "question": "Where is the cat sitting?",
+      "answers": [
+        "It's between two chairs.",
+        "It's a white cat.",
+        "It's sleeping.",
+        "It's hungry."
+      ],
+      "correct": "It's between two chairs.",
+      "explanation": "Mô tả vị trí ở giữa hai vật."
+    },
+    {
+      "id": 8,
+      "situation": "Bạn muốn hỏi bạn mình xem có công viên nào gần trường không.",
+      "question": "Is there a park near the school?",
+      "answers": [
+        "Yes, there is.",
+        "No, it's far.",
+        "Yes, it is big.",
+        "No, I don't go there."
+      ],
+      "correct": "Yes, there is.",
+      "explanation": "Hỏi về sự tồn tại của một nơi."
+    },
+    {
+      "id": 9,
+      "situation": "Bạn đang đứng trước một ngôi nhà và muốn nói vị trí của khu vườn.",
+      "question": "Where is the garden?",
+      "answers": [
+        "It's in front of the house.",
+        "It's green.",
+        "It's big.",
+        "It has many flowers."
+      ],
+      "correct": "It's in front of the house.",
+      "explanation": "Mô tả vị trí của khu vườn đối với ngôi nhà."
+    },
+    {
+      "id": 10,
+      "situation": "Bạn thấy một con chim đang bay phía trên cái cây mà không chạm vào cây.",
+      "question": "Where is the bird?",
+      "answers": [
+        "It's above the tree.",
+        "It's singing.",
+        "It's small.",
+        "It's flying fast."
+      ],
+      "correct": "It's above the tree.",
+      "explanation": "Giới từ 'above' dùng khi vật không chạm bề mặt."
+    },
+    {
+      "id": 11,
+      "situation": "Bạn muốn biết vị trí của cái đồng hồ trên tường.",
+      "question": "Where is the clock?",
+      "answers": [
+        "It's on the wall.",
+        "It's round.",
+        "It's old.",
+        "It tells time."
+      ],
+      "correct": "It's on the wall.",
+      "explanation": "Đồng hồ treo trên tường."
+    },
+    {
+      "id": 12,
+      "situation": "Bạn đang ở một quán cà phê và muốn biết siêu thị ở đâu, bạn biết nó đối diện với ngân hàng.",
+      "question": "Where is the supermarket?",
+      "answers": [
+        "It's opposite the bank.",
+        "It's open.",
+        "It's big.",
+        "It sells food."
+      ],
+      "correct": "It's opposite the bank.",
+      "explanation": "Giới từ 'opposite' chỉ vị trí đối diện."
+    },
+    {
+      "id": 13,
+      "situation": "Bạn muốn hỏi có ai đó ở trong phòng không.",
+      "question": "Is there anyone in the room?",
+      "answers": [
+        "Yes, there is.",
+        "No, it's empty.",
+        "Yes, he is tall.",
+        "No, it's quiet."
+      ],
+      "correct": "Yes, there is.",
+      "explanation": "Hỏi về sự tồn tại của người."
+    },
+    {
+      "id": 14,
+      "situation": "Bạn muốn chỉ cho bạn mình thấy những chiếc xe đang đỗ sau cửa hàng.",
+      "question": "Where are the cars parked?",
+      "answers": [
+        "They are behind the shop.",
+        "They are red.",
+        "They are new.",
+        "They are fast."
+      ],
+      "correct": "They are behind the shop.",
+      "explanation": "Vị trí đỗ xe sau cửa hàng."
+    },
+    {
+      "id": 15,
+      "situation": "Bạn muốn biết chiếc xe đạp của mình đang ở đâu, bạn nhớ nó ở cạnh hàng rào.",
+      "question": "Where is my bike?",
+      "answers": [
+        "It's next to the fence.",
+        "It's red.",
+        "It's old.",
+        "It needs repair."
+      ],
+      "correct": "It's next to the fence.",
+      "explanation": "Vị trí bên cạnh hàng rào."
+    }
+  ]
+}

@@ -1,0 +1,1145 @@
+{
+  "unit_id": 1,
+  "unit_title": "Personal Pronouns - ‘Be’ - ‘Have (got)’ - ‘Can’",
+  "vocabulary": [
+    {
+      "word": "I",
+      "meaning": "tôi",
+      "phonetic": "/aɪ/",
+      "pronunciation_guide": "đọc như ai"
+    },
+    {
+      "word": "you",
+      "meaning": "bạn/các bạn",
+      "phonetic": "/juː/",
+      "pronunciation_guide": "đọc như diu"
+    },
+    {
+      "word": "he",
+      "meaning": "anh ấy/ông ấy",
+      "phonetic": "/hiː/",
+      "pronunciation_guide": "đọc như hi"
+    },
+    {
+      "word": "she",
+      "meaning": "cô ấy/bà ấy",
+      "phonetic": "/ʃiː/",
+      "pronunciation_guide": "đọc như shi"
+    },
+    {
+      "word": "it",
+      "meaning": "nó/cái đó",
+      "phonetic": "/ɪt/",
+      "pronunciation_guide": "đọc như ít"
+    },
+    {
+      "word": "we",
+      "meaning": "chúng tôi",
+      "phonetic": "/wiː/",
+      "pronunciation_guide": "đọc như vi"
+    },
+    {
+      "word": "they",
+      "meaning": "họ/chúng nó",
+      "phonetic": "/ðeɪ/",
+      "pronunciation_guide": "đọc như dây"
+    },
+    {
+      "word": "me",
+      "meaning": "tôi (tân ngữ)",
+      "phonetic": "/miː/",
+      "pronunciation_guide": "đọc như mi"
+    },
+    {
+      "word": "him",
+      "meaning": "anh ấy/ông ấy (tân ngữ)",
+      "phonetic": "/hɪm/",
+      "pronunciation_guide": "đọc như him"
+    },
+    {
+      "word": "her",
+      "meaning": "cô ấy/bà ấy (tân ngữ)",
+      "phonetic": "/hɜːr/",
+      "pronunciation_guide": "đọc như hơ"
+    },
+    {
+      "word": "us",
+      "meaning": "chúng tôi (tân ngữ)",
+      "phonetic": "/ʌs/",
+      "pronunciation_guide": "đọc như ớt"
+    },
+    {
+      "word": "them",
+      "meaning": "họ/chúng nó (tân ngữ)",
+      "phonetic": "/ðɛm/",
+      "pronunciation_guide": "đọc như đe-m"
+    },
+    {
+      "word": "can",
+      "meaning": "có thể",
+      "phonetic": "/kæn/",
+      "pronunciation_guide": "đọc như kæn"
+    },
+    {
+      "word": "cat",
+      "meaning": "con mèo",
+      "phonetic": "/kæt/",
+      "pronunciation_guide": "đọc như két"
+    },
+    {
+      "word": "little",
+      "meaning": "nhỏ bé",
+      "phonetic": "/ˈlɪtl/",
+      "pronunciation_guide": "đọc như li-tồ"
+    },
+    {
+      "word": "funny",
+      "meaning": "hài hước",
+      "phonetic": "/ˈfʌni/",
+      "pronunciation_guide": "đọc như phăn-ni"
+    },
+    {
+      "word": "look",
+      "meaning": "nhìn",
+      "phonetic": "/lʊk/",
+      "pronunciation_guide": "đọc như lúc"
+    },
+    {
+      "word": "hungry",
+      "meaning": "đói",
+      "phonetic": "/ˈhʌŋɡri/",
+      "pronunciation_guide": "đọc như hăng-gri"
+    },
+    {
+      "word": "cake",
+      "meaning": "bánh ngọt",
+      "phonetic": "/keɪk/",
+      "pronunciation_guide": "đọc như kê-k"
+    },
+    {
+      "word": "flower",
+      "meaning": "bông hoa",
+      "phonetic": "/ˈflaʊər/",
+      "pronunciation_guide": "đọc như flao-ờ"
+    },
+    {
+      "word": "draw",
+      "meaning": "vẽ",
+      "phonetic": "/drɔː/",
+      "pronunciation_guide": "đọc như drò"
+    },
+    {
+      "word": "scary",
+      "meaning": "đáng sợ",
+      "phonetic": "/ˈskɛəri/",
+      "pronunciation_guide": "đọc như ske-ri"
+    },
+    {
+      "word": "dirty",
+      "meaning": "bẩn",
+      "phonetic": "/ˈdɜːrti/",
+      "pronunciation_guide": "đọc như đơ-ti"
+    },
+    {
+      "word": "ball",
+      "meaning": "quả bóng",
+      "phonetic": "/bɔːl/",
+      "pronunciation_guide": "đọc như bòl"
+    },
+    {
+      "word": "catch",
+      "meaning": "bắt",
+      "phonetic": "/kætʃ/",
+      "pronunciation_guide": "đọc như két-ch"
+    },
+    {
+      "word": "pretty",
+      "meaning": "xinh đẹp",
+      "phonetic": "/ˈprɪti/",
+      "pronunciation_guide": "đọc như pờ-ri-ti"
+    },
+    {
+      "word": "listen",
+      "meaning": "nghe",
+      "phonetic": "/ˈlɪsən/",
+      "pronunciation_guide": "đọc như li-sừn"
+    },
+    {
+      "word": "old",
+      "meaning": "tuổi/cũ",
+      "phonetic": "/oʊld/",
+      "pronunciation_guide": "đọc như ôu-lđ"
+    },
+    {
+      "word": "friend",
+      "meaning": "bạn bè",
+      "phonetic": "/frɛnd/",
+      "pronunciation_guide": "đọc như phờ-ren"
+    },
+    {
+      "word": "teacher",
+      "meaning": "giáo viên",
+      "phonetic": "/ˈtiːtʃər/",
+      "pronunciation_guide": "đọc như ti-chờ"
+    },
+    {
+      "word": "house",
+      "meaning": "ngôi nhà",
+      "phonetic": "/haʊs/",
+      "pronunciation_guide": "đọc như hao-s"
+    },
+    {
+      "word": "kitchen",
+      "meaning": "nhà bếp",
+      "phonetic": "/ˈkɪtʃɪn/",
+      "pronunciation_guide": "đọc như ki-chìn"
+    },
+    {
+      "word": "garden",
+      "meaning": "khu vườn",
+      "phonetic": "/ˈɡɑːrdən/",
+      "pronunciation_guide": "đọc như ga-đừn"
+    },
+    {
+      "word": "happy",
+      "meaning": "vui vẻ",
+      "phonetic": "/ˈhæpi/",
+      "pronunciation_guide": "đọc như hép-pi"
+    },
+    {
+      "word": "thirsty",
+      "meaning": "khát nước",
+      "phonetic": "/ˈθɜːrsti/",
+      "pronunciation_guide": "đọc như thơ-sti"
+    },
+    {
+      "word": "doctor",
+      "meaning": "bác sĩ",
+      "phonetic": "/ˈdɑːktər/",
+      "pronunciation_guide": "đọc như đók-tờ"
+    },
+    {
+      "word": "room",
+      "meaning": "phòng",
+      "phonetic": "/ruːm/",
+      "pronunciation_guide": "đọc như ru-m"
+    },
+    {
+      "word": "English",
+      "meaning": "tiếng Anh",
+      "phonetic": "/ˈɪŋɡlɪʃ/",
+      "pronunciation_guide": "đọc như inh-glít-s"
+    },
+    {
+      "word": "student",
+      "meaning": "học sinh",
+      "phonetic": "/ˈstuːdənt/",
+      "pronunciation_guide": "đọc như stu-đừnt"
+    },
+    {
+      "word": "tall",
+      "meaning": "cao",
+      "phonetic": "/tɔːl/",
+      "pronunciation_guide": "đọc như tòl"
+    },
+    {
+      "word": "swim",
+      "meaning": "bơi",
+      "phonetic": "/swɪm/",
+      "pronunciation_guide": "đọc như swim"
+    },
+    {
+      "word": "kite",
+      "meaning": "diều",
+      "phonetic": "/kaɪt/",
+      "pronunciation_guide": "đọc như kai-t"
+    },
+    {
+      "word": "bird",
+      "meaning": "con chim",
+      "phonetic": "/bɜːrd/",
+      "pronunciation_guide": "đọc như bơ-rđ"
+    },
+    {
+      "word": "hat",
+      "meaning": "mũ",
+      "phonetic": "/hæt/",
+      "pronunciation_guide": "đọc như hắt"
+    },
+    {
+      "word": "coat",
+      "meaning": "áo khoác",
+      "phonetic": "/koʊt/",
+      "pronunciation_guide": "đọc như kôu-t"
+    },
+    {
+      "word": "watch",
+      "meaning": "đồng hồ đeo tay",
+      "phonetic": "/wɑːtʃ/",
+      "pronunciation_guide": "đọc như wót-s"
+    },
+    {
+      "word": "dress",
+      "meaning": "váy",
+      "phonetic": "/drɛs/",
+      "pronunciation_guide": "đọc như dret-s"
+    },
+    {
+      "word": "red",
+      "meaning": "màu đỏ",
+      "phonetic": "/rɛd/",
+      "pronunciation_guide": "đọc như red"
+    },
+    {
+      "word": "car",
+      "meaning": "xe ô tô",
+      "phonetic": "/kɑːr/",
+      "pronunciation_guide": "đọc như ca-r"
+    },
+    {
+      "word": "small",
+      "meaning": "nhỏ",
+      "phonetic": "/smɔːl/",
+      "pronunciation_guide": "đọc như smòl"
+    },
+    {
+      "word": "big",
+      "meaning": "to",
+      "phonetic": "/bɪɡ/",
+      "pronunciation_guide": "đọc như big"
+    },
+    {
+      "word": "short",
+      "meaning": "ngắn",
+      "phonetic": "/ʃɔːrt/",
+      "pronunciation_guide": "đọc như s-short"
+    },
+    {
+      "word": "hair",
+      "meaning": "tóc",
+      "phonetic": "/hɛər/",
+      "pronunciation_guide": "đọc như he-r"
+    },
+    {
+      "word": "nose",
+      "meaning": "mũi",
+      "phonetic": "/noʊz/",
+      "pronunciation_guide": "đọc như nôu-z"
+    },
+    {
+      "word": "computer",
+      "meaning": "máy tính",
+      "phonetic": "/kəmˈpjuːtər/",
+      "pronunciation_guide": "đọc như kờm-piu-tờ"
+    },
+    {
+      "word": "bike",
+      "meaning": "xe đạp",
+      "phonetic": "/baɪk/",
+      "pronunciation_guide": "đọc như bai-k"
+    },
+    {
+      "word": "dog",
+      "meaning": "chó",
+      "phonetic": "/dɔːɡ/",
+      "pronunciation_guide": "đọc như đóg"
+    },
+    {
+      "word": "ride",
+      "meaning": "cưỡi/lái",
+      "phonetic": "/raɪd/",
+      "pronunciation_guide": "đọc như rai-đ"
+    },
+    {
+      "word": "horse",
+      "meaning": "ngựa",
+      "phonetic": "/hɔːrs/",
+      "pronunciation_guide": "đọc như ho-rs"
+    },
+    {
+      "word": "jump",
+      "meaning": "nhảy",
+      "phonetic": "/dʒʌmp/",
+      "pronunciation_guide": "đọc như dzăm-p"
+    },
+    {
+      "word": "tree",
+      "meaning": "cây",
+      "phonetic": "/triː/",
+      "pronunciation_guide": "đọc như t-ri"
+    },
+    {
+      "word": "walk",
+      "meaning": "đi bộ",
+      "phonetic": "/wɔːk/",
+      "pronunciation_guide": "đọc như wòk"
+    },
+    {
+      "word": "monkey",
+      "meaning": "khỉ",
+      "phonetic": "/ˈmʌŋki/",
+      "pronunciation_guide": "đọc như măng-ki"
+    },
+    {
+      "word": "TV",
+      "meaning": "TV",
+      "phonetic": "/ˌtiː ˈviː/",
+      "pronunciation_guide": "đọc như ti-vi"
+    },
+    {
+      "word": "park",
+      "meaning": "công viên",
+      "phonetic": "/pɑːrk/",
+      "pronunciation_guide": "đọc như pa-rk"
+    }
+  ],
+  "grammar": {
+    "structure": "1. Personal Pronouns (Subject: I, you, he, she, it, we, they; Object: me, you, him, her, it, us, them)2. Verb 'to be' (am, is, are): Affirmative, Negative, Interrogative forms.3. Verb 'have got'/'has got': Affirmative, Negative, Interrogative forms.4. Verb 'can': Affirmative, Negative, Interrogative forms.",
+    "examples": [
+      "Hi, I am Pat.",
+      "This is Chuck.",
+      "They are Bob and Alice.",
+      "Look at him!",
+      "Look at them!",
+      "Mike is ten years old.",
+      "Tim and I are friends.",
+      "I am not hungry.",
+      "Are you tall? Yes, I am. / No, I’m not.",
+      "I have got three hats.",
+      "Has it got small ears? No, it hasn't.",
+      "Have you got a car? Yes, I have. / No, I haven't.",
+      "Ian can ride a horse.",
+      "Fatimah can't ride a horse.",
+      "Can you stamp your feet? Yes, I can."
+    ]
+  },
+  "listening_passages": [
+    {
+      "id": 1,
+      "title": "Meet Pat and Chuck!",
+      "emoji": "👫",
+      "color": "from-sky-400 to-blue-600",
+      "sentences": [
+        "Hi! I am Pat.",
+        "I am ten years old.",
+        "I am a student.",
+        "I have got a little cat.",
+        "My cat is small and funny.",
+        "Its name is Max.",
+        "This is my friend Chuck.",
+        "He is tall.",
+        "He has got a red bike.",
+        "He can ride his bike very fast!",
+        "We are friends.",
+        "We can swim and we can jump.",
+        "We are very happy!"
+      ],
+      "questions": [
+        {
+          "id": 1,
+          "type": "mc",
+          "question": "How old is Pat?",
+          "options": [
+            "Eight",
+            "Nine",
+            "Ten",
+            "Twelve"
+          ],
+          "correct": "Ten"
+        },
+        {
+          "id": 2,
+          "type": "mc",
+          "question": "What has Pat got?",
+          "options": [
+            "A dog",
+            "A cat",
+            "A bird",
+            "A fish"
+          ],
+          "correct": "A cat"
+        },
+        {
+          "id": 3,
+          "type": "mc",
+          "question": "What is the cat's name?",
+          "options": [
+            "Pat",
+            "Chuck",
+            "Max",
+            "Bob"
+          ],
+          "correct": "Max"
+        },
+        {
+          "id": 4,
+          "type": "tf",
+          "question": "Chuck is tall.",
+          "correct": "true"
+        },
+        {
+          "id": 5,
+          "type": "tf",
+          "question": "Chuck has got a blue bike.",
+          "correct": "false"
+        },
+        {
+          "id": 6,
+          "type": "mc",
+          "question": "Can Pat and Chuck swim?",
+          "options": [
+            "Yes, they can.",
+            "No, they can't.",
+            "Only Pat can.",
+            "Only Chuck can."
+          ],
+          "correct": "Yes, they can."
+        },
+        {
+          "id": 7,
+          "type": "tf",
+          "question": "Pat and Chuck are sad.",
+          "correct": "false"
+        },
+        {
+          "id": 8,
+          "type": "tf",
+          "question": "Max is a big cat.",
+          "correct": "false"
+        },
+        {
+          "id": 9,
+          "type": "mc",
+          "question": "What can Pat and Chuck do together?",
+          "options": [
+            "Swim and jump",
+            "Ride and swim",
+            "Draw and jump",
+            "Climb and run"
+          ],
+          "correct": "Swim and jump"
+        },
+        {
+          "id": 10,
+          "type": "mc",
+          "question": "What colour is Chuck's bike?",
+          "options": [
+            "Blue",
+            "Green",
+            "Red",
+            "Yellow"
+          ],
+          "correct": "Red"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "Ian and Fatimah",
+      "emoji": "🏇",
+      "color": "from-emerald-400 to-teal-600",
+      "sentences": [
+        "This is Ian.",
+        "He is my friend.",
+        "Ian can ride a horse.",
+        "He is very good at it!",
+        "Ian has got a big horse.",
+        "The horse is brown and beautiful.",
+        "This is Fatimah.",
+        "She is a student.",
+        "Fatimah can't ride a horse.",
+        "But she can swim very well!",
+        "She has got a red dress.",
+        "We are all friends.",
+        "We are very happy!"
+      ],
+      "questions": [
+        {
+          "id": 1,
+          "type": "tf",
+          "question": "Ian can ride a horse.",
+          "correct": "true"
+        },
+        {
+          "id": 2,
+          "type": "mc",
+          "question": "What color is Ian's horse?",
+          "options": [
+            "Black",
+            "White",
+            "Brown",
+            "Red"
+          ],
+          "correct": "Brown"
+        },
+        {
+          "id": 3,
+          "type": "tf",
+          "question": "Fatimah can ride a horse.",
+          "correct": "false"
+        },
+        {
+          "id": 4,
+          "type": "mc",
+          "question": "What can Fatimah do well?",
+          "options": [
+            "Ride a horse",
+            "Swim",
+            "Jump",
+            "Skate"
+          ],
+          "correct": "Swim"
+        },
+        {
+          "id": 5,
+          "type": "mc",
+          "question": "What has Fatimah got?",
+          "options": [
+            "A blue dress",
+            "A red dress",
+            "A hat",
+            "A coat"
+          ],
+          "correct": "A red dress"
+        },
+        {
+          "id": 6,
+          "type": "tf",
+          "question": "Ian and Fatimah are friends.",
+          "correct": "true"
+        },
+        {
+          "id": 7,
+          "type": "tf",
+          "question": "Ian's horse is small.",
+          "correct": "false"
+        },
+        {
+          "id": 8,
+          "type": "mc",
+          "question": "Is Fatimah good at swimming?",
+          "options": [
+            "Yes, very well.",
+            "No, not at all.",
+            "A little bit.",
+            "We don't know."
+          ],
+          "correct": "Yes, very well."
+        },
+        {
+          "id": 9,
+          "type": "mc",
+          "question": "Who is a student in the passage?",
+          "options": [
+            "Ian",
+            "Fatimah",
+            "Both of them",
+            "Neither"
+          ],
+          "correct": "Fatimah"
+        },
+        {
+          "id": 10,
+          "type": "tf",
+          "question": "Ian and Fatimah are happy.",
+          "correct": "true"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "A Day at School",
+      "emoji": "🏫",
+      "color": "from-violet-400 to-purple-600",
+      "sentences": [
+        "Hello! I am Tim.",
+        "I am a student.",
+        "My teacher is Mrs. Brown.",
+        "She is very pretty and kind.",
+        "I have got a big bag.",
+        "My bag has got books and a pencil.",
+        "My friend Alice is tall.",
+        "She has got long hair.",
+        "Alice can draw very well.",
+        "I can't draw, but I can swim!",
+        "We are in the same room.",
+        "We are good friends.",
+        "We are happy at school!"
+      ],
+      "questions": [
+        {
+          "id": 1,
+          "type": "mc",
+          "question": "What is the teacher's name?",
+          "options": [
+            "Mrs. Alice",
+            "Mrs. Tim",
+            "Mrs. Brown",
+            "Mrs. Max"
+          ],
+          "correct": "Mrs. Brown"
+        },
+        {
+          "id": 2,
+          "type": "tf",
+          "question": "Tim has got a small bag.",
+          "correct": "false"
+        },
+        {
+          "id": 3,
+          "type": "mc",
+          "question": "What is in Tim's bag?",
+          "options": [
+            "Books and a pencil",
+            "Books and a pen",
+            "A ball",
+            "A cat"
+          ],
+          "correct": "Books and a pencil"
+        },
+        {
+          "id": 4,
+          "type": "tf",
+          "question": "Alice has got short hair.",
+          "correct": "false"
+        },
+        {
+          "id": 5,
+          "type": "mc",
+          "question": "What can Alice do well?",
+          "options": [
+            "Swim",
+            "Ride a bike",
+            "Draw",
+            "Jump"
+          ],
+          "correct": "Draw"
+        },
+        {
+          "id": 6,
+          "type": "mc",
+          "question": "What can Tim do?",
+          "options": [
+            "Draw",
+            "Swim",
+            "Ride a horse",
+            "Skate"
+          ],
+          "correct": "Swim"
+        },
+        {
+          "id": 7,
+          "type": "tf",
+          "question": "Tim and Alice are in the same room.",
+          "correct": "true"
+        },
+        {
+          "id": 8,
+          "type": "mc",
+          "question": "Can Tim draw?",
+          "options": [
+            "Yes, very well.",
+            "No, he can't.",
+            "A little.",
+            "Yes, he can."
+          ],
+          "correct": "No, he can't."
+        },
+        {
+          "id": 9,
+          "type": "tf",
+          "question": "Mrs. Brown is Tim's teacher.",
+          "correct": "true"
+        },
+        {
+          "id": 10,
+          "type": "mc",
+          "question": "How does Tim describe Mrs. Brown?",
+          "options": [
+            "Tall and funny",
+            "Pretty and kind",
+            "Short and scary",
+            "Old and dirty"
+          ],
+          "correct": "Pretty and kind"
+        }
+      ]
+    }
+  ],
+  "scramble_sentences": [
+    {
+      "id": 1,
+      "words": [
+        "I",
+        "am",
+        "a",
+        "student",
+        "."
+      ],
+      "hint": "Tôi là một học sinh."
+    },
+    {
+      "id": 2,
+      "words": [
+        "She",
+        "is",
+        "tall",
+        "and",
+        "pretty",
+        "."
+      ],
+      "hint": "Cô ấy cao và xinh đẹp."
+    },
+    {
+      "id": 3,
+      "words": [
+        "They",
+        "are",
+        "my",
+        "friends",
+        "."
+      ],
+      "hint": "Họ là bạn của tôi."
+    },
+    {
+      "id": 4,
+      "words": [
+        "I",
+        "am",
+        "not",
+        "hungry",
+        "."
+      ],
+      "hint": "Tôi không đói."
+    },
+    {
+      "id": 5,
+      "words": [
+        "Are",
+        "you",
+        "a",
+        "teacher",
+        "?"
+      ],
+      "hint": "Bạn có phải là giáo viên không?"
+    },
+    {
+      "id": 6,
+      "words": [
+        "Is",
+        "he",
+        "ten",
+        "years",
+        "old",
+        "?"
+      ],
+      "hint": "Anh ấy mười tuổi phải không?"
+    },
+    {
+      "id": 7,
+      "words": [
+        "I",
+        "have",
+        "got",
+        "a",
+        "little",
+        "cat",
+        "."
+      ],
+      "hint": "Tôi có một con mèo nhỏ."
+    },
+    {
+      "id": 8,
+      "words": [
+        "She",
+        "has",
+        "got",
+        "long",
+        "hair",
+        "."
+      ],
+      "hint": "Cô ấy có tóc dài."
+    },
+    {
+      "id": 9,
+      "words": [
+        "They",
+        "have",
+        "got",
+        "a",
+        "big",
+        "house",
+        "."
+      ],
+      "hint": "Họ có một ngôi nhà to."
+    },
+    {
+      "id": 10,
+      "words": [
+        "He",
+        "has",
+        "not",
+        "got",
+        "a",
+        "car",
+        "."
+      ],
+      "hint": "Anh ấy không có xe ô tô."
+    },
+    {
+      "id": 11,
+      "words": [
+        "Have",
+        "you",
+        "got",
+        "a",
+        "computer",
+        "?"
+      ],
+      "hint": "Bạn có máy tính không?"
+    },
+    {
+      "id": 12,
+      "words": [
+        "Has",
+        "it",
+        "got",
+        "small",
+        "ears",
+        "?"
+      ],
+      "hint": "Nó có đôi tai nhỏ không?"
+    },
+    {
+      "id": 13,
+      "words": [
+        "He",
+        "can",
+        "ride",
+        "a",
+        "horse",
+        "."
+      ],
+      "hint": "Anh ấy có thể cưỡi ngựa."
+    },
+    {
+      "id": 14,
+      "words": [
+        "She",
+        "cannot",
+        "swim",
+        "."
+      ],
+      "hint": "Cô ấy không thể bơi."
+    },
+    {
+      "id": 15,
+      "words": [
+        "Can",
+        "you",
+        "climb",
+        "a",
+        "tree",
+        "?"
+      ],
+      "hint": "Bạn có thể leo cây không?"
+    }
+  ],
+  "qa_questions": [
+    {
+      "id": 1,
+      "situation": "Ban la hoc sinh, ai do hoi ban:",
+      "question": "Are you a student?",
+      "answers": [
+        "Yes, I am.",
+        "Yes, I is.",
+        "Yes, I have.",
+        "Yes, I can."
+      ],
+      "correct": "Yes, I am.",
+      "explanation": "Cau hoi dung are, tra loi xac nhan: Yes, I am."
+    },
+    {
+      "id": 2,
+      "situation": "Tim KHONG phai giao vien. Ai do hoi:",
+      "question": "Is Tim a teacher?",
+      "answers": [
+        "No, he is not.",
+        "No, he has not.",
+        "No, he cannot.",
+        "No, he does not."
+      ],
+      "correct": "No, he is not.",
+      "explanation": "Cau hoi dung is, phu dinh la is not -> No, he is not."
+    },
+    {
+      "id": 3,
+      "situation": "Alice va Tim DANG o cung phong. Ai do hoi:",
+      "question": "Are Alice and Tim in the same room?",
+      "answers": [
+        "Yes, they are.",
+        "Yes, they is.",
+        "Yes, they have.",
+        "Yes, they can."
+      ],
+      "correct": "Yes, they are.",
+      "explanation": "Chu ngu so nhieu dung are, xac nhan: Yes, they are."
+    },
+    {
+      "id": 4,
+      "situation": "Con meo dang o trong vuon. Ai do hoi:",
+      "question": "Is the cat in the garden?",
+      "answers": [
+        "Yes, it is.",
+        "Yes, it are.",
+        "Yes, it has.",
+        "Yes, it can."
+      ],
+      "correct": "Yes, it is.",
+      "explanation": "Vat, do vat dung it, xac nhan: Yes, it is."
+    },
+    {
+      "id": 5,
+      "situation": "Ban CO mot con meo. Ai do hoi:",
+      "question": "Have you got a cat?",
+      "answers": [
+        "Yes, I have.",
+        "Yes, I am.",
+        "Yes, I can.",
+        "Yes, I got."
+      ],
+      "correct": "Yes, I have.",
+      "explanation": "Cau hoi have got, tra loi xac nhan: Yes, I have."
+    },
+    {
+      "id": 6,
+      "situation": "Con cho KHONG co tai nho. Ai do hoi:",
+      "question": "Has it got small ears?",
+      "answers": [
+        "No, it has not.",
+        "No, it is not.",
+        "No, it cannot.",
+        "No, it does not."
+      ],
+      "correct": "No, it has not.",
+      "explanation": "Cau hoi has got, phu dinh: No, it has not."
+    },
+    {
+      "id": 7,
+      "situation": "Chuck CO xe dap do. Ai do hoi:",
+      "question": "Has Chuck got a red bike?",
+      "answers": [
+        "Yes, he has.",
+        "Yes, he is.",
+        "Yes, he can.",
+        "Yes, he does."
+      ],
+      "correct": "Yes, he has.",
+      "explanation": "Has got ngoi thu 3, xac nhan: Yes, he has."
+    },
+    {
+      "id": 8,
+      "situation": "Pat va Chuck KHONG co o to. Ai do hoi:",
+      "question": "Have Pat and Chuck got a car?",
+      "answers": [
+        "No, they have not.",
+        "No, they are not.",
+        "No, they cannot.",
+        "No, they do not."
+      ],
+      "correct": "No, they have not.",
+      "explanation": "So nhieu voi have got, phu dinh: No, they have not."
+    },
+    {
+      "id": 9,
+      "situation": "Alice CO toc dai. Ai do hoi:",
+      "question": "Has Alice got long hair?",
+      "answers": [
+        "Yes, she has.",
+        "Yes, she is.",
+        "Yes, she can.",
+        "Yes, she does."
+      ],
+      "correct": "Yes, she has.",
+      "explanation": "Has got ngoi nu thu 3, xac nhan: Yes, she has."
+    },
+    {
+      "id": 10,
+      "situation": "Ban CO THE boi. Ai do hoi:",
+      "question": "Can you swim?",
+      "answers": [
+        "Yes, I can.",
+        "Yes, I am.",
+        "Yes, I have.",
+        "Yes, I do."
+      ],
+      "correct": "Yes, I can.",
+      "explanation": "Cau hoi can, xac nhan: Yes, I can."
+    },
+    {
+      "id": 11,
+      "situation": "Fatimah KHONG THE cuoi ngua. Ai do hoi:",
+      "question": "Can Fatimah ride a horse?",
+      "answers": [
+        "No, she cannot.",
+        "No, she is not.",
+        "No, she has not.",
+        "No, she does not."
+      ],
+      "correct": "No, she cannot.",
+      "explanation": "Cau hoi can, phu dinh: No, she cannot."
+    },
+    {
+      "id": 12,
+      "situation": "Ian CO THE leo cay. Ai do hoi:",
+      "question": "Can Ian climb a tree?",
+      "answers": [
+        "Yes, he can.",
+        "Yes, he is.",
+        "Yes, he has.",
+        "Yes, he does."
+      ],
+      "correct": "Yes, he can.",
+      "explanation": "Can ngoi thu 3 so it, xac nhan: Yes, he can."
+    },
+    {
+      "id": 13,
+      "situation": "Chung toi KHONG THE truot pa-tanh. Ai do hoi:",
+      "question": "Can you and Tim skate?",
+      "answers": [
+        "No, we cannot.",
+        "No, we are not.",
+        "No, we have not.",
+        "No, we do not."
+      ],
+      "correct": "No, we cannot.",
+      "explanation": "Can voi chu ngu we, phu dinh: No, we cannot."
+    },
+    {
+      "id": 14,
+      "situation": "Alice KHONG nho (Alice cao). Ai do hoi:",
+      "question": "Is Alice short?",
+      "answers": [
+        "No, she is not.",
+        "No, she has not.",
+        "No, she cannot.",
+        "No, she will not."
+      ],
+      "correct": "No, she is not.",
+      "explanation": "Mo ta ngoai hinh dung be, phu dinh is not cho ngoi thu 3."
+    },
+    {
+      "id": 15,
+      "situation": "Tim dang vui ve. Ai do hoi:",
+      "question": "Is Tim happy?",
+      "answers": [
+        "Yes, he is.",
+        "Yes, he has.",
+        "Yes, he can.",
+        "Yes, he are."
+      ],
+      "correct": "Yes, he is.",
+      "explanation": "Mo ta trang thai dung be, Yes, he is cho ngoi thu 3."
+    }
+  ]
+}

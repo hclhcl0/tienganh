@@ -1,0 +1,940 @@
+{
+  "unit_id": 4,
+  "unit_title": "There is / There are - Some / Any",
+  "emoji": "🛒",
+  "color": "from-orange-400 to-amber-500",
+  "vocabulary": [
+    {
+      "word": "hospital",
+      "meaning": "bệnh viện",
+      "phonetic": "/ˈhɒspɪtl/",
+      "pronunciation_guide": "hó-spit-tồ"
+    },
+    {
+      "word": "bank",
+      "meaning": "ngân hàng",
+      "phonetic": "/bæŋk/",
+      "pronunciation_guide": "băngk"
+    },
+    {
+      "word": "supermarket",
+      "meaning": "siêu thị",
+      "phonetic": "/ˈsuːpərmɑːrkɪt/",
+      "pronunciation_guide": "su-pờ-ma-kịt"
+    },
+    {
+      "word": "café",
+      "meaning": "quán cà phê",
+      "phonetic": "/ˈkæfeɪ/",
+      "pronunciation_guide": "ca-fê"
+    },
+    {
+      "word": "library",
+      "meaning": "thư viện",
+      "phonetic": "/ˈlaɪbrəri/",
+      "pronunciation_guide": "lai-brờ-ri"
+    },
+    {
+      "word": "theatre",
+      "meaning": "nhà hát",
+      "phonetic": "/ˈθiːətər/",
+      "pronunciation_guide": "thi-ơ-tờ"
+    },
+    {
+      "word": "bus stop",
+      "meaning": "trạm xe buýt",
+      "phonetic": "/bʌs stɒp/",
+      "pronunciation_guide": "bớt-stop"
+    },
+    {
+      "word": "street",
+      "meaning": "đường phố",
+      "phonetic": "/striːt/",
+      "pronunciation_guide": "strít"
+    },
+    {
+      "word": "garden",
+      "meaning": "khu vườn",
+      "phonetic": "/ˈɡɑːrdn/",
+      "pronunciation_guide": "ga-đừn"
+    },
+    {
+      "word": "slide",
+      "meaning": "cầu trượt",
+      "phonetic": "/slaɪd/",
+      "pronunciation_guide": "slaid"
+    },
+    {
+      "word": "swing",
+      "meaning": "xích đu",
+      "phonetic": "/swɪŋ/",
+      "pronunciation_guide": "swing"
+    },
+    {
+      "word": "chair",
+      "meaning": "ghế",
+      "phonetic": "/tʃeər/",
+      "pronunciation_guide": "che-ờ"
+    },
+    {
+      "word": "table",
+      "meaning": "bàn",
+      "phonetic": "/ˈteɪbl/",
+      "pronunciation_guide": "thê-bồ"
+    },
+    {
+      "word": "children",
+      "meaning": "những đứa trẻ",
+      "phonetic": "/ˈtʃɪldrən/",
+      "pronunciation_guide": "chíl-đờn"
+    },
+    {
+      "word": "birthday cake",
+      "meaning": "bánh sinh nhật",
+      "phonetic": "/ˈbɜːrθdeɪ keɪk/",
+      "pronunciation_guide": "bớt-đây kêk"
+    },
+    {
+      "word": "lollipop",
+      "meaning": "kẹo mút",
+      "phonetic": "/ˈlɒlɪpɒp/",
+      "pronunciation_guide": "lo-li-póp"
+    },
+    {
+      "word": "present",
+      "meaning": "quà",
+      "phonetic": "/ˈpreznt/",
+      "pronunciation_guide": "pre-dừn"
+    },
+    {
+      "word": "cheese",
+      "meaning": "phô mai",
+      "phonetic": "/tʃiːz/",
+      "pronunciation_guide": "chí-z"
+    },
+    {
+      "word": "banana",
+      "meaning": "chuối",
+      "phonetic": "/bəˈnænə/",
+      "pronunciation_guide": "bờ-na-nờ"
+    },
+    {
+      "word": "bread",
+      "meaning": "bánh mì",
+      "phonetic": "/bred/",
+      "pronunciation_guide": "bred"
+    },
+    {
+      "word": "tomato",
+      "meaning": "cà chua",
+      "phonetic": "/təˈmɑːtoʊ/",
+      "pronunciation_guide": "tờ-ma-tô"
+    },
+    {
+      "word": "milk",
+      "meaning": "sữa",
+      "phonetic": "/mɪlk/",
+      "pronunciation_guide": "míl-k"
+    },
+    {
+      "word": "orange",
+      "meaning": "cam",
+      "phonetic": "/ˈɒrɪndʒ/",
+      "pronunciation_guide": "o-rìn-j"
+    },
+    {
+      "word": "apple",
+      "meaning": "táo",
+      "phonetic": "/ˈæpl/",
+      "pronunciation_guide": "áp-pồ"
+    },
+    {
+      "word": "carrot",
+      "meaning": "cà rốt",
+      "phonetic": "/ˈkærət/",
+      "pronunciation_guide": "ca-rốt"
+    }
+  ],
+  "grammar": {
+    "structure": "1. There is / There are (Có...):\n   - Khẳng định (Affirmative):\n     - There is + a/an + danh từ số ít (singular noun).\n     - There are + some + danh từ số nhiều (plural noun).\n   - Phủ định (Negative):\n     - There isn't + a/an + danh từ số ít (singular noun).\n     - There aren't + any + danh từ số nhiều (plural noun).\n   - Nghi vấn (Interrogative):\n     - Is there + a/an + danh từ số ít (singular noun)?\n     - Are there + any + danh từ số nhiều (plural noun)?\n\n2. Some / Any (Một vài/Một chút):\n   - \"Some\" dùng trong câu khẳng định với cả danh từ đếm được số nhiều và danh từ không đếm được.\n   - \"Any\" dùng trong câu phủ định và câu hỏi với cả danh từ đếm được số nhiều và danh từ không đếm được.",
+    "examples": [
+      "There's a baker's and a bank.",
+      "There are two sweet shops.",
+      "Is there a hospital in Hallam Street? Yes, there is.",
+      "Are there two cafes in Quick Street? No, there aren't.",
+      "There are some tomatoes.",
+      "There is some bread.",
+      "Are there any oranges?",
+      "Is there any milk?",
+      "No, there isn't any milk."
+    ]
+  },
+  "listening_passages": [
+    {
+      "id": 1,
+      "title": "A Trip to Happy Market",
+      "emoji": "🍎",
+      "color": "from-red-400 to-pink-600",
+      "sentences": [
+        "Today, Lily and Tom are going to Happy Market.",
+        "They want to buy some food for a picnic.",
+        "First, they need some fruit.",
+        "There are many apples. They will buy some red apples.",
+        "There are also some sweet bananas. They will get a big bunch.",
+        "Lily asks, \"Is there any orange juice?\" \"Yes, there is a big carton of orange juice,\" Tom replies.",
+        "Tom says, \"Let's buy some bread for sandwiches.\"",
+        "There is a fresh loaf of bread.",
+        "Lily asks, \"Are there any tomatoes for our salad?\"",
+        "\"Yes, there are some nice red tomatoes,\" Tom replies.",
+        "\"Oh, and we need some cheese!\" Lily remembers.",
+        "There is a lot of cheese.",
+        "They are happy because they have a lot of food now.",
+        "They are ready for their picnic!"
+      ],
+      "questions": [
+        {
+          "id": 1,
+          "type": "mc",
+          "question": "Where are Lily and Tom going today?",
+          "correct": "To Happy Market",
+          "options": [
+            "To the park",
+            "To Happy Market",
+            "To the library",
+            "To a café"
+          ]
+        },
+        {
+          "id": 2,
+          "type": "tf",
+          "question": "They want to buy new clothes for a picnic.",
+          "correct": "false",
+          "options": []
+        },
+        {
+          "id": 3,
+          "type": "mc",
+          "question": "What kind of fruit do they buy first?",
+          "correct": "Apples",
+          "options": [
+            "Bananas",
+            "Oranges",
+            "Apples",
+            "Pineapples"
+          ]
+        },
+        {
+          "id": 4,
+          "type": "tf",
+          "question": "There isn't any orange juice at the market.",
+          "correct": "false",
+          "options": []
+        },
+        {
+          "id": 5,
+          "type": "mc",
+          "question": "What does Tom want to buy for sandwiches?",
+          "correct": "Bread",
+          "options": [
+            "Bread",
+            "Cheese",
+            "Tomatoes",
+            "Bananas"
+          ]
+        },
+        {
+          "id": 6,
+          "type": "tf",
+          "question": "There are no tomatoes for their salad.",
+          "correct": "false",
+          "options": []
+        },
+        {
+          "id": 7,
+          "type": "mc",
+          "question": "What else does Lily remember they need?",
+          "correct": "Cheese",
+          "options": [
+            "Milk",
+            "Butter",
+            "Cheese",
+            "Sugar"
+          ]
+        },
+        {
+          "id": 8,
+          "type": "tf",
+          "question": "There isn't much cheese at Happy Market.",
+          "correct": "false",
+          "options": []
+        },
+        {
+          "id": 9,
+          "type": "mc",
+          "question": "How do Lily and Tom feel about their shopping?",
+          "correct": "Happy",
+          "options": [
+            "Sad",
+            "Tired",
+            "Hungry",
+            "Happy"
+          ]
+        },
+        {
+          "id": 10,
+          "type": "tf",
+          "question": "They are going to eat dinner at home.",
+          "correct": "false",
+          "options": []
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "My Cozy Room",
+      "emoji": "🏡",
+      "color": "from-sky-400 to-blue-600",
+      "sentences": [
+        "Hello! This is my room.",
+        "It's not very big, but it's cozy and colorful.",
+        "There is a comfortable bed next to the window.",
+        "Above the bed, there is a small shelf with some books.",
+        "On the desk, there is a computer and a lamp.",
+        "There isn't a TV in my room, but that's okay.",
+        "There are some posters of my favorite animals on the wall.",
+        "Are there any toys? Yes, there are a lot of toys in a big box under the desk.",
+        "There is also a small rug on the floor.",
+        "Is there any food in my room? No, there isn't any food here.",
+        "My mum says no food in the bedroom!",
+        "I keep my clothes in a wardrobe opposite the bed.",
+        "There are three chairs in my room for my friends.",
+        "I love my room very much!"
+      ],
+      "questions": [
+        {
+          "id": 1,
+          "type": "mc",
+          "question": "What is next to the window in the room?",
+          "correct": "A bed",
+          "options": [
+            "A desk",
+            "A bed",
+            "A wardrobe",
+            "A chair"
+          ]
+        },
+        {
+          "id": 2,
+          "type": "tf",
+          "question": "There is a TV in the room.",
+          "correct": "false",
+          "options": []
+        },
+        {
+          "id": 3,
+          "type": "mc",
+          "question": "What is above the bed?",
+          "correct": "A shelf with books",
+          "options": [
+            "A lamp",
+            "A computer",
+            "A shelf with books",
+            "Posters"
+          ]
+        },
+        {
+          "id": 4,
+          "type": "tf",
+          "question": "There are no posters on the wall.",
+          "correct": "false",
+          "options": []
+        },
+        {
+          "id": 5,
+          "type": "mc",
+          "question": "Where are the toys?",
+          "correct": "In a box under the desk",
+          "options": [
+            "On the bed",
+            "In the wardrobe",
+            "In a box under the desk",
+            "On the shelf"
+          ]
+        },
+        {
+          "id": 6,
+          "type": "tf",
+          "question": "There is some food in the room.",
+          "correct": "false",
+          "options": []
+        },
+        {
+          "id": 7,
+          "type": "mc",
+          "question": "How many chairs are there in the room?",
+          "correct": "Three",
+          "options": [
+            "Two",
+            "One",
+            "Four",
+            "Three"
+          ]
+        },
+        {
+          "id": 8,
+          "type": "tf",
+          "question": "The room is very big.",
+          "correct": "false",
+          "options": []
+        },
+        {
+          "id": 9,
+          "type": "mc",
+          "question": "What does the narrator keep clothes in?",
+          "correct": "A wardrobe",
+          "options": [
+            "A box",
+            "A wardrobe",
+            "Under the bed",
+            "On the chair"
+          ]
+        },
+        {
+          "id": 10,
+          "type": "tf",
+          "question": "The narrator dislikes their room.",
+          "correct": "false",
+          "options": []
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "The Busy Playground",
+      "emoji": "🌳",
+      "color": "from-emerald-400 to-teal-600",
+      "sentences": [
+        "Look at the playground!",
+        "It's a beautiful day, and many children are here.",
+        "There are two big swings, and some boys are playing on them.",
+        "Near the swings, there is a long slide.",
+        "Is there a teacher? Yes, there is one teacher watching the children.",
+        "There are also some birds singing in the trees.",
+        "Are there any cats? No, there aren't any cats today.",
+        "Some girls are playing with a big ball.",
+        "There are some benches under the trees for parents.",
+        "Is there any ice cream? Yes, there is an ice cream truck outside the park!",
+        "There isn't any rain today, so everyone is happy.",
+        "The playground is full of fun and laughter.",
+        "There are many colorful flowers around the park.",
+        "There are no sad faces here, just happy smiles."
+      ],
+      "questions": [
+        {
+          "id": 1,
+          "type": "mc",
+          "question": "What kind of day is it at the playground?",
+          "correct": "Beautiful",
+          "options": [
+            "Rainy",
+            "Cloudy",
+            "Beautiful",
+            "Windy"
+          ]
+        },
+        {
+          "id": 2,
+          "type": "tf",
+          "question": "There is only one swing in the playground.",
+          "correct": "false",
+          "options": []
+        },
+        {
+          "id": 3,
+          "type": "mc",
+          "question": "Who is watching the children?",
+          "correct": "A teacher",
+          "options": [
+            "A parent",
+            "A dog",
+            "A teacher",
+            "A cat"
+          ]
+        },
+        {
+          "id": 4,
+          "type": "tf",
+          "question": "There are no birds singing.",
+          "correct": "false",
+          "options": []
+        },
+        {
+          "id": 5,
+          "type": "mc",
+          "question": "What are some girls playing with?",
+          "correct": "A big ball",
+          "options": [
+            "A toy car",
+            "A doll",
+            "A big ball",
+            "A kite"
+          ]
+        },
+        {
+          "id": 6,
+          "type": "tf",
+          "question": "There are some cats in the playground.",
+          "correct": "false",
+          "options": []
+        },
+        {
+          "id": 7,
+          "type": "mc",
+          "question": "Where are the benches for parents?",
+          "correct": "Under the trees",
+          "options": [
+            "Next to the slide",
+            "Under the trees",
+            "Near the gate",
+            "On the grass"
+          ]
+        },
+        {
+          "id": 8,
+          "type": "tf",
+          "question": "There is no ice cream available.",
+          "correct": "false",
+          "options": []
+        },
+        {
+          "id": 9,
+          "type": "mc",
+          "question": "What is the playground full of?",
+          "correct": "Fun and laughter",
+          "options": [
+            "Silence",
+            "Water",
+            "Fun and laughter",
+            "Trash"
+          ]
+        },
+        {
+          "id": 10,
+          "type": "tf",
+          "question": "There are many sad faces in the park.",
+          "correct": "false",
+          "options": []
+        }
+      ]
+    }
+  ],
+  "scramble_sentences": [
+    {
+      "id": 1,
+      "words": [
+        "There",
+        "is",
+        "a",
+        "big",
+        "apple",
+        "on",
+        "the",
+        "table",
+        "."
+      ],
+      "hint": "Có một quả táo lớn trên bàn."
+    },
+    {
+      "id": 2,
+      "words": [
+        "Are",
+        "there",
+        "any",
+        "cats",
+        "in",
+        "the",
+        "garden",
+        "?"
+      ],
+      "hint": "Có con mèo nào trong vườn không?"
+    },
+    {
+      "id": 3,
+      "words": [
+        "There",
+        "are",
+        "some",
+        "books",
+        "on",
+        "the",
+        "shelf",
+        "."
+      ],
+      "hint": "Có một vài cuốn sách trên kệ."
+    },
+    {
+      "id": 4,
+      "words": [
+        "Is",
+        "there",
+        "any",
+        "milk",
+        "in",
+        "the",
+        "fridge",
+        "?"
+      ],
+      "hint": "Có sữa trong tủ lạnh không?"
+    },
+    {
+      "id": 5,
+      "words": [
+        "There",
+        "isn't",
+        "a",
+        "park",
+        "near",
+        "my",
+        "house",
+        "."
+      ],
+      "hint": "Không có công viên nào gần nhà tôi."
+    },
+    {
+      "id": 6,
+      "words": [
+        "There",
+        "are",
+        "three",
+        "children",
+        "playing",
+        "outside",
+        "."
+      ],
+      "hint": "Có ba đứa trẻ đang chơi bên ngoài."
+    },
+    {
+      "id": 7,
+      "words": [
+        "We",
+        "need",
+        "some",
+        "sugar",
+        "for",
+        "the",
+        "cake",
+        "."
+      ],
+      "hint": "Chúng ta cần một ít đường để làm bánh."
+    },
+    {
+      "id": 8,
+      "words": [
+        "There",
+        "aren't",
+        "any",
+        "chairs",
+        "in",
+        "this",
+        "room",
+        "."
+      ],
+      "hint": "Không có cái ghế nào trong phòng này."
+    },
+    {
+      "id": 9,
+      "words": [
+        "Is",
+        "there",
+        "a",
+        "bus",
+        "stop",
+        "on",
+        "this",
+        "street",
+        "?"
+      ],
+      "hint": "Có trạm xe buýt trên con đường này không?"
+    },
+    {
+      "id": 10,
+      "words": [
+        "There",
+        "is",
+        "some",
+        "bread",
+        "for",
+        "breakfast",
+        "."
+      ],
+      "hint": "Có một ít bánh mì cho bữa sáng."
+    },
+    {
+      "id": 11,
+      "words": [
+        "Are",
+        "there",
+        "any",
+        "pencils",
+        "in",
+        "your",
+        "bag",
+        "?"
+      ],
+      "hint": "Có cây bút chì nào trong cặp của bạn không?"
+    },
+    {
+      "id": 12,
+      "words": [
+        "There",
+        "is",
+        "a",
+        "teacher",
+        "in",
+        "the",
+        "classroom",
+        "."
+      ],
+      "hint": "Có một giáo viên trong lớp học."
+    },
+    {
+      "id": 13,
+      "words": [
+        "There",
+        "aren't",
+        "any",
+        "oranges",
+        "on",
+        "the",
+        "table",
+        "."
+      ],
+      "hint": "Không có quả cam nào trên bàn."
+    },
+    {
+      "id": 14,
+      "words": [
+        "I",
+        "have",
+        "some",
+        "water",
+        "in",
+        "my",
+        "bottle",
+        "."
+      ],
+      "hint": "Tôi có một ít nước trong chai của tôi."
+    },
+    {
+      "id": 15,
+      "words": [
+        "There",
+        "is",
+        "a",
+        "flower",
+        "in",
+        "the",
+        "vase",
+        "."
+      ],
+      "hint": "Có một bông hoa trong lọ."
+    }
+  ],
+  "qa_questions": [
+    {
+      "id": 1,
+      "situation": "Bạn đang đói và thấy bánh mì trên bàn.",
+      "question": "Is there any bread for me?",
+      "answers": [
+        "Yes, there is some.",
+        "No, there isn't any.",
+        "Yes, I am hungry.",
+        "No, I like bread."
+      ],
+      "correct": "Yes, there is some.",
+      "explanation": "Sử dụng 'some' trong câu khẳng định khi nói về danh từ không đếm được."
+    },
+    {
+      "id": 2,
+      "situation": "Bạn muốn biết có bao nhiêu quả táo trong giỏ.",
+      "question": "Are there any apples in the basket?",
+      "answers": [
+        "Yes, there are a lot.",
+        "No, there isn't any.",
+        "Yes, I like apples.",
+        "No, the basket is empty."
+      ],
+      "correct": "Yes, there are a lot.",
+      "explanation": "Sử dụng 'any' trong câu hỏi với danh từ đếm được số nhiều."
+    },
+    {
+      "id": 3,
+      "situation": "Bạn đang tìm cuốn sách yêu thích của mình.",
+      "question": "Is there a book on the chair?",
+      "answers": [
+        "Yes, there is.",
+        "No, there isn't.",
+        "Yes, I like reading.",
+        "No, the chair is soft."
+      ],
+      "correct": "Yes, there is.",
+      "explanation": "Sử dụng 'Is there' cho câu hỏi về danh từ số ít."
+    },
+    {
+      "id": 4,
+      "situation": "Bạn cần mua sữa nhưng không biết còn sữa không.",
+      "question": "Is there any milk in the fridge?",
+      "answers": [
+        "Yes, there is some.",
+        "No, there isn't any.",
+        "Yes, I want milk.",
+        "No, the fridge is cold."
+      ],
+      "correct": "No, there isn't any.",
+      "explanation": "Sử dụng 'any' trong câu hỏi và phủ định với danh từ không đếm được."
+    },
+    {
+      "id": 5,
+      "situation": "Bạn nhìn thấy một chiếc xe đạp mới trong ga ra.",
+      "question": "Is there a new bike in the garage?",
+      "answers": [
+        "Yes, there is.",
+        "No, there isn't.",
+        "Yes, I like bikes.",
+        "No, it's an old bike."
+      ],
+      "correct": "Yes, there is.",
+      "explanation": "Sử dụng 'Is there' cho danh từ số ít."
+    },
+    {
+      "id": 6,
+      "situation": "Bạn muốn biết có bao nhiêu quả cam trên bàn.",
+      "question": "Are there any oranges on the table?",
+      "answers": [
+        "Yes, there are five.",
+        "No, there isn't any.",
+        "Yes, I like oranges.",
+        "No, the table is small."
+      ],
+      "correct": "Yes, there are five.",
+      "explanation": "Sử dụng 'any' trong câu hỏi với danh từ đếm được số nhiều."
+    },
+    {
+      "id": 7,
+      "situation": "Bạn đang tìm một cây bút chì để viết.",
+      "question": "Is there a pencil on the desk?",
+      "answers": [
+        "Yes, there is.",
+        "No, there isn't.",
+        "Yes, I need to write.",
+        "No, the desk is clean."
+      ],
+      "correct": "No, there isn't.",
+      "explanation": "Sử dụng 'Is there' cho danh từ số ít và 'isn't' trong phủ định."
+    },
+    {
+      "id": 8,
+      "situation": "Bạn đang chuẩn bị bữa tiệc và cần mua cà chua.",
+      "question": "Do we need any tomatoes?",
+      "answers": [
+        "Yes, we need some.",
+        "No, we don't need any.",
+        "Yes, I like tomatoes.",
+        "No, the fridge is full."
+      ],
+      "correct": "Yes, we need some.",
+      "explanation": "Sử dụng 'any' trong câu hỏi và 'some' trong khẳng định với danh từ đếm được số nhiều."
+    },
+    {
+      "id": 9,
+      "situation": "Bạn muốn biết có nhà hát nào trong thị trấn không.",
+      "question": "Is there a theatre in this town?",
+      "answers": [
+        "Yes, there is.",
+        "No, there isn't.",
+        "Yes, I like plays.",
+        "No, the town is small."
+      ],
+      "correct": "Yes, there is.",
+      "explanation": "Sử dụng 'Is there' cho danh từ số ít."
+    },
+    {
+      "id": 10,
+      "situation": "Bạn muốn hỏi có nước trái cây không.",
+      "question": "Is there any juice?",
+      "answers": [
+        "Yes, there is some.",
+        "No, there isn't any.",
+        "Yes, I am thirsty.",
+        "No, I like water."
+      ],
+      "correct": "Yes, there is some.",
+      "explanation": "Sử dụng 'any' trong câu hỏi và 'some' trong khẳng định với danh từ không đếm được."
+    },
+    {
+      "id": 11,
+      "situation": "Bạn muốn biết có bệnh viện nào gần đây không.",
+      "question": "Is there a hospital near here?",
+      "answers": [
+        "Yes, there is.",
+        "No, there isn't.",
+        "Yes, I am sick.",
+        "No, it's far away."
+      ],
+      "correct": "Yes, there is.",
+      "explanation": "Sử dụng 'Is there' cho danh từ số ít."
+    },
+    {
+      "id": 12,
+      "situation": "Bạn muốn biết có trứng trong tủ lạnh không.",
+      "question": "Are there any eggs in the fridge?",
+      "answers": [
+        "Yes, there are some.",
+        "No, there aren't any.",
+        "Yes, I want eggs.",
+        "No, the fridge is empty."
+      ],
+      "correct": "Yes, there are some.",
+      "explanation": "Sử dụng 'any' trong câu hỏi và 'some' trong khẳng định với danh từ đếm được số nhiều."
+    },
+    {
+      "id": 13,
+      "situation": "Bạn muốn biết có công viên nào gần đây không.",
+      "question": "Is there a park near your house?",
+      "answers": [
+        "Yes, there is one.",
+        "No, there isn't any.",
+        "Yes, I like parks.",
+        "No, it's very far."
+      ],
+      "correct": "Yes, there is one.",
+      "explanation": "Sử dụng 'Is there' cho danh từ số ít."
+    },
+    {
+      "id": 14,
+      "situation": "Bạn đang chuẩn bị bữa ăn và cần một ít bơ.",
+      "question": "Do we have any butter?",
+      "answers": [
+        "Yes, we have some.",
+        "No, we don't have any.",
+        "Yes, I like butter.",
+        "No, I need to buy some."
+      ],
+      "correct": "No, we don't have any.",
+      "explanation": "Sử dụng 'any' trong câu hỏi và 'don't have any' trong phủ định với danh từ không đếm được."
+    },
+    {
+      "id": 15,
+      "situation": "Bạn muốn biết có cây nào trên phố không.",
+      "question": "Are there any trees on this street?",
+      "answers": [
+        "Yes, there are a few.",
+        "No, there aren't any.",
+        "Yes, I like trees.",
+        "No, the street is new."
+      ],
+      "correct": "No, there aren't any.",
+      "explanation": "Sử dụng 'any' trong câu hỏi và 'aren't any' trong phủ định với danh từ đếm được số nhiều."
+    }
+  ]
+}
